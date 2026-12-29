@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" role="img" aria-label="Deret tiga kotak berisi persegi bertingkat dengan garis silang yang berganti arah setiap langkah">
+  <title>Deret Figural Pola Bertingkat</title>
+  <rect x="0" y="0" width="360" height="140" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(18,22)">
+    <rect width="72" height="72" rx="10" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <rect x="18" y="46" width="36" height="14" fill="#102942"/>
+    <polygon points="36,14 48,38 24,38" fill="#087f63"/>
+    <text x="36" y="94" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#4f6477">1</text>
+  </g>
+  <g transform="translate(104,22)">
+    <rect width="72" height="72" rx="10" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <rect x="18" y="12" width="36" height="14" fill="#087f63"/>
+    <rect x="18" y="31" width="36" height="14" fill="#102942"/>
+    <polygon points="36,64 48,48 24,48" fill="#d4a843"/>
+    <text x="36" y="94" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#4f6477">2</text>
+  </g>
+  <g transform="translate(190,22)">
+    <rect width="72" height="72" rx="10" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <rect x="18" y="12" width="36" height="14" fill="#102942"/>
+    <rect x="18" y="31" width="36" height="14" fill="#087f63"/>
+    <rect x="18" y="50" width="36" height="12" fill="#d4a843"/>
+    <text x="36" y="94" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#4f6477">3</text>
+  </g>
+  <g transform="translate(276,22)">
+    <rect width="66" height="72" rx="10" fill="#effbf6" stroke="#087f63" stroke-width="2" stroke-dasharray="6,4"/>
+    <text x="33" y="45" font-family="sans-serif" font-size="28" font-weight="800" text-anchor="middle" fill="#087f63">?</text>
+    <text x="33" y="94" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#4f6477">4</text>
+  </g>
+</svg>

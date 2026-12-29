@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "P094-CPNS26-TWK-001",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Persatuan Nasional",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Sebuah kementerian membuka seleksi inovasi daerah. Salah satu daerah terpencil mengusulkan sistem logistik sungai yang belum populer di kota besar, tetapi sangat efektif memangkas waktu kirim obat. Sikap yang paling mencerminkan nasionalisme inklusif adalah...",
+    "options": [
+      "Menolak usulan karena sistem tersebut tidak seragam dengan standar perkotaan.",
+      "Menilai usulan secara objektif berdasarkan manfaat pemerataan layanan bagi seluruh warga.",
+      "Memprioritaskan inovasi dari kota berpenduduk padat agar terlihat berdampak luas.",
+      "Menunda penilaian sampai seluruh provinsi memiliki infrastruktur darat yang sama.",
+      "Membatasi uji coba hanya bagi daerah yang memiliki anggaran mandiri besar."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nasionalisme inklusif menghargai keberagaman kondisi geografis Nusantara serta memprioritaskan pemerataan manfaat bagi seluruh warga negara, termasuk wilayah terpencil.",
+    "explanationShort": "Nasionalisme inklusif menghargai keberagaman kondisi geografis Nusantara serta memprioritaskan pemerataan manfaat bagi seluruh warga negara, termasuk wilayah terpencil.",
+    "explanationFull": "Nasionalisme inklusif menghargai keberagaman kondisi geografis Nusantara serta memprioritaskan pemerataan manfaat bagi seluruh warga negara, termasuk wilayah terpencil.",
+    "explanationBeginner": "Pilih jawaban yang adil, berbasis manfaat bagi rakyat banyak, dan tidak mendiskriminasi daerah terpencil.",
+    "whyCorrect": "Opsi B menilai berdasarkan dampak nyata bagi pemerataan layanan kesehatan di daerah terpencil.",
+    "shortcutMethod": "Cari kata kunci: objektif, pemerataan, seluruh warga.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menyeragamkan secara kaku mengabaikan realitas geografis Indonesia.",
+      "Tepat: adil dan berorientasi pemerataan nasional.",
+      "Mengabaikan hak warga di daerah berpenduduk lebih sedikit.",
+      "Menunda layanan publik yang mendesak bertentangan dengan keadilan sosial.",
+      "Membebankan daerah kurang mampu memperlebar kesenjangan."
+    ],
+    "commonMistakes": "Mengira keseragaman teknis selalu identik dengan persatuan nasional.",
+    "keyConcept": "Persatuan dalam keberagaman (Bhinneka Tunggal Ika) berarti keadilan substantif, bukan penyeragaman kaku.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konteks aplikasi sosial."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-002",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Kepentingan Bangsa",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Saat proyek pembangunan jalan lintas wilayah melewati lahan sengketa adat, sebagian kelompok meminta percepatan sepihak sementara warga lokal meminta dialog. Tindakan aparatur yang paling sejalan dengan semangat kebangsaan adalah...",
+    "options": [
+      "Melanjutkan penggusuran segera agar target serapan anggaran tahunan tercapai.",
+      "Memfasilitasi musyawarah terbuka yang menghormati hak warga adat dan tujuan pembangunan bersama.",
+      "Membatalkan proyek seluruhnya tanpa mencari jalur alternatif atau solusi teknis.",
+      "Membiarkan kontraktor menyelesaikan konflik langsung dengan tokoh masyarakat.",
+      "Mengabaikan keberatan minoritas karena proyek dianggap sudah memiliki izin pusat."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pembangunan nasional harus selaras dengan perlindungan hak masyarakat adat dan diselesaikan melalui musyawarah mufakat.",
+    "explanationShort": "Pembangunan nasional harus selaras dengan perlindungan hak masyarakat adat dan diselesaikan melalui musyawarah mufakat.",
+    "explanationFull": "Pembangunan nasional harus selaras dengan perlindungan hak masyarakat adat dan diselesaikan melalui musyawarah mufakat.",
+    "explanationBeginner": "Pilih solusi dialogis yang menjaga tujuan nasional sekaligus hak warga.",
+    "whyCorrect": "Opsi B memadukan kepentingan infrastruktur nasional dengan penghormatan hak warga melalui musyawarah.",
+    "shortcutMethod": "Hindari opsi ekstrem (paksa sepihak atau batal total).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tindakan sepihak memicu konflik horizontal dan mencederai keadilan.",
+      "Tepat: menyeimbangkan pembangunan nasional dan dialog adat.",
+      "Membatalkan tanpa kajian alternatif merugikan akses publik jangka panjang.",
+      "Negara tidak boleh melepas tanggung jawab mediasi kepada pihak swasta.",
+      "Izin administratif tidak menghapus kewajiban mendengar masyarakat terdampak."
+    ],
+    "commonMistakes": "Menganggap target fisik lebih utama daripada kohesi sosial.",
+    "keyConcept": "Musyawarah mufakat dan penghormatan hak warga adalah fondasi legitimasi pembangunan.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Perlu tinjauan SME jika dikaitkan regulasi agraria spesifik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-003",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Bahasa & Identitas",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Sebuah layanan publik daring milik pemerintah daerah hanya menyediakan istilah asing tanpa padanan bahasa Indonesia sehingga membingungkan pengguna lansia. Langkah paling tepat sebagai wujud nasionalisme praktis adalah...",
+    "options": [
+      "Menghapus seluruh istilah teknis agar tampilan terasa sangat santai dan tidak formal.",
+      "Menyajikan antarmuka utama dalam bahasa Indonesia baku yang mudah dipahami disertai padanan istilah bila perlu.",
+      "Mewajibkan warga mengikuti kursus bahasa asing sebelum mengakses layanan tersebut.",
+      "Mempertahankan istilah asing karena dianggap lebih modern dan berwibawa.",
+      "Menyediakan petunjuk bahasa Indonesia hanya dalam dokumen terpisah yang jarang dibuka."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bahasa Indonesia adalah bahasa negara dan pemersatu sekaligus sarana keterbukaan akses layanan publik bagi seluruh lapisan masyarakat.",
+    "explanationShort": "Bahasa Indonesia adalah bahasa negara dan pemersatu sekaligus sarana keterbukaan akses layanan publik bagi seluruh lapisan masyarakat.",
+    "explanationFull": "Bahasa Indonesia adalah bahasa negara dan pemersatu sekaligus sarana keterbukaan akses layanan publik bagi seluruh lapisan masyarakat.",
+    "explanationBeginner": "Pilih opsi yang mengutamakan bahasa Indonesia jelas agar semua warga terlayani.",
+    "whyCorrect": "Opsi B menjaga martabat bahasa negara sekaligus inklusivitas layanan publik.",
+    "shortcutMethod": "Utamakan bahasa Indonesia yang jernih dan aksesibel.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menghilangkan kejelasan teknis dapat mengurangi akurasi informasi layanan.",
+      "Tepat: menghormati bahasa negara dan memudahkan masyarakat.",
+      "Membebankan warga melanggar prinsip pelayanan inklusif.",
+      "Modernitas tidak diukur dari pemakaian istilah asing semata.",
+      "Menyembunyikan padanan di dokumen terpisah tidak menyelesaikan hambatan langsung."
+    ],
+    "commonMistakes": "Menyamakan kesan profesional dengan penggunaan bahasa asing berlebihan.",
+    "keyConcept": "Pengutamaan bahasa negara memperkuat identitas sekaligus aksesibilitas publik.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Merujuk fungsi bahasa negara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-004",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Produk Dalam Negeri",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Dalam pengadaan perangkat kantor instansi pemerintah, tersedia produk dalam negeri bersertifikat yang memenuhi spesifikasi teknis, meski sedikit lebih lambat dikirim dibanding barang impor. Pertimbangan paling nasionalis dan rasional adalah...",
+    "options": [
+      "Memilih produk dalam negeri apabila spesifikasi dan jadwal proyek masih memungkinkan untuk disesuaikan secara realistis.",
+      "Selalu membeli barang impor tanpa menilai kemampuan industri lokal sama sekali.",
+      "Memilih produk lokal meski spesifikasi teknisnya gagal memenuhi kebutuhan keselamatan.",
+      "Memecah anggaran agar seluruh pengadaan menghindari proses verifikasi dalam negeri.",
+      "Menolak produk dalam negeri karena asumsi bahwa kualitas lokal pasti lebih rendah."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nasionalisme ekonomi harus dilakukan secara bijak: mendukung industri dalam negeri selama standar teknis, keselamatan, dan jadwal pelayanan tetap terpenuhi.",
+    "explanationShort": "Nasionalisme ekonomi harus dilakukan secara bijak: mendukung industri dalam negeri selama standar teknis, keselamatan, dan jadwal pelayanan tetap terpenuhi.",
+    "explanationFull": "Nasionalisme ekonomi harus dilakukan secara bijak: mendukung industri dalam negeri selama standar teknis, keselamatan, dan jadwal pelayanan tetap terpenuhi.",
+    "explanationBeginner": "Cari keseimbangan antara dukungan produk lokal dan mutu teknis.",
+    "whyCorrect": "Opsi A menunjukkan keberpihakan pada ekonomi nasional yang tetap profesional dan akuntabel.",
+    "shortcutMethod": "Tolak bias buta terhadap produk lokal maupun pengabaian mutu.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: mendukung produk nasional secara rasional sesuai spesifikasi.",
+      "Mengabaikan produk lokal menghambat kemandirian ekonomi nasional.",
+      "Mengorbankan keselamatan melanggar prinsip profesionalisme.",
+      "Menghindari verifikasi melanggar akuntabilitas pengadaan.",
+      "Stereotip negatif terhadap produk dalam negeri tidak berdasar."
+    ],
+    "commonMistakes": "Memilih opsi yang mendukung produk lokal tanpa syarat mutu.",
+    "keyConcept": "Nasionalisme cerdas = dukung produksi nasional + jaga standar kualitas.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konteks umum pengadaan publik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-005",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Sejarah Pergerakan",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Pelajaran terpenting dari beralihnya strategi perjuangan bangsa Indonesia dari perlawanan kedaerahan sebelum 1908 menuju organisasi modern pasca-1908 adalah...",
+    "options": [
+      "Semangat juang daerah tidak memiliki nilai sejarah bagi kemerdekaan.",
+      "Kesatuan organisasi, pendidikan, dan visi nasional membuat perjuangan jauh lebih terkoordinasi dan berkelanjutan.",
+      "Perjuangan fisik sama sekali tidak lagi berperan setelah berdirinya organisasi pemuda.",
+      "Setiap daerah harus mempertahankan kepentingannya secara terpisah agar efektif.",
+      "Kepemimpinan nasional hanya dapat dijalankan oleh kelompok tertentu saja."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Berdirinya organisasi pergerakan modern seperti Budi Utomo (1908) hingga Sumpah Pemuda (1928) menegaskan bahwa persatuan lintas daerah dan pendidikan memperkuat daya tawar kebangsaan.",
+    "explanationShort": "Berdirinya organisasi pergerakan modern seperti Budi Utomo (1908) hingga Sumpah Pemuda (1928) menegaskan bahwa persatuan lintas daerah dan pendidikan memperkuat daya tawar kebangsa",
+    "explanationFull": "Berdirinya organisasi pergerakan modern seperti Budi Utomo (1908) hingga Sumpah Pemuda (1928) menegaskan bahwa persatuan lintas daerah dan pendidikan memperkuat daya tawar kebangsaan.",
+    "explanationBeginner": "Setelah 1908, kata kuncinya adalah persatuan nasional, organisasi modern, dan pendidikan.",
+    "whyCorrect": "Opsi B menangkap inti transisi strategis pergerakan nasional tanpa menafikan peran sejarah sebelumnya.",
+    "shortcutMethod": "Hindari pernyataan yang meniadakan peran pejuang daerah.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Perlawanan kedaerahan tetap menjadi pondasi keberanian bangsa.",
+      "Tepat: menegaskan nilai strategis persatuan dan organisasi.",
+      "Perjuangan fisik dan diplomasi saling melengkapi.",
+      "Fragmentasi kedaerahan justru dahulu melemahkan perlawanan.",
+      "Pergerakan nasional terbuka bagi seluruh elemen bangsa."
+    ],
+    "commonMistakes": "Menganggap perjuangan modern menghapus makna perjuangan daerah.",
+    "keyConcept": "Persatuan terorganisasi melampaui sekat kedaerahan.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Sejarah pergerakan nasional 1908–1928."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-006",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Solidaritas Sosial",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Ketika bencana banjir melanda provinsi tetangga, komunitas ASN di kota lain menggalang bantuan. Bentuk dukungan paling berdampak yang mencerminkan solidaritas kebangsaan adalah...",
+    "options": [
+      "Mengirim seluruh barang bekas tak terpakai tanpa menyortir kebutuhan darurat.",
+      "Berkoordinasi dengan posko resmi untuk mengirim kebutuhan prioritas secara tepat sasaran dan transparan.",
+      "Mengunggah dokumentasi penggalangan sebanyak mungkin tanpa laporan penyaluran.",
+      "Menyimpan seluruh bantuan di kantor hingga situasi benar-benar selesai.",
+      "Menyerahkan bantuan hanya kepada keluarga rekan kerja di wilayah terdampak."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Solidaritas kebangsaan efektif bila didasari koordinasi, empati tepat sasaran, dan transparansi penyaluran.",
+    "explanationShort": "Solidaritas kebangsaan efektif bila didasari koordinasi, empati tepat sasaran, dan transparansi penyaluran.",
+    "explanationFull": "Solidaritas kebangsaan efektif bila didasari koordinasi, empati tepat sasaran, dan transparansi penyaluran.",
+    "explanationBeginner": "Pilih tindakan membantu yang terkoordinasi dan tepat sasaran.",
+    "whyCorrect": "Opsi B memastikan bantuan benar-benar meringankan beban warga terdampak secara merata.",
+    "shortcutMethod": "Kunci: koordinasi posko resmi + transparan + tepat sasaran.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Barang tak layak justru menambah beban logistik posko.",
+      "Tepat: efisien, merata, dan akuntabel.",
+      "Publikasi tanpa akuntabilitas tidak mencerminkan integritas bantuan.",
+      "Bantuan darurat kehilangan manfaat jika terlambat disalurkan.",
+      "Bantuan publik tidak boleh dibatasi hanya untuk kerabat pribadi."
+    ],
+    "commonMistakes": "Mengira niat baik saja sudah cukup tanpa koordinasi.",
+    "keyConcept": "Gotong royong nasional membutuhkan pengelolaan tertib dan merata.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Penerapan sila kedua dan ketiga."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-007",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Keberagaman Budaya",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Dalam festival budaya antarsekolah di tingkat kabupaten, beberapa daerah menampilkan tradisi yang kurang dikenal oleh mayoritas penonton. Sikap panitia yang paling tepat adalah...",
+    "options": [
+      "Mempersingkat durasi penampilan minoritas agar acara selesai lebih cepat.",
+      "Memberikan porsi panggung setara disertai pengantar singkat yang menjelaskan makna budaya masing-masing.",
+      "Menggabungkan seluruh tradisi daerah minoritas menjadi satu penampilan singkat tanpa keterangan.",
+      "Menempatkan penampilan yang belum populer setelah seluruh undangan utama meninggalkan lokasi.",
+      "Mengharuskan seluruh peserta menampilkan budaya mayoritas saja agar mudah dipahami."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Menghormati keberagaman budaya dilakukan dengan memberi ruang setara sekaligus edukasi agar masyarakat saling memahami warisan bangsa.",
+    "explanationShort": "Menghormati keberagaman budaya dilakukan dengan memberi ruang setara sekaligus edukasi agar masyarakat saling memahami warisan bangsa.",
+    "explanationFull": "Menghormati keberagaman budaya dilakukan dengan memberi ruang setara sekaligus edukasi agar masyarakat saling memahami warisan bangsa.",
+    "explanationBeginner": "Pilih kesetaraan ruang dan edukasi lintas budaya.",
+    "whyCorrect": "Opsi B menumbuhkan rasa saling menghargai antarbudaya di Indonesia.",
+    "shortcutMethod": "Kesetaraan panggung + narasi edukatif = inklusivitas budaya.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Memotong durasi mencerminkan perlakuan tidak adil.",
+      "Tepat: setara dan memperkaya wawasan budaya nasional.",
+      "Menggabungkan paksa menghilangkan keunikan masing-masing tradisi.",
+      "Penjadwalan pinggiran merendahkan makna kesetaraan.",
+      "Penyeragaman bertentangan dengan Bhinneka Tunggal Ika."
+    ],
+    "commonMistakes": "Menganggap budaya yang kurang dikenal layak dikurangi porsinya.",
+    "keyConcept": "Semua kebudayaan daerah merupakan bagian setara dari kebudayaan nasional.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Semangat Bhinneka Tunggal Ika."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-008",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Sumpah Pemuda",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Makna aktual ikrar \"Satu Nusa, Satu Bangsa, Satu Bahasa\" dalam dunia kerja pelayanan publik masa kini paling tepat diwujudkan melalui...",
+    "options": [
+      "Menghapus penggunaan seluruh bahasa daerah di rumah dan komunitas adat.",
+      "Melayani masyarakat tanpa membedakan asal daerah sambil menggunakan bahasa Indonesia sebagai bahasa layanan resmi.",
+      "Menempatkan pegawai hanya di wilayah kelahiran mereka sendiri sepanjang karier.",
+      "Menolak mutasi lintas pulau karena perbedaan adat istiadat daerah tujuan.",
+      "Mengutamakan kerja sama hanya dengan instansi yang memiliki latar belakang daerah serupa."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sumpah Pemuda menegaskan identitas persatuan tanpa menghapus kekayaan bahasa dan budaya daerah.",
+    "explanationShort": "Sumpah Pemuda menegaskan identitas persatuan tanpa menghapus kekayaan bahasa dan budaya daerah.",
+    "explanationFull": "Sumpah Pemuda menegaskan identitas persatuan tanpa menghapus kekayaan bahasa dan budaya daerah.",
+    "explanationBeginner": "Satu nusa-bangsa-bahasa berarti pelayanan setara lintas asal daerah.",
+    "whyCorrect": "Opsi B menerapkan nilai Sumpah Pemuda secara langsung dan moderat di ruang publik.",
+    "shortcutMethod": "Bahasa nasional menyatukan; bahasa daerah tetap dilestarikan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Bahasa daerah merupakan kekayaan budaya yang juga dilindungi konstitusi.",
+      "Tepat: layanan inklusif lintas daerah dengan bahasa persatuan.",
+      "Membatasi penempatan daerah menghambat integrasi kebangsaan.",
+      "Menolak mutasi karena perbedaan budaya bertentangan dengan semangat persatuan.",
+      "Eksklusivitas kedaerahan melemahkan kolaborasi nasional."
+    ],
+    "commonMistakes": "Mengira \"satu bahasa\" berarti melarang bahasa daerah.",
+    "keyConcept": "Persatuan nasional bersifat melindungi, bukan memusnahkan keberagaman lokal.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konteks Sumpah Pemuda 1928."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-009",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Keadilan Akses",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Sebuah program beasiswa nasional memiliki pelamar dari wilayah 3T dengan akses internet terbatas sehingga kesulitan mengunggah portofolio video beresolusi tinggi. Kebijakan panitia yang paling selaras dengan semangat kebangsaan adalah...",
+    "options": [
+      "Tetap menggugurkan pendaftar yang gagal mengunggah video demi disiplin mutlak.",
+      "Menyediakan alternatif format ringan atau pengumpulan luring terjadwal tanpa menurunkan standar seleksi substansi.",
+      "Membebaskan seluruh pelamar dari daerah 3T dari tahapan seleksi substansi.",
+      "Mewajibkan pelamar pindah sementara ke ibu kota provinsi agar sinyal lebih kuat.",
+      "Menunda pengumuman nasional tanpa batas waktu sampai seluruh daerah mendapat jaringan cepat."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Keadilan substantif berarti membuka kesetaraan akses dengan mengakomodasi keterbatasan infrastruktur tanpa menurunkan kualitas seleksi.",
+    "explanationShort": "Keadilan substantif berarti membuka kesetaraan akses dengan mengakomodasi keterbatasan infrastruktur tanpa menurunkan kualitas seleksi.",
+    "explanationFull": "Keadilan substantif berarti membuka kesetaraan akses dengan mengakomodasi keterbatasan infrastruktur tanpa menurunkan kualitas seleksi.",
+    "explanationBeginner": "Bedakan antara akses pengiriman (bisa disesuaikan) dan standar substansi (tetap terjaga).",
+    "whyCorrect": "Opsi B adil secara akses sekaligus menjaga mutu seleksi nasional.",
+    "shortcutMethod": "Penyesuaian teknis ≠ penurunan standar kualitas.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menutup mata terhadap kesenjangan akses menghilangkan kesempatan bagi talenta terbaik.",
+      "Tepat: adil, adaptif, dan tetap menjaga integritas seleksi.",
+      "Menghapus seleksi substansi merusak keadilan dan mutu program.",
+      "Membebankan biaya perpindahan memperparah ketimpangan.",
+      "Penundaan tanpa kepastian merugikan seluruh pendaftar."
+    ],
+    "commonMistakes": "Mengira fleksibilitas teknis berarti mengorbankan meritokrasi.",
+    "keyConcept": "Keadilan akses memastikan kompetisi berlangsung setara di seluruh Indonesia.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip keadilan sosial."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-010",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Diplomasi Publik",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Sebagai perwakilan Indonesia pada forum internasional, seorang delegasi menerima kritik terbuka mengenai pengelolaan lingkungan di tanah air. Respons yang paling mencerminkan nasionalisme dewasa adalah...",
+    "options": [
+      "Membantah seluruh data secara emosional demi menjaga citra negara di depan peserta.",
+      "Menanggapi dengan data faktual, mengakui tantangan yang ada, serta memaparkan langkah perbaikan yang sedang ditempuh.",
+      "Menyalahkan negara lain karena mereka dianggap memiliki masalah lebih besar.",
+      "Meninggalkan ruangan forum sebagai bentuk protes atas kritik tersebut.",
+      "Menyetujui seluruh kritik tanpa memeriksa kebenaran konteks dan data nasional."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nasionalisme dewasa bersifat terbuka terhadap fakta, mampu membela kepentingan bangsa secara rasional, dan menunjukkan komitmen perbaikan.",
+    "explanationShort": "Nasionalisme dewasa bersifat terbuka terhadap fakta, mampu membela kepentingan bangsa secara rasional, dan menunjukkan komitmen perbaikan.",
+    "explanationFull": "Nasionalisme dewasa bersifat terbuka terhadap fakta, mampu membela kepentingan bangsa secara rasional, dan menunjukkan komitmen perbaikan.",
+    "explanationBeginner": "Pilih jawaban yang tenang, berbasis data, dan solutif.",
+    "whyCorrect": "Opsi B menjaga martabat bangsa sekaligus kredibilitas ilmiah di mata dunia.",
+    "shortcutMethod": "Kredibilitas diplomasi lahir dari data akurat dan keterbukaan konstruktif.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Respons emosional justru merusak kredibilitas delegasi.",
+      "Tepat: dewasa, objektif, dan berorientasi perbaikan.",
+      "Mengalihkan isu tidak menjawab tantangan domestik.",
+      "Walk out menutup ruang dialog strategis.",
+      "Menerima tanpa verifikasi dapat merugikan posisi nasional."
+    ],
+    "commonMistakes": "Mengira membela negara berarti menolak semua kritik.",
+    "keyConcept": "Cinta tanah air yang matang berani mengakui kekurangan untuk diperbaiki.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai kebangsaan di kancah global."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-011",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Netralitas Ruang Publik",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Di tengah meningkatnya polarisasi opini politik menjelang pemilihan kepala daerah, seorang pengelola akun media sosial instansi menerima dorongan untuk mengunggah dukungan terselubung. Sikap paling tepat adalah...",
+    "options": [
+      "Mengunggah konten dukungan tanpa menyebut nama calon agar dianggap aman.",
+      "Menjaga akun instansi tetap netral dan hanya membagikan informasi layanan serta partisipasi pemilu yang objektif.",
+      "Membuka kolom komentar khusus untuk mendukung salah satu pihak yang populer.",
+      "Menggunakan simbol warna salah satu peserta pemilu sebagai latar pengumuman resmi.",
+      "Menghapus seluruh jadwal informasi publik hingga pemilihan selesai."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Netralitas ASN menjaga persatuan masyarakat dan mencegah penyalahgunaan sumber daya publik untuk kepentingan partisan.",
+    "explanationShort": "Netralitas ASN menjaga persatuan masyarakat dan mencegah penyalahgunaan sumber daya publik untuk kepentingan partisan.",
+    "explanationFull": "Netralitas ASN menjaga persatuan masyarakat dan mencegah penyalahgunaan sumber daya publik untuk kepentingan partisan.",
+    "explanationBeginner": "Akun instansi milik seluruh warga negara, bukan kelompok politik tertentu.",
+    "whyCorrect": "Opsi B menegaskan netralitas institusi dan profesionalisme kebangsaan.",
+    "shortcutMethod": "Hindari segala bentuk dukungan terselubung maupun simbol partisan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Dukungan terselubung tetap melanggar asas netralitas.",
+      "Tepat: objektif dan mengutamakan persatuan publik.",
+      "Memihak dalam moderasi komentar mencerminkan ketidakadilan.",
+      "Simbol warna partisan memicu persepsi keberpihakan.",
+      "Menghentikan informasi layanan publik merugikan warga."
+    ],
+    "commonMistakes": "Menganggap dukungan implisit tidak melanggar netralitas.",
+    "keyConcept": "Netralitas ASN adalah benteng persatuan bangsa saat kontestasi politik.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Asas netralitas ASN (verifikasi SME untuk pasal spesifik)."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-012",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "topic": "Lingkungan & Wilayah",
+    "competency": "Penalaran terapan Nasionalisme dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Menjaga kebersihan sungai lintas provinsi membutuhkan kesepakatan warga hulu dan hilir. Gambaran sikap kebangsaan paling utuh dalam kasus tersebut adalah...",
+    "options": [
+      "Warga hulu merasa bebas membuang limbah karena dampak terberat hanya dirasakan di hilir.",
+      "Membangun kerja sama pengelolaan bersama karena ekosistem sungai merupakan kepentingan kolektif lintas wilayah.",
+      "Warga hilir menutup jalur ekonomi warga hulu tanpa melalui mediasi pemerintah.",
+      "Masing-masing daerah membuat aturan saling bertentangan demi melindungi industrinya sendiri.",
+      "Menunggu bencana banjir besar terjadi baru membentuk satuan tugas kebersihan."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Wawasan Nusantara memandang wilayah Indonesia sebagai satu kesatuan ekologis dan sosial sehingga persoalan lintas batas harus diatasi secara kolaboratif.",
+    "explanationShort": "Wawasan Nusantara memandang wilayah Indonesia sebagai satu kesatuan ekologis dan sosial sehingga persoalan lintas batas harus diatasi secara kolaboratif.",
+    "explanationFull": "Wawasan Nusantara memandang wilayah Indonesia sebagai satu kesatuan ekologis dan sosial sehingga persoalan lintas batas harus diatasi secara kolaboratif.",
+    "explanationBeginner": "Pilih solusi kolaboratif lintas wilayah.",
+    "whyCorrect": "Opsi B mencerminkan kesadaran tanggung jawab bersama demi keberlanjutan bangsa.",
+    "shortcutMethod": "Satu kesatuan wilayah = tanggung jawab ekologis bersama.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Sikap egois kewilayahan merusak rasa kebangsaan.",
+      "Tepat: kolaboratif dan berorientasi keberlanjutan.",
+      "Tindakan balasan memperburuk konflik antardaerah.",
+      "Regulasi saling bertabrakan menghambat solusi efektif.",
+      "Bersikap reaktif memperbesar kerugian masyarakat."
+    ],
+    "commonMistakes": "Menganggap persoalan lingkungan lokal tidak berkaitan dengan persatuan nasional.",
+    "keyConcept": "Wawasan Nusantara mencakup kesatuan geografis, sosial, dan lingkungan hidup.",
+    "referenceMeta": {
+      "source": "Pancasila, UUD NRI Tahun 1945, & wawasan kebangsaan (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konsep Wawasan Nusantara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-013",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Anti-Gratifikasi",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Seorang rekanan pengiriman menyerahkan bingkisan bernilai cukup tinggi sebagai \"ucapan terima kasih\" setelah seluruh proses serah terima selesai. Sikap paling berintegritas adalah...",
+    "options": [
+      "Menerimanya karena proses kontrak telah selesai dan tidak lagi memengaruhi keputusan.",
+      "Menolak secara santun dan menjelaskan ketentuan pengendalian gratifikasi yang berlaku di instansi.",
+      "Menerimanya lalu membagikannya kepada staf lain agar tidak dianggap milik pribadi.",
+      "Menyimpannya di meja tanpa melaporkannya kepada unit pengelola gratifikasi.",
+      "Meminta rekanan mengganti bingkisan dengan uang tunai agar lebih mudah dicatat."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gratifikasi terkait jabatan tetap berisiko menimbulkan konflik kepentingan di masa mendatang meskipun diserahkan setelah kontrak selesai.",
+    "explanationShort": "Gratifikasi terkait jabatan tetap berisiko menimbulkan konflik kepentingan di masa mendatang meskipun diserahkan setelah kontrak selesai.",
+    "explanationFull": "Gratifikasi terkait jabatan tetap berisiko menimbulkan konflik kepentingan di masa mendatang meskipun diserahkan setelah kontrak selesai.",
+    "explanationBeginner": "Tolak santun atau laporkan sesuai prosedur; waktu penyerahan tidak menghapus konflik kepentingan.",
+    "whyCorrect": "Opsi B menjaga independensi jabatan dan memberi edukasi etika kepada pihak eksternal.",
+    "shortcutMethod": "Gratifikasi setelah proyek selesai tetap dilarang bila terkait jabatan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Risiko keberpihakan tetap ada untuk proyek berikutnya.",
+      "Tepat: tegas, santun, dan sesuai aturan.",
+      "Membagikan hadiah tetap berarti menerima gratifikasi.",
+      "Menyembunyikan pemberian melanggar prinsip keterbukaan.",
+      "Mengganti ke uang tunai justru memperberat pelanggaran."
+    ],
+    "commonMistakes": "Mengira hadiah setelah kontrak selesai otomatis boleh diterima.",
+    "keyConcept": "Integritas menolak segala bentuk pemberian yang berhubungan dengan jabatan.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip umum pengendalian gratifikasi."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-014",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Kejujuran Data",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Dua jam sebelum paparan pimpinan, seorang analis menemukan kesalahan rumus pada lembar hitung yang membuat capaian instansi terlihat 12% lebih tinggi dari kondisi sebenarnya. Tindakan paling berintegritas adalah...",
+    "options": [
+      "Membiarkan angka tersebut agar suasana rapat tetap kondusif lalu memperbaikinya bulan depan.",
+      "Segera memperbaiki rumus, memverifikasi ulang data, dan menyampaikan koreksi terbuka kepada pimpinan.",
+      "Menghapus grafik perbandingan agar angka keliru tidak mudah terlihat audiens.",
+      "Meminta staf magang menanggung kesalahan apabila pimpinan bertanya saat rapat.",
+      "Membulatkan angka sedikit ke bawah secara perkiraan tanpa memperbaiki rumus asli."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kejujuran data adalah fondasi pengambilan keputusan publik yang tepat. Koreksi terbuka mencegah kebijakan salah arah.",
+    "explanationShort": "Kejujuran data adalah fondasi pengambilan keputusan publik yang tepat. Koreksi terbuka mencegah kebijakan salah arah.",
+    "explanationFull": "Kejujuran data adalah fondasi pengambilan keputusan publik yang tepat. Koreksi terbuka mencegah kebijakan salah arah.",
+    "explanationBeginner": "Utamakan akurasi fakta dan sampaikan segera meski tidak nyaman.",
+    "whyCorrect": "Opsi B melindungi mutu keputusan pimpinan dan menunjukkan tanggung jawab penuh.",
+    "shortcutMethod": "Lebih baik koreksi sebelum rapat daripada kebijakan berbasis data palsu.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menunda koreksi membuat pimpinan mengambil keputusan berdasarkan data keliru.",
+      "Tepat: jujur, cepat, dan terverifikasi.",
+      "Menyembunyikan grafik mengurangi transparansi kinerja.",
+      "Melempar kesalahan ke staf junior melanggar etika kepemimpinan.",
+      "Perkiraan kasar tidak dapat dipertanggungjawabkan secara profesional."
+    ],
+    "commonMistakes": "Takut mengakui kesalahan data demi menghindari teguran sesaat.",
+    "keyConcept": "Integritas = berani menyampaikan kebenaran faktual tepat waktu.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Etika pelaporan kinerja publik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-015",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Konflik Kepentingan",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Anda ditunjuk menjadi anggota tim seleksi penerima bantuan usaha mikro. Saat memeriksa berkas, ternyata usaha milik saudara kandung Anda ikut mendaftar dan memenuhi syarat awal. Sikap paling tepat adalah...",
+    "options": [
+      "Tetap menilai berkasnya tetapi diam-diam berjanji akan memberi skor sedikit lebih rendah agar adil.",
+      "Melaporkan hubungan keluarga secara tertulis dan mengundurkan diri dari penilaian berkas tersebut.",
+      "Membantu saudara melengkapi berkas sebelum waktu penutupan tanpa memberi tahu tim.",
+      "Tetap menilai seluruh peserta termasuk saudara karena yakin dapat bersikap netral.",
+      "Mencoret langsung berkas saudara dari daftar seleksi meski syarat awalnya sah."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mengelola konflik kepentingan secara etis dilakukan melalui pengungkapan terbuka (disclosure) dan menarik diri dari proses penilaian terkait.",
+    "explanationShort": "Mengelola konflik kepentingan secara etis dilakukan melalui pengungkapan terbuka (disclosure) dan menarik diri dari proses penilaian terkait.",
+    "explanationFull": "Mengelola konflik kepentingan secara etis dilakukan melalui pengungkapan terbuka (disclosure) dan menarik diri dari proses penilaian terkait.",
+    "explanationBeginner": "Solusi baku konflik kepentingan: lapor terbuka + recusal (mundur dari penilaian).",
+    "whyCorrect": "Opsi B menjaga kepercayaan publik maupun keadilan bagi seluruh pelamar, termasuk keluarga sendiri.",
+    "shortcutMethod": "Jangan menilai sendiri perkara yang melibatkan kerabat dekat.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menurunkan skor secara sepihak justru tidak objektif.",
+      "Tepat: transparan dan mencegah bias maupun kecurigaan publik.",
+      "Memberi bantuan khusus melanggar kesetaraan kompetisi.",
+      "Keyakinan pribadi tidak menghapus persepsi konflik kepentingan.",
+      "Mencoret berkas sah merugikan hak warga negara tanpa dasar."
+    ],
+    "commonMistakes": "Mengira bersikap netral secara batin saja sudah cukup tanpa pengungkapan.",
+    "keyConcept": "Integritas menuntut bebas dari konflik kepentingan nyata maupun potensial.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip manajemen konflik kepentingan."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-016",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Akuntabilitas Waktu",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Dalam pelatihan daring wajib, sistem tidak mendeteksi apakah kamera peserta menyorot layar kerja lain. Sikap yang mencerminkan disiplin dan integritas pribadi adalah...",
+    "options": [
+      "Menjalankan tugas pribadi sambil membiarkan video tetap menyala untuk absensi.",
+      "Mengikuti seluruh materi dengan fokus dan mencatat poin penting yang relevan untuk pekerjaan.",
+      "Meminta rekan mencatat ringkasan lalu hanya hadir ketika sesi kuis akhir dimulai.",
+      "Menutup aplikasi setelah tanda kehadiran tercatat lima menit pertama.",
+      "Mengeluh di grup pesan bahwa pelatihan daring tidak perlu diperhatikan sungguh-sungguh."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Integritas diuji saat tidak ada pengawasan ketat. Mengikuti pelatihan dengan sungguh-sungguh adalah wujud tanggung jawab atas waktu dan anggaran negara.",
+    "explanationShort": "Integritas diuji saat tidak ada pengawasan ketat. Mengikuti pelatihan dengan sungguh-sungguh adalah wujud tanggung jawab atas waktu dan anggaran negara.",
+    "explanationFull": "Integritas diuji saat tidak ada pengawasan ketat. Mengikuti pelatihan dengan sungguh-sungguh adalah wujud tanggung jawab atas waktu dan anggaran negara.",
+    "explanationBeginner": "Integritas = tetap benar meski tidak diawasi.",
+    "whyCorrect": "Opsi B memanfaatkan fasilitasi negara untuk meningkatkan kompetensi pelayanan publik.",
+    "shortcutMethod": "Kunci integritas: konsistensi perilaku saat tanpa pengawasan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kehadiran semu membuang anggaran pelatihan tanpa hasil kompetensi.",
+      "Tepat: bertanggung jawab dan berorientasi pengembangan diri.",
+      "Hanya mengejar skor kuis mengabaikan substansi belajar.",
+      "Meninggalkan sesi melanggar komitmen disiplin.",
+      "Sikap sinis menurunkan budaya belajar tim."
+    ],
+    "commonMistakes": "Menganggap kehadiran administratif sama dengan pembelajaran nyata.",
+    "keyConcept": "Disiplin diri adalah inti integritas aparatur.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Etika pengembangan kompetensi ASN."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-017",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Perlindungan Pelapor",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Seorang staf mengetahui adanya praktik pemalsuan tanda tangan laporan perjalanan dinas oleh atasan langsungnya. Langkah paling aman dan berintegritas sesuai tata kelola modern adalah...",
+    "options": [
+      "Mengunggah bukti mentah beserta nama pribadi pegawai ke media sosial publik.",
+      "Mengamankan bukti relevan dan melaporkannya melalui saluran pengaduan internal resmi (whistleblowing system).",
+      "Menyimpan bukti tersebut untuk kepentingan tawar-menawar kenaikan jabatan nanti.",
+      "Ikut menandatangani laporan palsu karena khawatir kehilangan hubungan baik.",
+      "Mengabaikan temuan karena menganggap hal tersebut sudah menjadi kebiasaan lama."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sistem pelaporan resmi melindungi kerahasiaan pelapor sekaligus memastikan penanganan dilakukan secara sah berdasarkan bukti.",
+    "explanationShort": "Sistem pelaporan resmi melindungi kerahasiaan pelapor sekaligus memastikan penanganan dilakukan secara sah berdasarkan bukti.",
+    "explanationFull": "Sistem pelaporan resmi melindungi kerahasiaan pelapor sekaligus memastikan penanganan dilakukan secara sah berdasarkan bukti.",
+    "explanationBeginner": "Gunakan saluran resmi (WBS), bukan media sosial terbuka atau diam.",
+    "whyCorrect": "Opsi B menyeimbangkan keberanian mengungkap kecurangan dengan perlindungan hukum dan kerahasiaan.",
+    "shortcutMethod": "Lapor berbasis bukti melalui kanal resmi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Membocorkan data mentah di media sosial berisiko melanggar privasi dan proses pembuktian.",
+      "Tepat: akuntabel, rahasia, dan prosedural.",
+      "Memanfaatkan bukti untuk keuntungan pribadi adalah pemerasan terselubung.",
+      "Turut serta melanggar hukum membuat staf ikut bertanggung jawab.",
+      "Normalisasi kecurangan menghancurkan budaya integritas."
+    ],
+    "commonMistakes": "Mengira melaporkan ke publik selalu lebih efektif daripada saluran resmi.",
+    "keyConcept": "Keberanian berintegritas berjalan bersama kepatuhan prosedural.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip sistem pengaduan internal (WBS)."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-018",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Kejujuran Fasilitas",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Pada akhir pekan, kendaraan operasional kantor dalam keadaan kosong di parkiran. Seorang kerabat meminta dipinjamkan untuk acara pribadi karena mobil pribadinya rusak. Sikap yang paling benar adalah...",
+    "options": [
+      "Meminjamkannya asal mengisi penuh bahan bakar sebelum dikembalikan.",
+      "Menolak dengan sopan karena aset negara hanya boleh digunakan untuk kepentingan dinas.",
+      "Meminjamkannya sebentar selama tidak ada pimpinan yang mengetahuinya.",
+      "Mengajukan izin lisan kepada petugas keamanan saja agar merasa aman.",
+      "Menggunakan kendaraan dinas lalu mencatatnya sebagai kegiatan survei lapangan fiktif."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Aset negara dibiayai uang publik dan peruntukannya terbatas untuk pelaksanaan tugas resmi instansi.",
+    "explanationShort": "Aset negara dibiayai uang publik dan peruntukannya terbatas untuk pelaksanaan tugas resmi instansi.",
+    "explanationFull": "Aset negara dibiayai uang publik dan peruntukannya terbatas untuk pelaksanaan tugas resmi instansi.",
+    "explanationBeginner": "Fasilitas dinas hanya untuk keperluan dinas.",
+    "whyCorrect": "Opsi B menjaga amanah pengelolaan barang milik negara secara tegas namun santun.",
+    "shortcutMethod": "Tidak ada pengecualian pribadi untuk aset dinas tanpa dasar resmi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mengisi bahan bakar tidak menghapus pelanggaran penyalahgunaan aset.",
+      "Tepat: memisahkan tegas kepentingan pribadi dan negara.",
+      "Tidak diketahui pimpinan bukan pembenaran etis.",
+      "Petugas keamanan tidak berwenang mengizinkan penggunaan pribadi aset negara.",
+      "Membuat catatan dinas fiktif adalah pemalsuan administrasi."
+    ],
+    "commonMistakes": "Mengira mengganti biaya bensin membuat peminjaman pribadi menjadi sah.",
+    "keyConcept": "Amanah aset negara adalah batas tegas integritas harian.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Tata kelola barang milik negara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-019",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Anti-Nepotisme",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Saat instansi membutuhkan dua tenaga pendukung kontrak secara mendesak, seorang pejabat mengusulkan keponakannya langsung tanpa proses seleksi terbuka. Sikap anggota tim kepegawaian yang tepat adalah...",
+    "options": [
+      "Menyetujuinya segera agar posisi yang kosong cepat terisi tanpa repot.",
+      "Mengingatkan dengan sopan perlunya seleksi terbuka dan objektif berbasis kompetensi sesuai ketentuan.",
+      "Menyusun pengumuman seleksi palsu yang hanya terpasang satu jam agar syarat terlihat terpenuhi.",
+      "Mengalihkan perekrutan ke unit lain agar tidak bertanggung jawab langsung.",
+      "Menyetujui usulan jika keponakan pejabat berjanji akan bekerja keras."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sistem merit menuntut pengisian jabatan berbasis kualifikasi, kompetensi, dan kinerja melalui seleksi yang transparan, bukan hubungan kekerabatan.",
+    "explanationShort": "Sistem merit menuntut pengisian jabatan berbasis kualifikasi, kompetensi, dan kinerja melalui seleksi yang transparan, bukan hubungan kekerabatan.",
+    "explanationFull": "Sistem merit menuntut pengisian jabatan berbasis kualifikasi, kompetensi, dan kinerja melalui seleksi yang transparan, bukan hubungan kekerabatan.",
+    "explanationBeginner": "Pilih seleksi terbuka berbasis kompetensi dan sampaikan secara profesional.",
+    "whyCorrect": "Opsi B menegakkan prinsip meritokrasi dan mencegah praktik nepotisme.",
+    "shortcutMethod": "Mendesak ≠ alasan melanggar transparansi seleksi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kedesakan tidak membenarkan pengabaian aturan rekrutmen.",
+      "Tepat: tegas menjaga sistem merit secara santun.",
+      "Seleksi formalitas palsu adalah manipulasi administrasi.",
+      "Melempar tanggung jawab tidak memperbaiki penyimpangan.",
+      "Janji subjektif tidak menggantikan penilaian kompetensi objektif."
+    ],
+    "commonMistakes": "Menganggap tekanan waktu membolehkan penunjukan kerabat.",
+    "keyConcept": "Sistem merit menjaga mutu layanan dan keadilan kesempatan kerja.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip sistem merit ASN."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-020",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Tanggung Jawab Anggaran",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Menjelang penutupan tahun anggaran, tersisa dana kegiatan yang tidak terserap karena efisiensi kerja. Usulan sebagian anggota tim adalah mengadakan perjalanan keluar kota yang tidak mendesak agar serapan mendekati 100%. Respons paling tepat adalah...",
+    "options": [
+      "Menyetujui usulan karena anggaran sisa dikhawatirkan akan dipangkas tahun depan.",
+      "Menolak kegiatan fiktif atau tidak prioritas dan melaporkan sisa anggaran efisiensi sesuai prosedur.",
+      "Mengalihkan dana untuk pembelian suvenir mewah bagi seluruh peserta rapat internal.",
+      "Memecah biaya perjalanan menjadi beberapa kegiatan kecil agar tidak mencolok.",
+      "Mencatat pembayaran seolah-olah kegiatan telah terlaksana padahal ditunda."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Efisiensi yang sah dan pelaporan jujur jauh lebih bernilai daripada menghabiskan uang negara demi angka serapan semata.",
+    "explanationShort": "Efisiensi yang sah dan pelaporan jujur jauh lebih bernilai daripada menghabiskan uang negara demi angka serapan semata.",
+    "explanationFull": "Efisiensi yang sah dan pelaporan jujur jauh lebih bernilai daripada menghabiskan uang negara demi angka serapan semata.",
+    "explanationBeginner": "Tolak pemborosan akhir tahun; uang negara harus memberi manfaat nyata.",
+    "whyCorrect": "Opsi B menjunjung akuntabilitas keuangan negara dan pencegahan pemborosan.",
+    "shortcutMethod": "Kinerja keuangan ≠ asal habis 100%.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Ketakutan anggaran dipotong bukan alasan memboroskan uang publik.",
+      "Tepat: efisien, jujur, dan taat prosedur.",
+      "Belanja suvenir mewah tidak berorientasi pada manfaat masyarakat.",
+      "Memecah belanja untuk menghindari pengawasan melanggar aturan pengadaan.",
+      "Pencatatan fiktif merupakan pelanggaran serius keuangan negara."
+    ],
+    "commonMistakes": "Menyamakan keberhasilan kinerja semata-mata dengan tingginya serapan anggaran.",
+    "keyConcept": "Integritas fiskal = efisiensi, manfaat publik, dan pelaporan apa adanya.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Prinsip akuntabilitas keuangan publik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-021",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Konsistensi Aturan",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Seorang tamu penting meminta dilayani tanpa mengambil nomor antrean di loket pelayanan yang sedang ramai oleh warga lansia dan ibu hamil. Sikap petugas loket paling tepat adalah...",
+    "options": [
+      "Mempersilakan tamu tersebut maju lebih dulu demi menjaga nama baik kantor.",
+      "Meminta tamu mengikuti antrean dengan ramah, kecuali terdapat kondisi prioritas resmi yang berlaku bagi semua warga.",
+      "Menegur tamu dengan suara keras di depan antrean agar memberi efek jera.",
+      "Menutup loket sementara agar perdebatan tidak disaksikan pengunjung lain.",
+      "Menyuruh rekan kerja melayani tamu tersebut di ruang belakang secara diam-diam."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Persamaan perlakuan di depan layanan publik (non-diskriminatif) harus dijalankan konsisten, ramah, dan tanpa hak istimewa pribadi.",
+    "explanationShort": "Persamaan perlakuan di depan layanan publik (non-diskriminatif) harus dijalankan konsisten, ramah, dan tanpa hak istimewa pribadi.",
+    "explanationFull": "Persamaan perlakuan di depan layanan publik (non-diskriminatif) harus dijalankan konsisten, ramah, dan tanpa hak istimewa pribadi.",
+    "explanationBeginner": "Terapkan aturan yang sama secara sopan dan manusiawi.",
+    "whyCorrect": "Opsi B menjaga keadilan antrean sekaligus ketenangan ruang pelayanan.",
+    "shortcutMethod": "Tegas pada aturan + santun dalam bahasa.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Perlakuan istimewa mencederai kepercayaan warga yang telah menunggu tertib.",
+      "Tepat: adil, konsisten, dan komunikatif.",
+      "Nada keras memicu eskalasi konflik yang tidak perlu.",
+      "Menutup loket merugikan banyak pengunjung lainnya.",
+      "Layanan diam-diam di belakang tetap menciptakan ketidakadilan."
+    ],
+    "commonMistakes": "Mengira ketegasan harus ditunjukkan dengan sikap kasar.",
+    "keyConcept": "Integritas pelayanan memadukan ketegasan prinsip dan keramahan sikap.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Standar pelayanan publik non-diskriminatif."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-022",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Kerahasiaan Data",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Seorang teman lama meminta alamat rumah dan nomor telepon seorang warga dari basis data instansi dengan alasan ingin bersilaturahmi. Tindakan yang mencerminkan integritas adalah...",
+    "options": [
+      "Memberikannya karena teman lama dipercaya tidak akan menyalahgunakannya.",
+      "Menolak secara sopan dan menjelaskan bahwa data pribadi warga wajib dilindungi sesuai ketentuan.",
+      "Memberikan sebagian data saja seperti alamat kelurahan dan tanggal lahir.",
+      "Meminta teman menghubungi rekan bagian arsip agar tidak melibatkan Anda.",
+      "Mengirim tangkapan layar data lalu segera menghapus pesan tersebut."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Data pribadi warga di tangan pemerintah hanya boleh digunakan untuk tujuan pelayanan resmi dan dilindungi dari akses tidak berwenang.",
+    "explanationShort": "Data pribadi warga di tangan pemerintah hanya boleh digunakan untuk tujuan pelayanan resmi dan dilindungi dari akses tidak berwenang.",
+    "explanationFull": "Data pribadi warga di tangan pemerintah hanya boleh digunakan untuk tujuan pelayanan resmi dan dilindungi dari akses tidak berwenang.",
+    "explanationBeginner": "Jangan pernah membagikan data pribadi warga untuk alasan pribadi.",
+    "whyCorrect": "Opsi B mematuhi etika kerahasiaan informasi dan perlindungan data pribadi.",
+    "shortcutMethod": "Kepercayaan pertemanan ≠ kewenangan mengakses data publik.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hubungan pribadi tidak memberi izin hukum atas data warga.",
+      "Tepat: melindungi privasi masyarakat.",
+      "Potongan data pribadi tetap melanggar kerahasiaan.",
+      "Mengarahkan teman ke rekan lain tetap memfasilitasi kebocoran.",
+      "Menghapus pesan tidak menghilangkan pelanggaran yang sudah terjadi."
+    ],
+    "commonMistakes": "Menganggap berbagi data untuk niat baik tidak berbahaya.",
+    "keyConcept": "Perlindungan data pribadi adalah kewajiban hukum dan moral aparatur.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konteks umum perlindungan data pribadi."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-023",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Tanggung Jawab Kesalahan",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Saat mengirim surat edaran melalui email, seorang petugas tidak sengaja melampirkan draf internal yang masih berisi catatan revisi. Tindakan pertama yang paling tepat adalah...",
+    "options": [
+      "Berdiam diri berharap tidak ada penerima yang membuka lampiran tersebut.",
+      "Segera melaporkan insiden kepada atasan, mengirim surat koreksi resmi, dan mengecek potensi dampak informasi.",
+      "Menghapus email dari kotak terkirim sendiri lalu menganggap masalah selesai.",
+      "Menyalahkan pembaruan perangkat lunak komputer atas kesalahan lampiran.",
+      "Mengirim lampiran palsu tambahan agar penerima bingung menentukan versi."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kesalahan manusiawi harus ditangani secara bertanggung jawab, transparan, dan cepat guna meminimalkan dampak.",
+    "explanationShort": "Kesalahan manusiawi harus ditangani secara bertanggung jawab, transparan, dan cepat guna meminimalkan dampak.",
+    "explanationFull": "Kesalahan manusiawi harus ditangani secara bertanggung jawab, transparan, dan cepat guna meminimalkan dampak.",
+    "explanationBeginner": "Akui segera, lapor, kirim koreksi resmi, dan mitigasi risiko.",
+    "whyCorrect": "Opsi B menunjukkan akuntabilitas dan menjaga kepercayaan penerima surat.",
+    "shortcutMethod": "Respons cepat dan jujur menekan risiko jauh lebih efektif daripada diam.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Diam justru memperbesar peluang penyalahgunaan draf keliru.",
+      "Tepat: jujur, proaktif, dan bertanggung jawab.",
+      "Menghapus dari kotak terkirim tidak menarik kembali pesan di sisi penerima.",
+      "Menyalahkan alat menghindari tanggung jawab pribadi.",
+      "Menambah file membingungkan justru merusak profesionalisme."
+    ],
+    "commonMistakes": "Berharap kesalahan tidak diketahui orang lain.",
+    "keyConcept": "Integritas diukur dari bagaimana kita memperbaiki kekeliruan secara terbuka.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Etika penanganan insiden kerja."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-024",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "topic": "Kepatuhan Kode Etik",
+    "competency": "Penalaran terapan Integritas dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Sebuah penelitian internal menunjukkan bahwa prosedur lama menyulitkan warga, tetapi perubahan prosedur belum disahkan pimpinan. Tindakan paling berintegritas bagi staf pelaksana adalah...",
+    "options": [
+      "Mengubah prosedur sendiri tanpa izin karena merasa tujuannya baik bagi warga.",
+      "Tetap menjalankan prosedur sah sambil menyusun usulan perbaikan berbasis bukti untuk diajukan secara resmi.",
+      "Menolak melayani warga sampai pimpinan menerbitkan regulasi baru.",
+      "Mengeluhkan prosedur tersebut langsung kepada media massa dengan identitas instansi.",
+      "Menyalin praktik dari instansi lain tanpa menyesuaikan kerangka hukum sendiri."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Integritas memadukan kepatuhan terhadap aturan yang masih berlaku dengan keberanian mengusulkan pembaruan secara konstruktif.",
+    "explanationShort": "Integritas memadukan kepatuhan terhadap aturan yang masih berlaku dengan keberanian mengusulkan pembaruan secara konstruktif.",
+    "explanationFull": "Integritas memadukan kepatuhan terhadap aturan yang masih berlaku dengan keberanian mengusulkan pembaruan secara konstruktif.",
+    "explanationBeginner": "Patuhi aturan berjalan + usulkan perbaikan resmi berbasis data.",
+    "whyCorrect": "Opsi B menghindari pelanggaran wewenang sekaligus mendorong reformasi layanan.",
+    "shortcutMethod": "Inovasi birokrasi harus tetap sah secara prosedural.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mengubah aturan sepihak melampaui wewenang dan berisiko hukum.",
+      "Tepat: tertib hukum dan proaktif memperbaiki layanan.",
+      "Menghentikan layanan merugikan masyarakat.",
+      "Membuka masalah internal tanpa jalur koreksi tidak profesional.",
+      "Adopsi mentah berisiko tidak sesuai mandat hukum instansi."
+    ],
+    "commonMistakes": "Mengira tujuan baik membenarkan pelanggaran prosedur resmi.",
+    "keyConcept": "Perbaikan sistem dilakukan melalui usulan resmi, bukan tindakan sepihak.",
+    "referenceMeta": {
+      "source": "Prinsip integritas, etika publik, & tata kelola pemerintahan bersih (UU ASN 20/2023 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Keseimbangan kepatuhan dan inovasi."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-025",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Kesiapsiagaan Digital",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Di era digital, salah satu ancaman nonmiliter paling sering dihadapi aparatur negara adalah serangan phishing dan kebocoran dokumen kerja. Wujud bela negara paling relevan di meja kerja adalah...",
+    "options": [
+      "Membagikan kata sandi akun kerja kepada rekan satu tim agar mudah diakses saat sibuk.",
+      "Menerapkan autentikasi ganda, memverifikasi tautan mencurigakan, dan menjaga perangkat dinas tetap mutakhir.",
+      "Mengunduh aplikasi bajakan supaya pekerjaan desain cepat selesai tanpa menunggu lisensi.",
+      "Menggunakan jaringan Wi-Fi publik terbuka untuk mengirim dokumen rahasia tanpa perlindungan.",
+      "Menonaktifkan pembaruan keamanan karena dianggap memperlambat komputer."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bela negara modern mencakup keamanan siber untuk melindungi data dan kedaulatan informasi negara dari ancaman nonmiliter.",
+    "explanationShort": "Bela negara modern mencakup keamanan siber untuk melindungi data dan kedaulatan informasi negara dari ancaman nonmiliter.",
+    "explanationFull": "Bela negara modern mencakup keamanan siber untuk melindungi data dan kedaulatan informasi negara dari ancaman nonmiliter.",
+    "explanationBeginner": "Keamanan siber dasar = bagian nyata bela negara ASN.",
+    "whyCorrect": "Opsi B mencegah kebocoran informasi vital secara aktif dan bertanggung jawab.",
+    "shortcutMethod": "Kunci: MFA, cek tautan, update keamanan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Berbagi kata sandi menghilangkan jejak tanggung jawab dan membuka celah.",
+      "Tepat: langkah preventif perlindungan aset informasi negara.",
+      "Software bajakan rawan menyisipkan malware berbahaya.",
+      "Wi-Fi publik terbuka memudahkan penyadapan data dinas.",
+      "Menonaktifkan update membiarkan celah keamanan terbuka."
+    ],
+    "commonMistakes": "Menganggap bela negara hanya terkait angkat senjata.",
+    "keyConcept": "Kesadaran bela negara mencakup perlindungan ruang digital dan data publik.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Ancaman nonmiliter siber."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-026",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Lawan Disinformasi",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Menjelang peluncuran program vaksinasi nasional, beredar pesan berantai yang mengutip informasi menyesatkan sehingga membuat warga enggan berpartisipasi. Tindakan bela negara yang tepat adalah...",
+    "options": [
+      "Meneruskan pesan tersebut ke grup keluarga dengan tambahan \"belum tentu benar\".",
+      "Memverifikasi fakta melalui kanal resmi kesehatan lalu membagikan klarifikasi ringkas dengan bahasa tenang.",
+      "Memaki penyebar pesan di kolom komentar publik agar merasa malu.",
+      "Mengabaikan sepenuhnya karena menganggap tugas klarifikasi hanya milik kementerian kesehatan.",
+      "Menutup akses seluruh grup komunikasi warga tanpa memberikan informasi pengganti."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Melawan disinformasi menjaga ketahanan kesehatan masyarakat dan stabilitas sosial sebagai bagian dari peran aktif warga negara.",
+    "explanationShort": "Melawan disinformasi menjaga ketahanan kesehatan masyarakat dan stabilitas sosial sebagai bagian dari peran aktif warga negara.",
+    "explanationFull": "Melawan disinformasi menjaga ketahanan kesehatan masyarakat dan stabilitas sosial sebagai bagian dari peran aktif warga negara.",
+    "explanationBeginner": "Saring sebelum berbagi + rujuk sumber resmi dengan bahasa tenang.",
+    "whyCorrect": "Opsi B membantu memutus rantai hoaks tanpa memicu konflik.",
+    "shortcutMethod": "Verifikasi fakta + klarifikasi santun = bela negara informasi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Meneruskan pesan menyesatkan tetap memperluas penyebaran hoaks.",
+      "Tepat: faktual, tenang, dan bertanggung jawab.",
+      "Bahasa agresif memperkeruh suasana dan membuat warga defensif.",
+      "Ketahanan masyarakat adalah tanggung jawab bersama.",
+      "Menutup informasi tidak memberi pemahaman benar kepada warga."
+    ],
+    "commonMistakes": "Mengira menambahkan catatan keraguan saat meneruskan hoaks sudah aman.",
+    "keyConcept": "Literasi digital dan klarifikasi resmi memperkuat ketahanan nasional.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai kesadaran berbangsa dan bernegara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-027",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Kesiapsiagaan Bencana",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Sebuah sekolah berada di kawasan rawan gempa. Kepala sekolah meminta guru menyiapkan simulasi evakuasi rutin meski belum pernah terjadi gempa besar di sana. Kebijakan ini mencerminkan nilai bela negara berupa...",
+    "options": [
+      "Ketakutan berlebihan yang tidak perlu dilakukan sebelum kejadian nyata.",
+      "Kemampuan awal bela negara dalam bentuk kesiapsiagaan menghadapi ancaman nonmiliter demi keselamatan warga.",
+      "Pemborosan jam pelajaran yang seharusnya difokuskan pada ujian tertulis.",
+      "Tindakan administratif semata yang cukup dijalankan sekali dalam lima tahun.",
+      "Pengalihan tugas penuh badan penanggulangan bencana kepada guru kelas."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kesiapsiagaan bencana meningkatkan daya tahan masyarakat dan menyelamatkan jiwa; itu termasuk pengamalan kemampuan awal bela negara.",
+    "explanationShort": "Kesiapsiagaan bencana meningkatkan daya tahan masyarakat dan menyelamatkan jiwa; itu termasuk pengamalan kemampuan awal bela negara.",
+    "explanationFull": "Kesiapsiagaan bencana meningkatkan daya tahan masyarakat dan menyelamatkan jiwa; itu termasuk pengamalan kemampuan awal bela negara.",
+    "explanationBeginner": "Latihan kesiapsiagaan = investasi keselamatan, bukan ketakutan.",
+    "whyCorrect": "Opsi B menempatkan kesiapsiagaan bencana dalam kerangka perlindungan warga.",
+    "shortcutMethod": "Kunci: preventif, keselamatan jiwa, ketahanan komunitas.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Persiapan dini justru mengurangi kepanikan saat bencana.",
+      "Tepat: wujud nyata kemampuan awal bela negara.",
+      "Keselamatan jiwa selalu menjadi prioritas utama.",
+      "Simulasi harus rutin agar respons menjadi refleks yang aman.",
+      "Mitigasi bencana memerlukan kolaborasi semua pihak."
+    ],
+    "commonMistakes": "Mengira ancaman bencana tidak termasuk ruang lingkup bela negara.",
+    "keyConcept": "Bela negara melindungi segenap bangsa dari ancaman militer maupun nonmiliter.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konteks ketahanan masyarakat."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-028",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Cinta Tanah Air",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Manakah tindakan sehari-hari berikut yang paling tepat menunjukkan nilai rela berkorban untuk bangsa dan negara pada lingkungan pelayanan masyarakat?",
+    "options": [
+      "Menunda pelayanan warga selama dua jam karena tidak ada rekan yang mengingatkan.",
+      "Tetap menyelesaikan layanan darurat warga di luar jam rutin saat terjadi gangguan mendesak sesuai prosedur.",
+      "Menolak membantu unit lain yang kewalahan karena bukan uraian tugas pribadi.",
+      "Mengeluhkan beban kerja di hadapan warga yang sedang menunggu antrean.",
+      "Meminta imbalan tambahan kepada warga agar pelayanan darurat dipercepat."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Rela berkorban berarti bersedia mendahulukan kepentingan masyarakat dan bangsa melampaui kenyamanan pribadi secara proporsional dan prosedural.",
+    "explanationShort": "Rela berkorban berarti bersedia mendahulukan kepentingan masyarakat dan bangsa melampaui kenyamanan pribadi secara proporsional dan prosedural.",
+    "explanationFull": "Rela berkorban berarti bersedia mendahulukan kepentingan masyarakat dan bangsa melampaui kenyamanan pribadi secara proporsional dan prosedural.",
+    "explanationBeginner": "Utamakan kepentingan publik di saat mendesak secara profesional.",
+    "whyCorrect": "Opsi B mencerminkan dedikasi pelayanan publik di situasi darurat.",
+    "shortcutMethod": "Rela berkorban ≠ bekerja tanpa aturan; tetap sesuai prosedur.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Penundaan tanpa alasan merugikan hak warga.",
+      "Tepat: mendahulukan keselamatan/kebutuhan mendesak warga.",
+      "Sikap terkotak-kotak menghambat efektivitas negara.",
+      "Mengeluh di depan warga menurunkan kepercayaan publik.",
+      "Meminta imbalan tambahan adalah pungutan liar."
+    ],
+    "commonMistakes": "Menganggap pengabdian hanya bermakna saat kondisi perang.",
+    "keyConcept": "Bela negara ASN diwujudkan melalui dedikasi profesional kepada masyarakat.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai rela berkorban."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-029",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Kesetiaan pada Pancasila",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Seorang penggerak komunitas menolak bekerja sama dengan kelompok yang memaksakan ideologi tunggal yang bertentangan dengan Pancasila dan mengajak membenci kelompok lain. Sikap tersebut mencerminkan...",
+    "options": [
+      "Intoleransi terhadap kebebasan berekspresi tanpa batas.",
+      "Keyakinan pada Pancasila sebagai ideologi negara untuk menjaga persatuan dan keutuhan NKRI.",
+      "Keinginan menutup semua diskusi sosial di tingkat masyarakat.",
+      "Keberpihakan pada kepentingan ekonomi pribadi di atas solidaritas.",
+      "Penolakan terhadap seluruh bentuk perbedaan pendapat di ruang publik."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pancasila adalah konsensus dasar negara. Menolak ideologi yang mengancam persatuan serta menyebar kebencian merupakan bentuk pengamanan ideologi bangsa.",
+    "explanationShort": "Pancasila adalah konsensus dasar negara. Menolak ideologi yang mengancam persatuan serta menyebar kebencian merupakan bentuk pengamanan ideologi bangsa.",
+    "explanationFull": "Pancasila adalah konsensus dasar negara. Menolak ideologi yang mengancam persatuan serta menyebar kebencian merupakan bentuk pengamanan ideologi bangsa.",
+    "explanationBeginner": "Kebebasan berpendapat tetap dibatasi konstitusi dan penghormatan hak orang lain.",
+    "whyCorrect": "Opsi B membedakan antara perbedaan pendapat sehat dan ideologi destruktif.",
+    "shortcutMethod": "Bedakan: dialog perbedaan (didukung) vs pemaksaan anti-Pancasila (ditolak).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kebebasan berekspresi tidak membenarkan ujaran kebencian atau penghancuran konstitusi.",
+      "Tepat: melindungi Pancasila secara konstitusional.",
+      "Diskusi sosial sehat tetap penting selama menghormati kebhinekaan.",
+      "Penolakan ini berdasar nilai kebangsaan, bukan ekonomi pribadi.",
+      "Menolak kekerasan ideologis bukan menolak seluruh perbedaan pendapat."
+    ],
+    "commonMistakes": "Menyamakan kebebasan berbicara dengan pembiaran ujaran kebencian.",
+    "keyConcept": "Setia pada Pancasila berarti menjaga ruang demokrasi tetap damai dan konstitusional.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai setia kepada Pancasila."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-030",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Ketahanan Pangan",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Sebuah desa memanfaatkan lahan kosong pekarangan untuk menanam sayuran bergizi bersama warga guna mengurangi ketergantungan pasokan luar daerah. Inisiatif ini mendukung bela negara terutama pada aspek...",
+    "options": [
+      "Penguatan persenjataan pertahanan wilayah perbatasan.",
+      "Ketahanan pangan lokal dan kemandirian ekonomi masyarakat sebagai bagian pertahanan nonmiliter.",
+      "Penyeragaman konsumsi makanan di seluruh wilayah Indonesia.",
+      "Penghapusan seluruh aktivitas perdagangan antardaerah.",
+      "Penggantian total peran pemerintah pusat oleh kelompok tani desa."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ketahanan pangan adalah pilar penting keamanan nonmiliter karena menjamin stabilitas hidup dan daya tahan masyarakat saat krisis pasokan.",
+    "explanationShort": "Ketahanan pangan adalah pilar penting keamanan nonmiliter karena menjamin stabilitas hidup dan daya tahan masyarakat saat krisis pasokan.",
+    "explanationFull": "Ketahanan pangan adalah pilar penting keamanan nonmiliter karena menjamin stabilitas hidup dan daya tahan masyarakat saat krisis pasokan.",
+    "explanationBeginner": "Kemandirian pangan masyarakat = ketahanan nonmiliter.",
+    "whyCorrect": "Opsi B tepat mengaitkan kemandirian pangan dengan konsep bela negara modern.",
+    "shortcutMethod": "Pangan, energi, dan air = pilar ketahanan nasional nonmiliter.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Berkebun desa tidak terkait langsung dengan persenjataan.",
+      "Tepat: memperkuat ketahanan nasional dari tingkat komunitas.",
+      "Keberagaman pangan lokal justru perlu dilestarikan.",
+      "Perdagangan antardaerah tetap penting untuk pemerataan.",
+      "Pemerintah dan masyarakat bekerja bersama, bukan saling menggantikan."
+    ],
+    "commonMistakes": "Membatasi makna pertahanan negara hanya pada aspek militer.",
+    "keyConcept": "Ketahanan masyarakat di sektor pangan memperkuat kedaulatan bangsa.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Aspek nonmiliter bela negara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-031",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Ketaatan Hukum",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Seorang pengendara tetap berhenti pada lampu merah di persimpangan sepi saat dini hari walaupun tidak ada kamera pengawas atau petugas. Perilaku tersebut mencerminkan kesadaran bernegara karena...",
+    "options": [
+      "Takut kehilangan kendaraan apabila tiba-tiba ada razia tersembunyi.",
+      "Kepatuhan hukum yang tumbuh dari kesadaran menjaga keselamatan bersama dan ketertiban umum.",
+      "Kebiasaan pasif karena tidak mengetahui rute jalan alternatif.",
+      "Harapan mendapat penghargaan masyarakat atas perilaku taat aturan.",
+      "Keinginan menghindari kritik dari penumpang di dalam kendaraan."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kesadaran berbangsa dan bernegara tampak ketika hukum ditaati karena kesadaran moral dan keselamatan kolektif, bukan semata rasa takut diawasi.",
+    "explanationShort": "Kesadaran berbangsa dan bernegara tampak ketika hukum ditaati karena kesadaran moral dan keselamatan kolektif, bukan semata rasa takut diawasi.",
+    "explanationFull": "Kesadaran berbangsa dan bernegara tampak ketika hukum ditaati karena kesadaran moral dan keselamatan kolektif, bukan semata rasa takut diawasi.",
+    "explanationBeginner": "Taat aturan saat sepi = kesadaran hukum sejati.",
+    "whyCorrect": "Opsi B menempatkan keselamatan publik dan kesadaran warga di atas rasa takut sanksi.",
+    "shortcutMethod": "Kunci: kesadaran internal + keselamatan bersama.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kepatuhan karena takut sanksi bersifat sementara.",
+      "Tepat: refleksi kesadaran bernegara yang matang.",
+      "Tidak terkait langsung dengan rute alternatif.",
+      "Ketaatan hukum merupakan kewajiban, bukan pencari pujian.",
+      "Kesadaran sejati tidak bergantung pada kehadiran pengamat."
+    ],
+    "commonMistakes": "Menilai kepatuhan hanya bermakna jika ada petugas.",
+    "keyConcept": "Kesadaran hukum mandiri menopang ketertiban nasional.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai kesadaran berbangsa dan bernegara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-032",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Peran Generasi Muda",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Mahasiswa teknik dari berbagai daerah berkolaborasi merancang panel surya sederhana untuk menerangi dermaga desa pulau terluar. Makna bela negara paling menonjol dalam kegiatan tersebut adalah...",
+    "options": [
+      "Menyelesaikan kewajiban kuliah semata tanpa peduli keberlanjutan alat.",
+      "Menggabungkan penguasaan ilmu pengetahuan dan kolaborasi lintas daerah untuk memperkuat wilayah perbatasan.",
+      "Menggantikan tugas seluruh kementerian energi dengan proyek mahasiswa sementara.",
+      "Membatasi manfaat teknologi hanya bagi warga asli asal kampus.",
+      "Mengabaikan keselamatan instalasi listrik agar biaya pembuatan lebih murah."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Inovasi ilmiah yang menjawab kebutuhan wilayah terluar merupakan wujud nyata bela negara sekaligus penguatan ketahanan nasional.",
+    "explanationShort": "Inovasi ilmiah yang menjawab kebutuhan wilayah terluar merupakan wujud nyata bela negara sekaligus penguatan ketahanan nasional.",
+    "explanationFull": "Inovasi ilmiah yang menjawab kebutuhan wilayah terluar merupakan wujud nyata bela negara sekaligus penguatan ketahanan nasional.",
+    "explanationBeginner": "Kontribusi sesuai keahlian untuk kebutuhan strategis bangsa = bela negara.",
+    "whyCorrect": "Opsi B menunjukkan pengabdian berbasis kompetensi untuk daerah terluar.",
+    "shortcutMethod": "Ilmu + kolaborasi + kepedulian wilayah terluar.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Bela negara berorientasi pada manfaat nyata yang berkelanjutan.",
+      "Tepat: mengaitkan inovasi dengan penguatan pulau terluar.",
+      "Proyek ini bersifat kolaboratif, bukan mengambil alih kewenangan negara.",
+      "Manfaat inovasi harus dinikmati seluruh warga setempat.",
+      "Keselamatan tetap syarat mutlak setiap rekayasa teknik."
+    ],
+    "commonMistakes": "Menganggap inovasi kampus hanya bernilai akademis, bukan kebangsaan.",
+    "keyConcept": "Setiap warga negara dapat membela negara melalui keahliannya masing-masing.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Konsep bela negara sesuai profesi."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-033",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Waspada Radikalisasi",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Jika seorang rekan mulai terpapar materi daring yang mendorong penolakan terhadap konstitusi dan permusuhan terhadap kelompok warga tertentu, langkah awal paling bijak adalah...",
+    "options": [
+      "Menyebarkan percakapan pribadinya ke grup besar agar langsung dikucilkan.",
+      "Mengajak berdialog tenang berbasis nilai kebangsaan serta melapor ke pembina/saluran resmi bila mengarah pada ancaman nyata.",
+      "Membiarkan tanpa peduli karena dianggap urusan pribadi yang tidak menyangkut kantor.",
+      "Ikut menonton konten tersebut agar merasa memiliki sudut pandang yang seimbang.",
+      "Mengeluarkan ancaman langsung kepadanya agar segera berhenti."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pencegahan dini terhadap ekstremisme mengutamakan dialog persuasif, literasi nilai konstitusi, serta pelaporan prosedural ketika muncul indikasi ancaman.",
+    "explanationShort": "Pencegahan dini terhadap ekstremisme mengutamakan dialog persuasif, literasi nilai konstitusi, serta pelaporan prosedural ketika muncul indikasi ancaman.",
+    "explanationFull": "Pencegahan dini terhadap ekstremisme mengutamakan dialog persuasif, literasi nilai konstitusi, serta pelaporan prosedural ketika muncul indikasi ancaman.",
+    "explanationBeginner": "Cegah dini: dialog tenang + eskalasi resmi bila berisiko.",
+    "whyCorrect": "Opsi B efektif, manusiawi, dan tetap menjaga keamanan organisasi serta masyarakat.",
+    "shortcutMethod": "Hindari pengucilan agresif maupun pembiaran total.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mempermalukan di grup justru mempercepat keterasingan dan radikalisasi.",
+      "Tepat: preventif, proporsional, dan prosedural.",
+      "Pembiaran membuka risiko penyebaran paham berbahaya di lingkungan kerja.",
+      "Mengonsumsi konten kekerasan berisiko memperluas paparan.",
+      "Ancaman pribadi memperburuk konflik dan tidak menyelesaikan masalah."
+    ],
+    "commonMistakes": "Mengira mengucilkan rekan adalah cara tercepat menyelesaikan radikalisasi.",
+    "keyConcept": "Bela negara melawan ekstremisme melalui pencegahan dini dan jalur resmi.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pencegahan radikalisme."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-034",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Pelayanan Kesehatan",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Tenaga kesehatan yang bersedia bertugas pada daerah kepulauan terpencil dengan keterbatasan sarana tetap menjaga standar layanan dasar pasien. Hal ini menunjukkan bela negara dalam bentuk...",
+    "options": [
+      "Menerima keterbatasan dengan mengurangi hak pasien memperoleh layanan aman.",
+      "Pengabdian profesi untuk menjamin hak konstitusional warga negara di seluruh pelosok.",
+      "Menunggu fasilitas setara kota besar sebelum mulai memeriksa pasien.",
+      "Memilih menangani pasien tertentu berdasarkan kedekatan asal daerah.",
+      "Menolak melapor kekurangan sarana karena khawatir terlihat tidak mandiri."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Menghadirkan pelayanan dasar di wilayah terpencil melindungi martabat dan hak hidup warga sekaligus memperkokoh kehadiran negara.",
+    "explanationShort": "Menghadirkan pelayanan dasar di wilayah terpencil melindungi martabat dan hak hidup warga sekaligus memperkokoh kehadiran negara.",
+    "explanationFull": "Menghadirkan pelayanan dasar di wilayah terpencil melindungi martabat dan hak hidup warga sekaligus memperkokoh kehadiran negara.",
+    "explanationBeginner": "Menjaga layanan dasar di daerah sulit + laporkan kebutuhan sarana.",
+    "whyCorrect": "Opsi B tepat menangkap makna bela negara melalui profesi kesehatan.",
+    "shortcutMethod": "Dedikasi profesi + kesetaraan hak warga.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hak pasien atas layanan aman tidak boleh dikurangi.",
+      "Tepat: memastikan kehadiran negara bagi warga kepulauan.",
+      "Menunda pelayanan darurat membahayakan keselamatan pasien.",
+      "Layanan kesehatan wajib bebas diskriminasi.",
+      "Melaporkan kebutuhan sarana penting untuk perbaikan dukungan negara."
+    ],
+    "commonMistakes": "Mengira pengabdian di daerah terpencil berarti diam saja atas kekurangan fasilitas.",
+    "keyConcept": "Pengabdian profesi disertai advokasi sarana memperkuat layanan nasional.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Kehadiran negara di daerah 3T."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-035",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Lingkungan Hidup",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Mengapa penghematan energi listrik dan pengurangan sampah plastik di kantor pemerintah dapat dikaitkan dengan semangat cinta tanah air?",
+    "options": [
+      "Karena menghemat sumber daya alam menjaga keberlanjutan lingkungan hidup generasi penerus bangsa.",
+      "Karena kantor pemerintah dilarang menggunakan perangkat elektronik modern.",
+      "Karena sampah plastik hanya berbahaya bagi negara-negara industri maju.",
+      "Karena penghematan energi menghapus seluruh kebutuhan anggaran negara.",
+      "Karena tindakan kecil tidak pernah memiliki dampak jika tidak diikuti undang-undang baru."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Menjaga kelestarian lingkungan dan efisiensi sumber daya alam adalah bentuk kecintaan pada tanah air serta tanggung jawab lintas generasi.",
+    "explanationShort": "Menjaga kelestarian lingkungan dan efisiensi sumber daya alam adalah bentuk kecintaan pada tanah air serta tanggung jawab lintas generasi.",
+    "explanationFull": "Menjaga kelestarian lingkungan dan efisiensi sumber daya alam adalah bentuk kecintaan pada tanah air serta tanggung jawab lintas generasi.",
+    "explanationBeginner": "Cinta tanah air mencakup merawat bumi Indonesia.",
+    "whyCorrect": "Opsi A menunjukkan hubungan langsung antara keberlanjutan sumber daya dan cinta tanah air.",
+    "shortcutMethod": "Kunci: keberlanjutan lingkungan + tanggung jawab generasi mendatang.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: selaras dengan nilai cinta tanah air.",
+      "Penghematan bukan larangan memakai teknologi modern.",
+      "Dampak polusi plastik mengancam ekosistem Indonesia juga.",
+      "Anggaran tetap dibutuhkan, tetapi menjadi jauh lebih efisien.",
+      "Kebiasaan kolektif kecil berdampak besar bagi efisiensi nasional."
+    ],
+    "commonMistakes": "Meremehkan tindakan ekologis sehari-hari sebagai bagian kecil tanpa makna kebangsaan.",
+    "keyConcept": "Lingkungan sehat adalah aset strategis jangka panjang bangsa.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Cinta tanah air ekologis."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-036",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "topic": "Persatuan Saat Krisis",
+    "competency": "Penalaran terapan Bela Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Ketika terjadi kelangkaan bahan pokok lokal akibat gangguan cuaca ekstrem, perilaku pedagang dan warga yang paling mencerminkan ketahanan nasional adalah...",
+    "options": [
+      "Menimbun pasokan sebanyak mungkin agar kebutuhan keluarga terjamin setahun penuh.",
+      "Membeli sesuai kebutuhan wajar, mendukung distribusi merata, serta menghindari penyebaran rumor kepanikan.",
+      "Menjual kembali barang kebutuhan dasar dengan kenaikan harga berlipat ganda.",
+      "Memblokir pengiriman logistik agar hanya warga satu kampung yang boleh membeli.",
+      "Mengabaikan imbauan pemerintah daerah karena dianggap membatasi keuntungan bebas."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kepanikan membeli (panic buying) dan penimbunan memperparah krisis. Ketahanan nasional menuntut sikap tenang, jujur, dan saling menjaga.",
+    "explanationShort": "Kepanikan membeli (panic buying) dan penimbunan memperparah krisis. Ketahanan nasional menuntut sikap tenang, jujur, dan saling menjaga.",
+    "explanationFull": "Kepanikan membeli (panic buying) dan penimbunan memperparah krisis. Ketahanan nasional menuntut sikap tenang, jujur, dan saling menjaga.",
+    "explanationBeginner": "Beli wajar + distribusi adil + jangan sebar panik.",
+    "whyCorrect": "Opsi B mencegah kelangkaan buatan dan menjaga stabilitas sosial.",
+    "shortcutMethod": "Stabilitas pasokan bergantung pada disiplin kolektif masyarakat.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menimbun barang mempercepat kelangkaan bagi warga lain.",
+      "Tepat: menahan kepanikan dan memperkuat ketahanan bersama.",
+      "Mengambil keuntungan berlebihan saat krisis merusak solidaritas.",
+      "Memblokir logistik menghambat pemerataan bantuan.",
+      "Keuntungan pribadi tidak boleh mengorbankan stabilitas publik."
+    ],
+    "commonMistakes": "Menganggap menimbun stok adalah strategi perlindungan diri yang wajar saat krisis.",
+    "keyConcept": "Sikap tenang dan solidaritas warga menjaga bangsa tetap tangguh di masa sulit.",
+    "referenceMeta": {
+      "source": "Nilai dasar bela negara & kewarganegaraan (UU 23/2019 sebagai konteks umum; perlu verifikasi SME)",
+      "verifiedDate": "2026-12-29",
+      "note": "Ketahanan sosial saat krisis."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-037",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Kewenangan Lembaga",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Sejumlah warga menilai sebuah undang-undang baru membatasi hak konstitusional mereka dalam berserikat. Lembaga negara yang berwenang melakukan pengujian undang-undang tersebut terhadap UUD NRI Tahun 1945 adalah...",
+    "options": [
+      "Mahkamah Agung (MA)",
+      "Mahkamah Konstitusi (MK)",
+      "Komisi Yudisial (KY)",
+      "Majelis Permusyawaratan Rakyat (MPR)",
+      "Dewan Perwakilan Daerah (DPD)"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Berdasarkan Pasal 24C ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap UUD.",
+    "explanationShort": "Berdasarkan Pasal 24C ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-und",
+    "explanationFull": "Berdasarkan Pasal 24C ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap UUD.",
+    "explanationBeginner": "UU terhadap UUD = MK. Peraturan di bawah UU terhadap UU = MA.",
+    "whyCorrect": "Opsi B tepat menyebut kewenangan konstitusional pengujian UU (judicial review).",
+    "shortcutMethod": "Rumus cepat: UU vs UUD → MK | PP/Permen/Perda vs UU → MA.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "MA menguji peraturan perundang-undangan di bawah UU terhadap UU.",
+      "Tepat: kewenangan MK Pasal 24C UUD 1945.",
+      "KY menjaga kehormatan, keluhuran martabat, dan perilaku hakim.",
+      "MPR berwenang mengubah dan menetapkan UUD serta melantik Presiden/Wapres.",
+      "DPD membahas RUU berkaitan otonomi daerah dan hubungan pusat-daerah."
+    ],
+    "commonMistakes": "Tertukar antara kewenangan uji materiil MA dan MK.",
+    "keyConcept": "MK menguji UU terhadap UUD; MA menguji peraturan di bawah UU terhadap UU.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 24C ayat (1) UUD NRI 1945 (perlu cek redaksional SME)."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-038",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Sila Pancasila",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Dalam rapat warga, semua usulan dari kelompok minoritas maupun mayoritas didengar sebelum keputusan diambil bersama demi kepentingan seluruh penghuni. Nilai yang paling menonjol adalah pengamalan...",
+    "options": [
+      "Sila keempat Pancasila: musyawarah mufakat dan penghormatan terhadap suara warga.",
+      "Pemaksaan suara terbanyak tanpa membuka ruang pembahasan usulan berbeda.",
+      "Sila ketiga yang menolak semua bentuk perbedaan usulan dalam rapat.",
+      "Prinsip individualisme agar setiap warga berjalan sendiri tanpa aturan.",
+      "Kekuasaan mutlak pengurus lama tanpa mendengar saran warga baru."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sila keempat Pancasila menegaskan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.",
+    "explanationShort": "Sila keempat Pancasila menegaskan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.",
+    "explanationFull": "Sila keempat Pancasila menegaskan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.",
+    "explanationBeginner": "Rapat + dengar semua pendapat + keputusan bersama = Sila ke-4.",
+    "whyCorrect": "Opsi A tepat mengaitkan praktik musyawarah partisipatif dengan sila keempat.",
+    "shortcutMethod": "Kata kunci: musyawarah, kebijaksanaan, menghargai pendapat.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: cerminan langsung sila keempat Pancasila.",
+      "Voting tergesa tanpa dialog menghilangkan makna hikmat kebijaksanaan.",
+      "Sila ketiga justru merangkul perbedaan dalam persatuan.",
+      "Individualisme bertentangan dengan nilai gotong royong Pancasila.",
+      "Keputusan sepihak mencederai prinsip kerakyatan."
+    ],
+    "commonMistakes": "Mengira musyawarah berarti harus langsung memilih suara terbanyak tanpa diskusi.",
+    "keyConcept": "Inti sila keempat adalah dialog bijaksana sebelum keputusan bersama.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Nilai dasar sila keempat Pancasila."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-039",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Otonomi Daerah",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Dalam kerangka Negara Kesatuan Republik Indonesia (NKRI), pemberian otonomi daerah bertujuan utama untuk...",
+    "options": [
+      "Membentuk negara-negara bagian yang bebas keluar dari wilayah kedaulatan nasional.",
+      "Mempercepat peningkatan kesejahteraan dan efisiensi pelayanan sesuai kebutuhan lokal dalam bingkai NKRI.",
+      "Menghapus kewenangan pemerintah pusat dalam urusan pertahanan dan moneter.",
+      "Membatasi perpindahan warga antardaerah agar kompetisi kerja lebih sempit.",
+      "Mengizinkan daerah membuat mata uang sendiri untuk perdagangan lokal."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Otonomi daerah dalam negara kesatuan bersifat desentralisasi administratif dan pelayanan, bukan federalisme atau pemisahan kedaulatan.",
+    "explanationShort": "Otonomi daerah dalam negara kesatuan bersifat desentralisasi administratif dan pelayanan, bukan federalisme atau pemisahan kedaulatan.",
+    "explanationFull": "Otonomi daerah dalam negara kesatuan bersifat desentralisasi administratif dan pelayanan, bukan federalisme atau pemisahan kedaulatan.",
+    "explanationBeginner": "Otonomi = layanan dekat ke warga, tetap satu NKRI.",
+    "whyCorrect": "Opsi B menegaskan tujuan pelayanan publik lokal dalam bingkai kedaulatan tunggal NKRI.",
+    "shortcutMethod": "Urusan absolut pusat: politik luar negeri, pertahanan, keamanan, yustisi, moneter/fiskal, agama.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "NKRI bukan negara federal; daerah tidak berhak memisahkan diri.",
+      "Tepat: pelayanan lebih responsif dalam bingkai NKRI.",
+      "Pertahanan dan moneter adalah kewenangan mutlak pemerintah pusat.",
+      "Warga bebas berpindah dan bekerja di seluruh wilayah Indonesia.",
+      "Mata uang tunggal (rupiah) menjaga kesatuan ekonomi nasional."
+    ],
+    "commonMistakes": "Menyamakan otonomi daerah dengan kedaulatan negara bagian.",
+    "keyConcept": "Desentralisasi dalam NKRI menjaga efisiensi layanan sekaligus keutuhan nasional.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 18 UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-040",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Hak Asasi Warga",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Sebagaimana tercantum dalam Pasal 28J ayat (2) UUD NRI Tahun 1945, pelaksanaan hak dan kebebasan warga negara harus tunduk pada pembatasan yang ditetapkan dengan undang-undang dengan maksud...",
+    "options": [
+      "Membatasi seluruh kritik terhadap kinerja pejabat negara tanpa kecuali.",
+      "Menjamin pengakuan serta penghormatan atas hak orang lain dan memenuhi tuntutan yang adil.",
+      "Menghapus perlindungan hukum bagi kelompok minoritas dalam kehidupan sosial.",
+      "Memberi wewenang tanpa batas kepada aparat untuk menindak tanpa dasar hukum.",
+      "Menyerahkan penentuan hak dasar warga kepada suara terbanyak setiap daerah."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pasal 28J ayat (2) menegaskan bahwa HAM di Indonesia tidak bersifat absolut tanpa batas, melainkan dibatasi oleh undang-undang demi menghormati hak orang lain, moral, nilai agama, keamanan, dan ketertiban umum.",
+    "explanationShort": "Pasal 28J ayat (2) menegaskan bahwa HAM di Indonesia tidak bersifat absolut tanpa batas, melainkan dibatasi oleh undang-undang demi menghormati hak orang lain, moral, nilai agama, ",
+    "explanationFull": "Pasal 28J ayat (2) menegaskan bahwa HAM di Indonesia tidak bersifat absolut tanpa batas, melainkan dibatasi oleh undang-undang demi menghormati hak orang lain, moral, nilai agama, keamanan, dan ketertiban umum.",
+    "explanationBeginner": "Hak saya dibatasi oleh hak orang lain melalui UU.",
+    "whyCorrect": "Opsi B selaras dengan prinsip keseimbangan hak dan kewajiban dalam konstitusi.",
+    "shortcutMethod": "Kunci Pasal 28J: keseimbangan hak, kewajiban, dan ketertiban umum.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kritik konstruktif tetap dijamin oleh konstitusi.",
+      "Tepat: inti pembatasan proporsional berbasis UU.",
+      "HAM berlaku universal bagi seluruh warga negara tanpa diskriminasi.",
+      "Semua pembatasan wajib berdasarkan hukum, bukan kesewenang-wenangan.",
+      "Hak dasar dijamin konstitusi nasional, bukan dikurangi suara terbanyak lokal."
+    ],
+    "commonMistakes": "Mengira hak asasi berarti bebas melanggar hak warga lainnya.",
+    "keyConcept": "Pembatasan hak berdasarkan UU bertujuan melindungi hak semua pihak secara adil.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 28J ayat (2) UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-041",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Negara Hukum",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Prinsip \"Indonesia adalah negara hukum\" dalam Pasal 1 ayat (3) UUD NRI Tahun 1945 mengandung konsekuensi utama bagi penyelenggara negara, yaitu...",
+    "options": [
+      "Setiap kebijakan publik boleh ditentukan selera pribadi selama berniat baik.",
+      "Seluruh kekuasaan dan tindakan pemerintahan wajib berlandaskan hukum serta dapat dipertanggungjawabkan.",
+      "Pejabat publik kebal dari proses pemeriksaan hukum ketika menjalankan jabatan.",
+      "Peraturan internal instansi memiliki kedudukan lebih tinggi daripada undang-undang.",
+      "Pengadilan berada di bawah arahan langsung pimpinan eksekutif."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Negara hukum (rechtsstaat) menolak kekuasaan sewenang-wenang; setiap tindakan pemerintah harus memiliki dasar hukum dan menjamin kesamaan di depan hukum.",
+    "explanationShort": "Negara hukum (rechtsstaat) menolak kekuasaan sewenang-wenang; setiap tindakan pemerintah harus memiliki dasar hukum dan menjamin kesamaan di depan hukum.",
+    "explanationFull": "Negara hukum (rechtsstaat) menolak kekuasaan sewenang-wenang; setiap tindakan pemerintah harus memiliki dasar hukum dan menjamin kesamaan di depan hukum.",
+    "explanationBeginner": "Supremasi hukum: semua pejabat tunduk pada aturan, bukan kekuasaan pribadi.",
+    "whyCorrect": "Opsi B merupakan ciri pokok negara hukum demokratis.",
+    "shortcutMethod": "Kunci: dasar hukum jelas, kesetaraan di depan hukum, peradilan merdeka.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Niat baik tidak menggantikan legalitas tindakan pemerintahan.",
+      "Tepat: kekuasaan dibatasi dan diarahkan oleh hukum.",
+      "Tidak ada imunitas mutlak di depan hukum.",
+      "Peraturan lebih rendah tidak boleh bertentangan dengan UU.",
+      "Kekuasaan kehakiman wajib merdeka (Pasal 24 ayat 1)."
+    ],
+    "commonMistakes": "Mengira aturan hukum hanya mengikat warga biasa.",
+    "keyConcept": "Di negara hukum, hukumlah yang menjadi panglima bagi rakyat maupun penguasa.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 1 ayat (3) & Pasal 24 UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-042",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Peran BPK",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Lembaga negara yang bertugas memeriksa pengelolaan dan tanggung jawab tentang keuangan negara secara bebas dan mandiri sesuai UUD NRI Tahun 1945 adalah...",
+    "options": [
+      "Komisi Pemberantasan Korupsi (KPK)",
+      "Badan Pemeriksa Keuangan (BPK)",
+      "Mahkamah Konstitusi (MK)",
+      "Ombudsman Republik Indonesia",
+      "Dewan Pertimbangan Presiden"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pasal 23E ayat (1) UUD NRI Tahun 1945 menetapkan bahwa untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri.",
+    "explanationShort": "Pasal 23E ayat (1) UUD NRI Tahun 1945 menetapkan bahwa untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan ",
+    "explanationFull": "Pasal 23E ayat (1) UUD NRI Tahun 1945 menetapkan bahwa untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri.",
+    "explanationBeginner": "Pemeriksa keuangan negara konstitusional = BPK.",
+    "whyCorrect": "Opsi B sesuai tepat dengan amanat Pasal 23E UUD NRI Tahun 1945.",
+    "shortcutMethod": "BPK = audit keuangan | Ombudsman = maladministrasi | KPK = tindak pidana korupsi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "KPK menangani pencegahan dan penindakan tindak pidana korupsi.",
+      "Tepat: amanat Pasal 23E UUD NRI 1945.",
+      "MK menangani sengketa dan pengujian konstitusi.",
+      "Ombudsman mengawasi penyelenggaraan pelayanan publik.",
+      "Wantimpres memberi nasihat kepada Presiden."
+    ],
+    "commonMistakes": "Tertukar antara fungsi audit BPK dan penindakan KPK.",
+    "keyConcept": "BPK adalah pemeriksa eksternal independen keuangan negara.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 23E UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-043",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Bhinneka Tunggal Ika",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Semboyan Bhinneka Tunggal Ika yang tertulis pada pita cengkeraman kaki burung Garuda berasal dari karya sastra Nusantara klasik berjudul...",
+    "options": [
+      "Kakawin Sutasoma karya Mpu Tantular",
+      "Negarakertagama karya Mpu Prapanca",
+      "Pararaton karya anonim",
+      "Babad Tanah Jawi",
+      "Hikayat Hang Tuah"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Frasa \"Bhinneka Tunggal Ika\" dikutip dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit.",
+    "explanationShort": "Frasa \"Bhinneka Tunggal Ika\" dikutip dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit.",
+    "explanationFull": "Frasa \"Bhinneka Tunggal Ika\" dikutip dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit.",
+    "explanationBeginner": "Sutasoma = Mpu Tantular = Bhinneka Tunggal Ika.",
+    "whyCorrect": "Opsi A adalah rujukan historis tepat asal-usul semboyan negara.",
+    "shortcutMethod": "Ingat pasangan: Sutasoma → Tantular (Bhinneka); Negarakertagama → Prapanca (istilah Pancasila).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: karya Mpu Tantular pada abad ke-14.",
+      "Negarakertagama (Desawarnana) memuat istilah Pancasila.",
+      "Pararaton mengisahkan raja-raja Singhasari dan Majapahit.",
+      "Babad Tanah Jawi berasal dari tradisi sastra Mataram Islam.",
+      "Hikayat Hang Tuah merupakan sastra Melayu klasik."
+    ],
+    "commonMistakes": "Tertukar antara Kakawin Sutasoma dan Negarakertagama.",
+    "keyConcept": "Sutasoma memuat Bhinneka Tunggal Ika; Negarakertagama memuat istilah Pancasila.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pengetahuan historis Lambang Negara."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-044",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Keadilan Sosial",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Program pemerintah yang menyediakan subsidi energi tepat sasaran bagi keluarga kurang mampu serta membangun jembatan penyeberangan desa merupakan perwujudan nyata dari...",
+    "options": [
+      "Sila kelima Pancasila: keadilan sosial bagi seluruh rakyat Indonesia.",
+      "Persaingan bebas murni tanpa campur tangan negara.",
+      "Privatisasi penuh seluruh layanan dasar publik.",
+      "Keistimewaan anggaran bagi wilayah dengan pajak tertinggi saja.",
+      "Penghapusan peran koperasi dan usaha mikro rakyat."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sila kelima menuntut pemerataan kesejahteraan, perlindungan kelompok rentan, dan pembangunan fasilitas publik berkeadilan.",
+    "explanationShort": "Sila kelima menuntut pemerataan kesejahteraan, perlindungan kelompok rentan, dan pembangunan fasilitas publik berkeadilan.",
+    "explanationFull": "Sila kelima menuntut pemerataan kesejahteraan, perlindungan kelompok rentan, dan pembangunan fasilitas publik berkeadilan.",
+    "explanationBeginner": "Pemerataan akses dan perlindungan kelompok rentan = Sila ke-5.",
+    "whyCorrect": "Opsi A mencerminkan tujuan negara kesejahteraan dalam konstitusi Indonesia.",
+    "shortcutMethod": "Kata kunci sila 5: pemerataan, keadilan sosial, kesejahteraan rakyat.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: pengurangan kesenjangan akses layanan dasar.",
+      "Persaingan bebas tanpa perlindungan memperlebar ketimpangan.",
+      "Layanan vital harus tetap terjangkau seluruh warga.",
+      "Pemerataan justru membantu daerah berkapasitas fiskal lebih rendah.",
+      "Pasal 33 mendorong ekonomi berasaskan kekeluargaan dan koperasi."
+    ],
+    "commonMistakes": "Mengira keadilan sosial berarti setiap orang menerima bantuan persis sama tanpa melihat kebutuhan.",
+    "keyConcept": "Keadilan sosial menekankan proporsionalitas dan keberpihakan kepada kelompok rentan.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Sila kelima Pancasila & Pasal 33–34 UUD 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-045",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Kedaulatan Rakyat",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Setelah amandemen UUD NRI Tahun 1945, kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Perubahan mendasar ini berarti...",
+    "options": [
+      "MPR tetap menjadi satu-satunya lembaga tertinggi negara yang membawahi seluruh lembaga lain.",
+      "Seluruh lembaga negara berkedudukan sejajar sesuai fungsi checks and balances dalam konstitusi.",
+      "Presiden dapat membubarkan DPR setiap kali terjadi perbedaan pendapat anggaran.",
+      "Pemilihan presiden dikembalikan menjadi keputusan internal rapat pimpinan partai.",
+      "Mahkamah Agung kehilangan hak kemerdekaan dalam memutus perkara."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Amandemen ketiga Pasal 1 ayat (2) UUD NRI Tahun 1945 menghapus konsep MPR sebagai lembaga tertinggi dan memperkuat prinsip checks and balances antarlembaga negara.",
+    "explanationShort": "Amandemen ketiga Pasal 1 ayat (2) UUD NRI Tahun 1945 menghapus konsep MPR sebagai lembaga tertinggi dan memperkuat prinsip checks and balances antarlembaga negara.",
+    "explanationFull": "Amandemen ketiga Pasal 1 ayat (2) UUD NRI Tahun 1945 menghapus konsep MPR sebagai lembaga tertinggi dan memperkuat prinsip checks and balances antarlembaga negara.",
+    "explanationBeginner": "Pasca-amandemen: UUD tertinggi, lembaga negara sejajar saling mengawasi.",
+    "whyCorrect": "Opsi B menjelaskan dampak ketatanegaraan paling fundamental dari amandemen.",
+    "shortcutMethod": "Tidak ada lagi lembaga tertinggi di atas UUD.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "MPR tidak lagi menjadi lembaga tertinggi negara pasca-amandemen.",
+      "Tepat: keseimbangan kekuasaan berbasis konstitusi.",
+      "Pasal 7C melarang Presiden membekukan atau membubarkan DPR.",
+      "Pasal 6A menetapkan Presiden/Wapres dipilih langsung oleh rakyat.",
+      "Kekuasaan kehakiman dijamin merdeka oleh konstitusi."
+    ],
+    "commonMistakes": "Masih memakai pemahaman pra-amandemen tentang supremasi MPR.",
+    "keyConcept": "Supremasi konstitusi menggantikan supremasi satu lembaga tunggal.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 1 ayat (2), 6A, & 7C UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-046",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Peraturan Perundang-undangan",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Apabila sebuah peraturan daerah kabupaten menetapkan tarif retribusi yang bertentangan dengan undang-undang tentang pajak dan retribusi nasional, maka berdasarkan prinsip hierarki hukum...",
+    "options": [
+      "Peraturan daerah tetap berlaku karena dibuat lebih baru daripada undang-undang.",
+      "Peraturan yang lebih rendah tidak boleh bertentangan dengan peraturan yang lebih tinggi sehingga dapat dibatalkan atau diuji.",
+      "Pemerintah kabupaten boleh memilih mana yang lebih menguntungkan pendapatan daerah.",
+      "Kedua peraturan sama-sama tidak sah secara otomatis tanpa proses pemeriksaan.",
+      "Warga wajib mematuhi peraturan daerah selamanya meski melanggar undang-undang."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Asas lex superior derogat legi inferiori menegaskan bahwa peraturan lebih tinggi mengesampingkan peraturan lebih rendah yang bertentangan.",
+    "explanationShort": "Asas lex superior derogat legi inferiori menegaskan bahwa peraturan lebih tinggi mengesampingkan peraturan lebih rendah yang bertentangan.",
+    "explanationFull": "Asas lex superior derogat legi inferiori menegaskan bahwa peraturan lebih tinggi mengesampingkan peraturan lebih rendah yang bertentangan.",
+    "explanationBeginner": "Peraturan di bawah tidak boleh menabrak aturan di atasnya.",
+    "whyCorrect": "Opsi B konsisten dengan hierarki peraturan perundang-undangan Indonesia.",
+    "shortcutMethod": "Asas: lex superior derogat legi inferiori.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Asas aturan baru mengalahkan lama hanya berlaku untuk aturan sederajat.",
+      "Tepat: hierarki hukum menjaga kepastian dan kesatuan hukum nasional.",
+      "Pertimbangan pendapatan tidak boleh mengalahkan legalitas.",
+      "Pengujian/pembatalan memerlukan mekanisme hukum resmi.",
+      "Warga memiliki hak mencari perlindungan hukum melalui uji materiil di MA."
+    ],
+    "commonMistakes": "Menggunakan asas lex posterior untuk dua aturan yang berbeda tingkat.",
+    "keyConcept": "Dalam konflik beda tingkat, aturan lebih tinggi selalu lebih unggul.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "UU 12/2011 sebagaimana diubah (verifikasi SME)."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-047",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Fungsi DPR",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "Dalam sistem ketatanegaraan Indonesia, ketika DPR membahas rancangan undang-undang bersama Presiden, menyusun APBN, serta meminta keterangan kebijakan pemerintah, DPR sedang menjalankan tiga fungsi sekaligus, yaitu...",
+    "options": [
+      "Yudikasi, penuntutan, dan mediasi",
+      "Legislasi, anggaran, dan pengawasan",
+      "Eksekusi, pemeriksaan audit, dan keamanan",
+      "Diplomasi, pertahanan, dan moneter",
+      "Pengangkatan hakim, pengujian UU, dan grasi"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pasal 20A ayat (1) UUD NRI Tahun 1945 menetapkan bahwa DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan.",
+    "explanationShort": "Pasal 20A ayat (1) UUD NRI Tahun 1945 menetapkan bahwa DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan.",
+    "explanationFull": "Pasal 20A ayat (1) UUD NRI Tahun 1945 menetapkan bahwa DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan.",
+    "explanationBeginner": "Tiga fungsi DPR: Legislasi (UU), Anggaran (APBN), Pengawasan.",
+    "whyCorrect": "Opsi B tepat memetakan tiga kegiatan pada soal ke fungsi resmi DPR.",
+    "shortcutMethod": "Hafalan ringkas: LA-P (Legislasi, Anggaran, Pengawasan).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Yudikasi dan penuntutan adalah ranah kehakiman/kejaksaan.",
+      "Tepat: Pasal 20A ayat (1) UUD 1945.",
+      "Eksekusi adalah fungsi eksekutif; audit eksternal oleh BPK.",
+      "Diplomasi, pertahanan, dan moneter adalah domain eksekutif/bank sentral.",
+      "Grasi adalah hak prerogatif Presiden."
+    ],
+    "commonMistakes": "Mencampur fungsi DPR dengan fungsi eksekutif atau yudikatif.",
+    "keyConcept": "DPR memegang fungsi legislasi, anggaran, dan pengawasan.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pasal 20A ayat (1) UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-048",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Pilar Negara",
+    "topic": "Demokrasi Konstitusional",
+    "competency": "Penalaran terapan Pilar Negara dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 50,
+    "text": "Pernyataan yang paling akurat menggambarkan hubungan antara Pancasila dan UUD NRI Tahun 1945 adalah...",
+    "options": [
+      "UUD NRI Tahun 1945 merupakan sumber nilai filosofis yang lebih tinggi daripada Pancasila.",
+      "Pancasila adalah dasar negara dan sumber nilai filosofis yang dijabarkan ke dalam norma hukum UUD NRI Tahun 1945.",
+      "Pancasila hanya berlaku pada masa sebelum kemerdekaan lalu digantikan oleh batang tubuh UUD.",
+      "Keduanya bersifat terpisah dan tidak memiliki keterkaitan dalam pembentukan undang-undang.",
+      "Norma dalam UUD NRI Tahun 1945 boleh mengesampingkan sila Pancasila apabila mendesak."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pancasila berkedudukan sebagai grundnorm/dasar falsafah negara yang nilai-nilainya tercantum dalam Pembukaan UUD NRI 1945 dan operasionalisasi hukumnya dijabarkan dalam pasal-pasal UUD.",
+    "explanationShort": "Pancasila berkedudukan sebagai grundnorm/dasar falsafah negara yang nilai-nilainya tercantum dalam Pembukaan UUD NRI 1945 dan operasionalisasi hukumnya dijabarkan dalam pasal-pasal",
+    "explanationFull": "Pancasila berkedudukan sebagai grundnorm/dasar falsafah negara yang nilai-nilainya tercantum dalam Pembukaan UUD NRI 1945 dan operasionalisasi hukumnya dijabarkan dalam pasal-pasal UUD.",
+    "explanationBeginner": "Pancasila = jiwa/nilai dasar; UUD 1945 = penjabaran hukum tertinggi.",
+    "whyCorrect": "Opsi B tepat menjelaskan relasi filosofis dan yuridis antara keduanya.",
+    "shortcutMethod": "Hierarki makna: nilai dasar (Pancasila) → konstitusi (UUD) → UU → aturan pelaksana.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Justru Pancasila menjadi sumber filosofis konstitusi.",
+      "Tepat: hubungan organis dan hierarkis nilai-ke-norma.",
+      "Pancasila tetap menjadi dasar negara sepanjang berdirinya NKRI.",
+      "Keduanya saling menjiwai dalam sistem hukum nasional.",
+      "UUD dan seluruh UU tidak boleh bertentangan dengan Pancasila."
+    ],
+    "commonMistakes": "Memisahkan nilai Pancasila dari sistem norma konstitusi.",
+    "keyConcept": "Pancasila menjiwai seluruh pasal dalam UUD NRI Tahun 1945.",
+    "referenceMeta": {
+      "source": "UUD NRI Tahun 1945 & sistem ketatanegaraan Indonesia (materi latihan independen)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pembukaan UUD NRI 1945."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-049",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Ide Pokok",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 40,
+    "text": "Bacalah paragraf berikut!\n\"Pemanfaatan arsip digital di desa mempercepat pelayanan surat kependudukan. Warga tidak perlu lagi membawa map berkas tebal setiap kali mengurus dokumen. Selain itu, risiko kehilangan data akibat banjir atau kebakaran juga dapat ditekan secara signifikan.\"\nIde pokok paragraf tersebut adalah...",
+    "options": [
+      "Risiko kebakaran di balai desa semakin tinggi setiap tahun.",
+      "Manfaat penggunaan arsip digital bagi pelayanan dan keamanan data desa.",
+      "Warga desa enggan menggunakan map berkas fisik saat mengurus surat.",
+      "Pemerintah mewajibkan penghapusan seluruh dokumen kertas di Indonesia.",
+      "Biaya pemasangan jaringan internet di desa masih sangat mahal."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kalimat pertama adalah kalimat utama yang memayungi dua kalimat penjelas berikutnya mengenai kemudahan pengurusan surat dan keamanan data.",
+    "explanationShort": "Kalimat pertama adalah kalimat utama yang memayungi dua kalimat penjelas berikutnya mengenai kemudahan pengurusan surat dan keamanan data.",
+    "explanationFull": "Kalimat pertama adalah kalimat utama yang memayungi dua kalimat penjelas berikutnya mengenai kemudahan pengurusan surat dan keamanan data.",
+    "explanationBeginner": "Cari kalimat umum yang dirinci oleh kalimat-kalimat lainnya.",
+    "whyCorrect": "Opsi B merangkum gagasan inti paragraf secara menyeluruh.",
+    "shortcutMethod": "Paragraf deduktif: ide pokok sering muncul di kalimat pertama.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya menangkap sebagian kecil rincian penjelas.",
+      "Tepat: mencakup percepatan layanan dan penurunan risiko data hilang.",
+      "Fokus pada detail sampingan, bukan inti paragraf.",
+      "Informasi tidak ada di dalam bacaan.",
+      "Tidak dibahas dalam paragraf tersebut."
+    ],
+    "commonMistakes": "Memilih satu kalimat penjelas spesifik sebagai ide pokok.",
+    "keyConcept": "Ide pokok harus bersifat umum dan mencakup seluruh kalimat penjelas.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Keterampilan membaca pemahaman."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-050",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Kalimat Efektif",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 45,
+    "text": "Manakah kalimat berikut yang paling efektif dan bebas dari pemborosan kata (pleonasme)?",
+    "options": [
+      "Para hadirin sekalian dimohon agar supaya segera memasuki ruangan rapat.",
+      "Peserta rapat dimohon segera memasuki ruangan.",
+      "Bagi seluruh pegawai-pegawai diharapkan untuk dapat saling bantu-membantu.",
+      "Demi untuk menjaga kesehatan bersama, kita harus selalu rutin berolahraga setiap hari sekali.",
+      "Waktu dan tempat kami persilakan kepada pembicara utama."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kalimat B padat, jelas subjek-predikatnya, serta bebas dari kata mubazir seperti \"para ... sekalian\", \"agar supaya\", \"demi untuk\", atau \"saling ...-...\".",
+    "explanationShort": "Kalimat B padat, jelas subjek-predikatnya, serta bebas dari kata mubazir seperti \"para ... sekalian\", \"agar supaya\", \"demi untuk\", atau \"saling ...-...\".",
+    "explanationFull": "Kalimat B padat, jelas subjek-predikatnya, serta bebas dari kata mubazir seperti \"para ... sekalian\", \"agar supaya\", \"demi untuk\", atau \"saling ...-...\".",
+    "explanationBeginner": "Singkirkan kata bermakna ganda atau subjek hilang.",
+    "whyCorrect": "Opsi B memenuhi seluruh syarat kalimat efektif: hemat, jelas, logis.",
+    "shortcutMethod": "Cek pleonasme: para sekalian, agar supaya, demi untuk, saling bantu-membantu.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Terdapat \"para hadirin sekalian\" dan \"agar supaya\" yang mubazir.",
+      "Tepat: ringkas, baku, dan subjek jelas.",
+      "Terdapat \"bagi\" (menghilangkan subjek), \"seluruh pegawai-pegawai\", dan \"saling bantu-membantu\".",
+      "\"Demi untuk\" dan \"setiap hari sekali\" berlebihan.",
+      "Tidak logis mempersilakan \"waktu dan tempat\", seharusnya pembicara."
+    ],
+    "commonMistakes": "Memilih kalimat panjang karena terkesan lebih formal.",
+    "keyConcept": "Kalimat formal yang baik justru hemat kata dan jelas secara nalar.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Kaidah kalimat efektif."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-051",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Ejaan Baku (EYD V)",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 35,
+    "text": "Penggunaan kata depan \"di\" dan awalan \"di-\" yang seluruhnya tepat sesuai EYD Edisi V terdapat pada kalimat...",
+    "options": [
+      "Laporan kegiatan itu di simpan di dalam lemari arsip.",
+      "Laporan kegiatan itu disimpan di dalam lemari arsip.",
+      "Laporan kegiatan itu di simpan didalam lemari arsip.",
+      "Laporan kegiatan itu disimpan didalam lemari arsip.",
+      "Laporan kegiatan itu di-simpan di-dalam lemari arsip."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "\"Disimpan\" adalah kata kerja pasif berawalan \"di-\" sehingga ditulis serangkai. \"Di dalam\" menunjukkan tempat/posisi sehingga kata depan \"di\" ditulis terpisah.",
+    "explanationShort": "\"Disimpan\" adalah kata kerja pasif berawalan \"di-\" sehingga ditulis serangkai. \"Di dalam\" menunjukkan tempat/posisi sehingga kata depan \"di\" ditulis terpisah.",
+    "explanationFull": "\"Disimpan\" adalah kata kerja pasif berawalan \"di-\" sehingga ditulis serangkai. \"Di dalam\" menunjukkan tempat/posisi sehingga kata depan \"di\" ditulis terpisah.",
+    "explanationBeginner": "Bisa diubah ke me- → serangkai (disimpan/menyimpan). Menunjukkan tempat → pisah (di dalam).",
+    "whyCorrect": "Opsi B memisahkan kata depan tempat dan merangkai imbuhan pasif dengan tepat.",
+    "shortcutMethod": "Tes cepat: \"disimpan\" ↔ \"menyimpan\" (serangkai); \"di dalam\" (tempat → pisah).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "\"di simpan\" seharusnya serangkai.",
+      "Tepat: \"disimpan\" serangkai, \"di dalam\" terpisah.",
+      "Keduanya tertukar penulisan spasi.",
+      "\"didalam\" seharusnya dipisah.",
+      "Tidak menggunakan tanda hubung pada kata bahasa Indonesia umum."
+    ],
+    "commonMistakes": "Menggabungkan \"didalam\" atau memisahkan \"di simpan\".",
+    "keyConcept": "Imbuhan di- dirangkai; preposisi tempat di dipisah.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "EYD Edisi V."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-052",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Kata Baku",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 40,
+    "text": "Seluruh kata dalam deretan berikut yang penulisannya baku menurut KBBI adalah...",
+    "options": [
+      "risiko, praktik, analisis, jadwal",
+      "resiko, praktek, analisa, jadual",
+      "risiko, praktek, analisis, jadwal",
+      "resiko, praktik, analisa, jadwal",
+      "risiko, praktik, analisa, jadual"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bentuk baku dalam KBBI adalah risiko (bukan resiko), praktik (bukan praktek), analisis (bukan analisa), dan jadwal (bukan jadual).",
+    "explanationShort": "Bentuk baku dalam KBBI adalah risiko (bukan resiko), praktik (bukan praktek), analisis (bukan analisa), dan jadwal (bukan jadual).",
+    "explanationFull": "Bentuk baku dalam KBBI adalah risiko (bukan resiko), praktik (bukan praktek), analisis (bukan analisa), dan jadwal (bukan jadual).",
+    "explanationBeginner": "Ingat: risiko, praktik, analisis, jadwal.",
+    "whyCorrect": "Opsi A memuat keempat bentuk baku secara utuh.",
+    "shortcutMethod": "Gunakan huruf i pada risiko, praktik, analisis; gunakan w pada jadwal.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: seluruh kata baku KBBI.",
+      "Keempat kata tidak baku.",
+      "\"praktek\" tidak baku.",
+      "\"resiko\" dan \"analisa\" tidak baku.",
+      "\"analisa\" dan \"jadual\" tidak baku."
+    ],
+    "commonMistakes": "Terpengaruh ejaan lisan tidak baku sehari-hari.",
+    "keyConcept": "Dokumen resmi wajib menggunakan bentuk baku KBBI.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "KBBI Daring."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-053",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Simpulan Bacaan",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 45,
+    "text": "Bacalah pernyataan berikut!\n\"Meskipun jumlah pengunjung perpustakaan fisik menurun dalam tiga tahun terakhir, peminjaman buku elektronik justru naik hampir dua kali lipat. Fenomena ini menunjukkan masyarakat tidak kehilangan minat baca, melainkan beralih ke medium yang lebih fleksibel.\"\nSimpulan yang paling didukung teks adalah...",
+    "options": [
+      "Masyarakat modern tidak lagi menyukai kegiatan membaca buku.",
+      "Minat baca tetap terjaga, tetapi cara mengakses bacaan bergeser ke format digital.",
+      "Perpustakaan fisik harus segera ditutup permanen tahun ini.",
+      "Buku cetak pasti punah total dalam waktu kurang dari satu tahun.",
+      "Peminjaman buku elektronik hanya diminati oleh kalangan peneliti saja."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Teks secara eksplisit menolak anggapan hilangnya minat baca dan menjelaskan pergeseran preferensi ke format digital.",
+    "explanationShort": "Teks secara eksplisit menolak anggapan hilangnya minat baca dan menjelaskan pergeseran preferensi ke format digital.",
+    "explanationFull": "Teks secara eksplisit menolak anggapan hilangnya minat baca dan menjelaskan pergeseran preferensi ke format digital.",
+    "explanationBeginner": "Pilih simpulan yang paling setia pada teks tanpa menambah klaim ekstrem.",
+    "whyCorrect": "Opsi B merangkum perbandingan data dan makna perubahan medium dengan akurat.",
+    "shortcutMethod": "Hindari simpulan dengan kata ekstrem (pasti, punah total, hanya).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Bertentangan langsung dengan isi teks.",
+      "Tepat: sesuai fakta pergeseran medium.",
+      "Teks tidak menyarankan penutupan perpustakaan fisik.",
+      "Tidak ada prediksi kepunahan dalam teks.",
+      "Teks tidak menyebut pembatasan kalangan pembaca."
+    ],
+    "commonMistakes": "Memilih simpulan yang melompat terlalu jauh dari bukti bacaan.",
+    "keyConcept": "Simpulan valid harus berakar langsung pada informasi tersurat teks.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Penalaran bacaan."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-054",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Tanda Baca",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 40,
+    "text": "Manakah kalimat yang menggunakan tanda koma (,) dengan tepat sesuai EYD Edisi V?",
+    "options": [
+      "Oleh karena itu kita harus memeriksa ulang data tersebut.",
+      "Oleh karena itu, kita harus memeriksa ulang data tersebut.",
+      "Saya ingin membeli, kertas, map, dan pena untuk rapat.",
+      "Warga desa, yang tinggal di dekat sungai, diminta waspada banjir.",
+      "Jika hujan turun deras kami, menunda survei lapangan."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ungkapan penghubung antarkalimat seperti \"Oleh karena itu,\" diikuti tanda koma. Rincian setelah kata kerja transitif tidak diberi koma tepat setelah predikat.",
+    "explanationShort": "Ungkapan penghubung antarkalimat seperti \"Oleh karena itu,\" diikuti tanda koma. Rincian setelah kata kerja transitif tidak diberi koma tepat setelah predikat.",
+    "explanationFull": "Ungkapan penghubung antarkalimat seperti \"Oleh karena itu,\" diikuti tanda koma. Rincian setelah kata kerja transitif tidak diberi koma tepat setelah predikat.",
+    "explanationBeginner": "Hubungan antarkalimat di awal kalimat selalu diikuti koma.",
+    "whyCorrect": "Opsi B tepat menempatkan tanda koma setelah penghubung antarkalimat.",
+    "shortcutMethod": "Penghubung antarkalimat (\"Oleh karena itu,\", \"Namun,\", \"Selain itu,\") + koma.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kurang tanda koma setelah \"Oleh karena itu\".",
+      "Tepat sesuai kaidah EYD V.",
+      "Tidak perlu koma di antara predikat \"membeli\" dan objek \"kertas\".",
+      "Klausa pewatas penjelas identitas warga tidak diapit koma.",
+      "Koma salah letak; seharusnya setelah \"deras\"."
+    ],
+    "commonMistakes": "Meletakkan koma secara acak mengikuti jeda napas lisan.",
+    "keyConcept": "Tanda koma mengikuti struktur sintaksis baku, bukan sekadar jeda napas.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "EYD Edisi V."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-055",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Kepaduan Paragraf",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 50,
+    "text": "Cermati paragraf berikut!\n(1) Pengelolaan sampah rumah tangga perlu dimulai dari pemilahan sederhana. (2) Sampah organik dapat diolah menjadi kompos untuk tanaman pekarangan. (3) Sampah plastik bersih bisa disalurkan ke bank sampah setempat. (4) Harga sepeda listrik tahun ini cenderung meningkat di pasaran. (5) Kebiasaan ini mengurangi volume limbah yang masuk ke tempat pemrosesan akhir.\nKalimat yang merusak kepaduan (koherensi) paragraf adalah...",
+    "options": [
+      "Kalimat (1)",
+      "Kalimat (2)",
+      "Kalimat (3)",
+      "Kalimat (4)",
+      "Kalimat (5)"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kalimat (1), (2), (3), dan (5) membahas pemilahan sampah rumah tangga. Kalimat (4) tiba-tiba membahas harga sepeda listrik tanpa kaitan topik.",
+    "explanationShort": "Kalimat (1), (2), (3), dan (5) membahas pemilahan sampah rumah tangga. Kalimat (4) tiba-tiba membahas harga sepeda listrik tanpa kaitan topik.",
+    "explanationFull": "Kalimat (1), (2), (3), dan (5) membahas pemilahan sampah rumah tangga. Kalimat (4) tiba-tiba membahas harga sepeda listrik tanpa kaitan topik.",
+    "explanationBeginner": "Cari kalimat yang melenceng jauh dari topik utama paragraf.",
+    "whyCorrect": "Opsi D mengidentifikasi kalimat sumbang yang memutus alur pembahasan.",
+    "shortcutMethod": "Uji koherensi: apakah kalimat tersebut mendukung kalimat utama?",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kalimat utama yang tepat.",
+      "Menjelaskan penanganan sampah organik.",
+      "Menjelaskan penanganan sampah plastik.",
+      "Tepat: tidak berhubungan dengan pengelolaan sampah rumah tangga.",
+      "Kalimat penutup yang menyimpulkan manfaat pemilahan."
+    ],
+    "commonMistakes": "Tidak membaca seluruh kalimat hingga akhir saat mengecek koherensi.",
+    "keyConcept": "Paragraf koheren hanya memuat satu gagasan pokok dan penjelas yang relevan.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Kepaduan wacana."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-056",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Kesejajaran Bentuk",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 50,
+    "text": "Perhatikan kalimat: \"Tugas panitia mencakup penyusunan jadwal, mengoordinasi narasumber, dan evaluasi kegiatan.\" Perbaikan agar memiliki kesejajaran bentuk (paralelisme) yang benar adalah...",
+    "options": [
+      "Tugas panitia mencakup menyusun jadwal, koordinasi narasumber, dan dievaluasi kegiatan.",
+      "Tugas panitia mencakup penyusunan jadwal, pengoordinasian narasumber, dan pengevaluasian kegiatan.",
+      "Tugas panitia mencakup disusunnya jadwal, mengoordinasi narasumber, dan mengevaluasi.",
+      "Tugas panitia mencakup jadwal penyusunan, narasumber koordinasi, dan kegiatan evaluasi.",
+      "Tugas panitia mencakup menyusun jadwal, mengoordinasi narasumber, dan dievaluasinya kegiatan."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Unsur perincian yang setara wajib memakai kelas kata/imbuhan yang seragam: seluruhnya nomina berimbuhan pe-...-an (penyusunan, pengoordinasian, pengevaluasian) atau seluruhnya verba meN-.",
+    "explanationShort": "Unsur perincian yang setara wajib memakai kelas kata/imbuhan yang seragam: seluruhnya nomina berimbuhan pe-...-an (penyusunan, pengoordinasian, pengevaluasian) atau seluruhnya verb",
+    "explanationFull": "Unsur perincian yang setara wajib memakai kelas kata/imbuhan yang seragam: seluruhnya nomina berimbuhan pe-...-an (penyusunan, pengoordinasian, pengevaluasian) atau seluruhnya verba meN-.",
+    "explanationBeginner": "Pastikan semua item dalam daftar punya pola bentuk yang sama.",
+    "whyCorrect": "Opsi B menyeragamkan ketiga unsur rincian menjadi nomina proses.",
+    "shortcutMethod": "Cek pola: pe-...-an, pe-...-an, pe-...-an (atau me-, me-, me-).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mencampur verba aktif, nomina, dan verba pasif.",
+      "Tepat: ketiga unsur sejajar sebagai kata benda.",
+      "Mencampur pasif dan aktif.",
+      "Susunan frasa tidak bermakna jelas.",
+      "Mencampur aktif dan pasif."
+    ],
+    "commonMistakes": "Tidak menyadari perbedaan kelas kata dalam satu rangkaian rincian.",
+    "keyConcept": "Paralelisme membuat kalimat resmi lebih jernih dan nyaman dibaca.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Kaidah kesejajaran kalimat."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-057",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Makna Denotatif & Konteks",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 40,
+    "text": "Dalam kalimat \"Pemerintah mengambil langkah konkret untuk memangkas birokrasi yang berbelit\", makna kata \"memangkas\" yang paling tepat sesuai konteks adalah...",
+    "options": [
+      "Memotong dahan pohon dengan gunting kebun.",
+      "Menyederhanakan dan mengurangi tahapan prosedur yang tidak perlu.",
+      "Menghapus seluruh aturan hukum yang mengatur pelayanan publik.",
+      "Memindahkan kantor layanan dari pusat kota ke pinggiran.",
+      "Menunda penyelesaian seluruh permohonan administrasi warga."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kata \"memangkas\" dipakai secara kiasan (konotatif positif) dalam konteks tata kelola yang berarti mengurangi atau menyederhanakan alur yang berbelit.",
+    "explanationShort": "Kata \"memangkas\" dipakai secara kiasan (konotatif positif) dalam konteks tata kelola yang berarti mengurangi atau menyederhanakan alur yang berbelit.",
+    "explanationFull": "Kata \"memangkas\" dipakai secara kiasan (konotatif positif) dalam konteks tata kelola yang berarti mengurangi atau menyederhanakan alur yang berbelit.",
+    "explanationBeginner": "Sesuaikan makna kata dengan kalimat di sekitarnya, bukan arti harfiah sempit.",
+    "whyCorrect": "Opsi B paling akurat menggambarkan maksud penyederhanaan prosedur.",
+    "shortcutMethod": "Makna leksikal ≠ selalu makna kontekstual.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Arti harfiah untuk tanaman, tidak cocok dengan konteks birokrasi.",
+      "Tepat sesuai konteks reformasi layanan.",
+      "Menghapus seluruh aturan menciptakan kekacauan hukum.",
+      "Tidak berhubungan dengan lokasi fisik kantor.",
+      "Bertentangan dengan tujuan percepatan layanan."
+    ],
+    "commonMistakes": "Memilih makna kamus pertama tanpa melihat konteks kalimat.",
+    "keyConcept": "Pemahaman makna kata harus memperhatikan konteks penggunaan.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Semantik kontekstual."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-058",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Penulisan Gelar & Sapaan",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 35,
+    "text": "Penulisan sapaan, jabatan, dan gelar yang paling tepat sesuai EYD Edisi V terdapat pada kalimat...",
+    "options": [
+      "Selamat pagi, Ibu Sari, kami menunggu arahan Bapak Gubernur Jawa Tengah.",
+      "Selamat pagi ibu Sari, kami menunggu arahan para Gubernur di aula.",
+      "Rapat tersebut dipimpin oleh Dr. Budi Santoso, M.Si di gedung pusat.",
+      "Surat undangan itu ditujukan kepada Yth. kepala dinas pendidikan kota.",
+      "Terima kasih atas kehadiran Saudara sekalian, dan Bapak menteri."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kata sapaan (Ibu, Bapak) dan nama jabatan diikuti nama wilayah (Gubernur Jawa Tengah) ditulis dengan huruf kapital serta diapit koma sebagai vokatif yang benar.",
+    "explanationShort": "Kata sapaan (Ibu, Bapak) dan jabatan diikuti wilayah (Gubernur Jawa Tengah) ditulis kapital sesuai EYD V.",
+    "explanationFull": "Kata sapaan (Ibu, Bapak) dan nama jabatan diikuti nama wilayah (Gubernur Jawa Tengah) ditulis dengan huruf kapital serta diapit koma sebagai vokatif yang benar.",
+    "explanationBeginner": "Gunakan koma untuk kata sapaan langsung, kapital untuk jabatan + nama wilayah, dan titik setelah singkatan gelar.",
+    "whyCorrect": "Opsi A tepat: tanda koma mengapit sapaan \"Ibu Sari\" dan kapital digunakan pada \"Bapak Gubernur Jawa Tengah\".",
+    "shortcutMethod": "Cek 3 hal: koma sapaan, titik singkatan gelar (M.Si.), dan kapital jabatan spesifik.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat seluruhnya sesuai kaidah EYD Edisi V.",
+      "Kata sapaan \"ibu\" kurang kapital dan \"para gubernur\" seharusnya kecil karena tidak diikuti nama diri.",
+      "Singkatan gelar \"M.Si\" seharusnya diakhiri tanda titik (M.Si.).",
+      "\"Kepala Dinas Pendidikan\" beserta nama kota harus ditulis kapital sebagai jabatan/lembaga spesifik.",
+      "Koma sebelum \"dan\" pada dua unsur tidak perlu, serta \"Menteri\" dalam sapaan jabatan ditulis kapital."
+    ],
+    "commonMistakes": "Lupa tanda titik penutup singkatan gelar atau menyamakan jabatan umum dengan jabatan spesifik.",
+    "keyConcept": "Huruf kapital membedakan istilah umum dan nama diri/jabatan spesifik.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "EYD Edisi V."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-059",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Kohesi Konjungsi",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 40,
+    "text": "Pilih konjungsi antarkalimat yang paling tepat untuk melengkapi bagian rumpang:\n\"Tim lapangan telah menyelesaikan survei tepat waktu. ..., pengolahan data memerlukan tambahan dua hari karena gangguan jaringan.\"\n",
+    "options": [
+      "Oleh sebab itu",
+      "Namun",
+      "Dengan demikian",
+      "Selanjutnya",
+      "Maka dari itu"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kalimat pertama menyatakan keberhasilan selesai tepat waktu, sedangkan kalimat kedua menyatakan hambatan yang memperlambat tahap berikutnya. Hubungan pertentangan ini memerlukan konjungsi \"Namun\".",
+    "explanationShort": "Kalimat pertama menyatakan keberhasilan selesai tepat waktu, sedangkan kalimat kedua menyatakan hambatan yang memperlambat tahap berikutnya. Hubungan pertentangan ini memerlukan ko",
+    "explanationFull": "Kalimat pertama menyatakan keberhasilan selesai tepat waktu, sedangkan kalimat kedua menyatakan hambatan yang memperlambat tahap berikutnya. Hubungan pertentangan ini memerlukan konjungsi \"Namun\".",
+    "explanationBeginner": "Positif vs hambatan = hubungan pertentangan (Namun / Akan tetapi).",
+    "whyCorrect": "Opsi B tepat menghubungkan kontras antara capaian survei dan hambatan pengolahan.",
+    "shortcutMethod": "Cek hubungan: sebab-akibat? penambahan? atau pertentangan?",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Menunjukkan akibat logis, padahal kalimat kedua berisi kontras.",
+      "Tepat: menyatakan pertentangan.",
+      "Menunjukkan simpulan langsung.",
+      "Menunjukkan urutan netral tanpa nuansa kontras.",
+      "Tidak baku digunakan di awal kalimat sebagai konjungsi antarkalimat."
+    ],
+    "commonMistakes": "Menggunakan konjungsi sebab-akibat pada dua kalimat yang saling bertentangan.",
+    "keyConcept": "Ketepatan konjungsi menjaga kelogisan hubungan antarkalimat.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Kaidah konjungsi antarkalimat."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TWK-060",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia",
+    "topic": "Surat Dinas & Etika Bahasa",
+    "competency": "Penalaran terapan Bahasa Indonesia dalam konteks pelayanan publik dan kebangsaan",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "reading_comprehension",
+    "estimatedSeconds": 50,
+    "text": "Bagian penutup surat dinas resmi instansi pemerintah yang paling efektif, sopan, dan baku adalah...",
+    "options": [
+      "Atas perhatian dan kerjasamanya kami ucapkan banyak-banyak terima kasih sekali.",
+      "Atas perhatian dan kerja sama Saudara, kami ucapkan terima kasih.",
+      "Demikian surat ini, mohon dimaklumi dan semoga cepat dibalas ya.",
+      "Terima kasih atas segala-galanya, ditunggu konfirmasinya secepat mungkin.",
+      "Atas perhatiannya, kami haturkan beribu-ribu terima kasih yang mendalam."
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Penutup surat dinas menggunakan kata baku \"kerja sama\" (terpisah), sapaan jelas (\"Saudara\", bukan \"-nya\"), dan tidak memakai ungkapan berlebihan.",
+    "explanationShort": "Penutup surat dinas menggunakan kata baku \"kerja sama\" (terpisah), sapaan jelas (\"Saudara\", bukan \"-nya\"), dan tidak memakai ungkapan berlebihan.",
+    "explanationFull": "Penutup surat dinas menggunakan kata baku \"kerja sama\" (terpisah), sapaan jelas (\"Saudara\", bukan \"-nya\"), dan tidak memakai ungkapan berlebihan.",
+    "explanationBeginner": "Cek: \"kerja sama\" terpisah, hindari \"-nya\" kabur, hindari \"banyak-banyak\".",
+    "whyCorrect": "Opsi B ringkas, hormat, baku, dan tepat secara tata bahasa dinas.",
+    "shortcutMethod": "Rumus penutup resmi: Atas perhatian [sapaan jelas], kami ucapkan terima kasih.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "\"kerjasamanya\" seharusnya dipisah dan \"banyak-banyak ... sekali\" berlebihan.",
+      "Tepat: baku dan proporsional.",
+      "Terlalu santai (\"ya\") untuk surat dinas resmi.",
+      "Tidak baku dan bernada mendesak kurang sopan.",
+      "Pemakaian \"-nya\" dan \"beribu-ribu\" kurang sesuai ragam dinas."
+    ],
+    "commonMistakes": "Menulis \"kerjasama\" serangkai atau \"atas perhatiannya\" dalam surat resmi.",
+    "keyConcept": "Bahasa surat dinas mengutamakan kesantunan, ketepatan bentuk, dan kejelasan sapaan.",
+    "referenceMeta": {
+      "source": "EYD Edisi V & kaidah Bahasa Indonesia baku (Badan Pengembangan dan Pembinaan Bahasa)",
+      "verifiedDate": "2026-12-29",
+      "note": "Pedoman tata naskah dinas & EYD V."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  }
+]

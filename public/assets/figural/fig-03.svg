@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" role="img" aria-label="Matriks 3x3 penggabungan arsiran persegi">
+  <title>Matriks 3x3 Superposisi Garis</title>
+  <rect x="0" y="0" width="280" height="240" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g stroke="#102942" stroke-width="2" fill="#ffffff">
+    <rect x="34" y="18" width="60" height="60" rx="6"/>
+    <rect x="110" y="18" width="60" height="60" rx="6"/>
+    <rect x="186" y="18" width="60" height="60" rx="6"/>
+    <rect x="34" y="90" width="60" height="60" rx="6"/>
+    <rect x="110" y="90" width="60" height="60" rx="6"/>
+    <rect x="186" y="90" width="60" height="60" rx="6"/>
+    <rect x="34" y="162" width="60" height="60" rx="6"/>
+    <rect x="110" y="162" width="60" height="60" rx="6"/>
+  </g>
+  <rect x="186" y="162" width="60" height="60" rx="6" fill="#effbf6" stroke="#087f63" stroke-width="2" stroke-dasharray="5,4"/>
+  <!-- Row 1: left half + right half = full -->
+  <rect x="40" y="24" width="24" height="48" fill="#102942" rx="2"/>
+  <rect x="140" y="24" width="24" height="48" fill="#087f63" rx="2"/>
+  <rect x="192" y="24" width="24" height="48" fill="#102942" rx="2"/>
+  <rect x="216" y="24" width="24" height="48" fill="#087f63" rx="2"/>
+  <!-- Row 2: top half + bottom half = full -->
+  <rect x="40" y="96" width="48" height="24" fill="#102942" rx="2"/>
+  <rect x="116" y="120" width="48" height="24" fill="#d4a843" rx="2"/>
+  <rect x="192" y="96" width="48" height="24" fill="#102942" rx="2"/>
+  <rect x="192" y="120" width="48" height="24" fill="#d4a843" rx="2"/>
+  <!-- Row 3: diag circle top-left + diag circle bottom-right = ? -->
+  <circle cx="52" cy="180" r="10" fill="#102942"/>
+  <circle cx="152" cy="204" r="10" fill="#087f63"/>
+  <text x="216" y="201" font-family="sans-serif" font-size="26" font-weight="800" text-anchor="middle" fill="#087f63">?</text>
+</svg>

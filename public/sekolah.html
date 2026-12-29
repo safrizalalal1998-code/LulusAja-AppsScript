@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LulusAja Sekolah — Belajar Seru SD, SMP, SMA &amp; SMK</title>
+  <meta name="description" content="Ruang belajar interaktif ramah anak dan remaja untuk SD/MI, SMP/MTs, SMA/MA, dan SMK lengkap dengan modul bertahap, mini-game edukatif, dan Rapor Belajar A4.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg:#f6f9fc; --surface:#f2f6fa; --card:#ffffff; --ink:#102942; --muted:#4f6477; --line:#d8e3ea; --em:#087f63; --em-soft:#e8f5ef; --gold:#d4a843; --gold-soft:#fff8e6; --navy:#102942; --radius:16px; --fs:16px; }
+    body[data-age-band="sd"] { --bg:#fffbf0; --surface:#fef6df; --card:#ffffff; --em:#059669; --em-soft:#e6faf1; --line:#eadfbf; --radius:22px; --fs:17px; }
+    body[data-age-band="smp"] { --bg:#f3f7fc; --surface:#eaf1fa; --card:#ffffff; --em:#087f63; --em-soft:#e6f6f0; --radius:18px; --fs:16px; }
+    body[data-age-band="sma"] { --bg:#f4f6f9; --surface:#edf1f5; --card:#ffffff; --em:#0f766e; --em-soft:#e6f4f3; --radius:14px; --fs:15.5px; }
+    body.dark { --bg:#0b1724; --surface:#16293d; --card:#122436; --ink:#f1f5f9; --muted:#a6bdd1; --line:#233c54; --em-soft:#10382e; --gold-soft:#2b2310; }
+    body.text-lg-mode { --fs:18.5px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+    html, body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; font-size:var(--fs); background:var(--bg); color:var(--ink); overflow-x:clip; margin:0; }
+    [hidden] { display:none !important; }
+    .sch-card { background:var(--card); border:1.5px solid var(--line); border-radius:var(--radius); min-width:0; }
+    .sch-btn { min-height:44px; padding:9px 15px; border-radius:12px; font-size:0.9rem; font-weight:700; cursor:pointer; border:1.5px solid var(--line); background:var(--card); color:var(--ink); text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; }
+    .sch-btn:hover:not(:disabled) { border-color:var(--em); background:var(--em-soft); }
+    .sch-btn-primary { background:var(--em); color:#fff; border-color:var(--em); }
+    .sch-btn-primary:hover:not(:disabled) { filter:brightness(1.06); background:var(--em); color:#fff; }
+    .sch-btn-gold { background:var(--gold-soft); color:#7a5400; border-color:var(--gold); }
+    .sch-btn:disabled { opacity:.5; cursor:not-allowed; }
+    .sch-input { width:100%; min-height:44px; padding:9px 12px; border-radius:12px; border:1.5px solid var(--line); background:var(--card); color:var(--ink); font-size:0.95rem; box-sizing:border-box; }
+    .sch-opt { width:100%; text-align:left; padding:13px 16px; border-radius:14px; border:2px solid var(--line); background:var(--card); color:var(--ink); font-size:0.95rem; line-height:1.45; cursor:pointer; display:flex; gap:10px; align-items:center; min-height:52px; }
+    body[data-age-band="sd"] .sch-opt { min-height:58px; font-size:1rem; }
+    .sch-opt.selected { border-color:var(--em); background:var(--em-soft); }
+    .sch-opt.correct { border-color:#059669; background:#e6faf1; color:#065f46; }
+    .sch-opt.wrong { border-color:#b45309; background:#fff7ed; color:#7c2d12; }
+    .sch-badge { display:inline-flex; align-items:center; gap:4px; padding:3px 10px; border-radius:999px; font-size:11.5px; font-weight:700; white-space:nowrap; }
+    .sch-nav-btn { font-size:13.5px; font-weight:700; color:var(--muted); background:none; border:0; cursor:pointer; padding:7px 10px; border-radius:10px; min-height:40px; }
+    .sch-nav-btn.active { color:var(--em); background:var(--em-soft); }
+    .sch-level-card { background:var(--card); border:2px solid var(--line); border-radius:20px; padding:20px; text-align:left; cursor:pointer; display:flex; flex-direction:column; gap:8px; }
+    .sch-level-card:hover, .sch-level-card.selected { border-color:var(--em); background:var(--em-soft); }
+    .sch-mb-nav { position:fixed; bottom:0; left:0; right:0; z-index:40; background:var(--card); border-top:1.5px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); padding:4px 4px calc(4px + env(safe-area-inset-bottom)); }
+    .sch-mb-btn { background:none; border:0; padding:6px 2px; font-size:11px; font-weight:700; color:var(--muted); cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:2px; min-height:46px; }
+    .sch-mb-btn.active { color:var(--em); }
+    .sch-bar-bg { height:10px; border-radius:99px; background:var(--line); overflow:hidden; }
+    .sch-bar-fill { height:100%; border-radius:99px; background:var(--em); }
+    .sch-rtl { direction:rtl; unicode-bidi:isolate; font-size:1.35rem; line-height:2; text-align:right; font-family:'Noto Naskh Arabic','Amiri',serif; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline:2.5px solid var(--em); outline-offset:2px; }
+    @media print {
+      header, .sch-mb-nav, .no-print { display:none !important; }
+      body { background:#fff !important; color:#000 !important; padding:0 !important; }
+      .sch-card { border:1px solid #ccc !important; box-shadow:none !important; }
+      @page { size:A4 portrait; margin:12mm; }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 md:pb-12" data-age-band="sd">
+  <!-- School-ONLY Header (strictly ZERO CPNS / PPPK links!) -->
+  <header class="sticky top-0 z-30 border-b px-3 sm:px-6 py-2.5" style="background:var(--card);border-color:var(--line)">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <a href="/" class="shrink-0 flex items-center gap-2 no-underline">
+          <img id="schLogo" src="/assets/logos/lulusaja-logo.svg" alt="LulusAja" class="h-7 sm:h-8">
+        </a>
+        <span class="sch-badge shrink-0" style="background:var(--em-soft);color:var(--em)">SEKOLAH</span>
+        <nav aria-label="Navigasi Sekolah" class="hidden md:flex items-center gap-1 ml-1">
+          <button type="button" class="sch-nav-btn active" data-sch-tab="home">Beranda</button>
+          <button type="button" class="sch-nav-btn" data-sch-tab="learn">Belajar</button>
+          <button type="button" class="sch-nav-btn" data-sch-tab="practice">Latihan</button>
+          <button type="button" class="sch-nav-btn" data-sch-tab="games">Mini-Game</button>
+          <button type="button" class="sch-nav-btn" data-sch-tab="results">Hasil</button>
+          <button type="button" class="sch-nav-btn" data-sch-tab="account">Akun &amp; Kelas</button>
+        </nav>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="schTextBtn" type="button" class="sch-btn min-h-[38px] px-2.5 text-xs" aria-label="Perbesar teks">A+</button>
+        <button id="schThemeBtn" type="button" class="sch-btn min-h-[38px] px-2.5 text-xs" aria-label="Ganti tema">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-5 grid gap-4">
+    <div id="schAlert" hidden role="status" class="sch-card p-3 text-sm font-semibold"></div>
+    <div id="schView"></div>
+  </main>
+
+  <!-- 5-item Mobile Bottom Navigation (exact required labels!) -->
+  <nav class="sch-mb-nav md:hidden" aria-label="Navigasi Bawah Sekolah">
+    <button type="button" class="sch-mb-btn active" data-sch-tab="home">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Beranda</span>
+    </button>
+    <button type="button" class="sch-mb-btn" data-sch-tab="learn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>Belajar</span>
+    </button>
+    <button type="button" class="sch-mb-btn" data-sch-tab="practice">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>Latihan</span>
+    </button>
+    <button type="button" class="sch-mb-btn" data-sch-tab="results">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+      <span>Hasil</span>
+    </button>
+    <button type="button" class="sch-mb-btn" data-sch-tab="account">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>
+      <span>Akun</span>
+    </button>
+  </nav>
+
+  <footer class="max-w-6xl mx-auto px-3 sm:px-6 pt-4 pb-6 text-center text-xs no-print" style="color:var(--muted)">
+    LulusAja Sekolah adalah platform belajar independen — bukan layanan resmi Kemendikdasmen, Kementerian Agama, atau pemerintah.
+  </footer>
+
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script defer src="/assets/js/sekolah-app.js"></script>
+</body>
+</html>

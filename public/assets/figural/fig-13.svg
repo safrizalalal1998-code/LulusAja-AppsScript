@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-label="Jaring-jaring kubus berbentuk salib berisi simbol A sampai F untuk diidentifikasi sisi berhadapan">
+  <title>Jaring-Jaring Kubus Berlabel Simbol</title>
+  <rect x="0" y="0" width="360" height="150" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(104,12)" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">
+    <!-- Atas -->
+    <rect x="42" y="0" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <text x="62" y="26" fill="#087f63">A</text>
+    <!-- Baris tengah -->
+    <rect x="0" y="42" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <text x="20" y="68" fill="#102942">B</text>
+    <rect x="42" y="42" width="40" height="40" fill="#effbf6" stroke="#087f63" stroke-width="2"/>
+    <text x="62" y="68" fill="#102942">C</text>
+    <rect x="84" y="42" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <text x="104" y="68" fill="#102942">D</text>
+    <rect x="126" y="42" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <text x="146" y="68" fill="#d4a843">E</text>
+    <!-- Bawah -->
+    <rect x="42" y="84" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <text x="62" y="110" fill="#087f63">F</text>
+  </g>
+</svg>

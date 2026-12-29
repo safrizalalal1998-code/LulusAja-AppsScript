@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "curriculumVersion": "CP-BSKAP-046-2025",
+  "targetTotal": 600,
+  "editorialTargets": {
+    "sd": 240,
+    "smp": 150,
+    "sma": 150,
+    "smk": 60
+  },
+  "disclaimer": "LulusAja Sekolah adalah platform belajar independen — bukan layanan resmi Kemendikdasmen, Kementerian Agama, atau pemerintah. Rapor Belajar LulusAja bukan transkrip nilai resmi sekolah.",
+  "references": [
+    {
+      "code": "Permendikbudristek 12/2024 & Permendikdasmen 13/2025",
+      "title": "Struktur Kurikulum Merdeka PAUD–Dasmen (Pembaruan 2025/2026)",
+      "url": "https://kurikulum.kemdikbud.go.id/"
+    },
+    {
+      "code": "Kepka BSKAP 032/H/KR/2024 & 046/H/KR/2025",
+      "title": "Capaian Pembelajaran (CP) Fase A–F",
+      "url": "https://www.kemendikdasmen.go.id/"
+    },
+    {
+      "code": "TKA Pusmendik",
+      "title": "Tes Kemampuan Akademik (Sukarela Akhir Jenjang)",
+      "url": "https://pusmendik.kemendikdasmen.go.id/tka/"
+    },
+    {
+      "code": "KMA 450/2024 & KMA 1503/2025",
+      "title": "Pedoman Kurikulum Madrasah (MI, MTs, MA)",
+      "url": "https://kemenag.go.id/"
+    }
+  ],
+  "levels": [
+    {
+      "id": "sd",
+      "label": "SD / MI",
+      "shortLabel": "SD/MI",
+      "ageBand": "sd",
+      "description": "Belajar seru dengan gambar, permainan edukatif, dan penjelasan ramah anak.",
+      "grades": [
+        { "grade": 1, "phase": "A", "label": "Kelas 1" },
+        { "grade": 2, "phase": "A", "label": "Kelas 2" },
+        { "grade": 3, "phase": "B", "label": "Kelas 3" },
+        { "grade": 4, "phase": "B", "label": "Kelas 4" },
+        { "grade": 5, "phase": "C", "label": "Kelas 5" },
+        { "grade": 6, "phase": "C", "label": "Kelas 6 (TKA)" }
+      ],
+      "subjects": [
+        "Matematika",
+        "Bahasa Indonesia",
+        "IPAS",
+        "Pendidikan Pancasila",
+        "Bahasa Inggris"
+      ]
+    },
+    {
+      "id": "smp",
+      "label": "SMP / MTs",
+      "shortLabel": "SMP/MTs",
+      "ageBand": "smp",
+      "description": "Kuasai konsep inti, penalaran ilmiah, literasi, dan persiapan TKA SMP.",
+      "grades": [
+        { "grade": 7, "phase": "D", "label": "Kelas 7" },
+        { "grade": 8, "phase": "D", "label": "Kelas 8" },
+        { "grade": 9, "phase": "D", "label": "Kelas 9 (TKA)" }
+      ],
+      "subjects": [
+        "Matematika",
+        "Bahasa Indonesia",
+        "Bahasa Inggris",
+        "IPA",
+        "IPS",
+        "Informatika",
+        "Pendidikan Pancasila"
+      ]
+    },
+    {
+      "id": "sma",
+      "label": "SMA / MA",
+      "shortLabel": "SMA/MA",
+      "ageBand": "sma",
+      "description": "Dashboard belajar analitis, penguatan materi Fase E–F, dan persiapan TKA.",
+      "grades": [
+        { "grade": 10, "phase": "E", "label": "Kelas 10" },
+        { "grade": 11, "phase": "F", "label": "Kelas 11" },
+        { "grade": 12, "phase": "F", "label": "Kelas 12 (TKA)" }
+      ],
+      "subjects": [
+        "Matematika",
+        "Bahasa Indonesia",
+        "Bahasa Inggris",
+        "Fisika",
+        "Kimia",
+        "Biologi",
+        "Ekonomi",
+        "Sosiologi",
+        "Sejarah",
+        "Geografi",
+        "Informatika"
+      ]
+    },
+    {
+      "id": "smk",
+      "label": "SMK",
+      "shortLabel": "SMK",
+      "ageBand": "sma",
+      "description": "Kompetensi terapan, studi kasus industri, serta pilihan jalur 3 atau 4 tahun.",
+      "supportsFourYear": true,
+      "grades": [
+        { "grade": 10, "phase": "E", "label": "Kelas 10" },
+        { "grade": 11, "phase": "F", "label": "Kelas 11" },
+        { "grade": 12, "phase": "F", "label": "Kelas 12 (TKA / UKK)" },
+        { "grade": 13, "phase": "F", "label": "Kelas 13 (Program 4 Tahun)" }
+      ],
+      "majors": [
+        { "id": "akl", "label": "Akuntansi & Keuangan Lembaga (AKL)" },
+        { "id": "mplb", "label": "Manajemen Perkantoran & Layanan Bisnis (MPLB)" },
+        { "id": "tkj", "label": "Teknik Jaringan Komputer & Telekomunikasi (TKJ/TJKT)" },
+        { "id": "pplg", "label": "Pengembangan Perangkat Lunak & Gim (PPLG)" },
+        { "id": "dkv", "label": "Desain Komunikasi Visual (DKV)" },
+        { "id": "bdp", "label": "Pemasaran & Bisnis Digital" }
+      ],
+      "subjects": [
+        "Akuntansi & Keuangan",
+        "Administrasi Perkantoran",
+        "Jaringan Komputer",
+        "Pemrograman & Gim",
+        "Desain Komunikasi Visual",
+        "Pemasaran & Bisnis Digital",
+        "Matematika Terapan",
+        "Bahasa Indonesia",
+        "Bahasa Inggris"
+      ]
+    }
+  ],
+  "madrasahSubjects": [
+    { "id": "qh", "label": "Al-Qur'an Hadis", "rtl": true, "reviewNote": "Memerlukan tinjauan ahli agama (REQUIRES ACADEMIC REVIEW)" },
+    { "id": "aa", "label": "Akidah Akhlak", "rtl": false, "reviewNote": "Memerlukan tinjauan ahli agama (REQUIRES ACADEMIC REVIEW)" },
+    { "id": "fikih", "label": "Fikih", "rtl": false, "reviewNote": "Memerlukan tinjauan ahli agama (REQUIRES ACADEMIC REVIEW)" },
+    { "id": "ski", "label": "Sejarah Kebudayaan Islam (SKI)", "rtl": false, "reviewNote": "Memerlukan tinjauan ahli sejarah Islam (REQUIRES ACADEMIC REVIEW)" },
+    { "id": "arab", "label": "Bahasa Arab", "rtl": true, "reviewNote": "Memerlukan tinjauan ahli Bahasa Arab (REQUIRES ACADEMIC REVIEW)" }
+  ],
+  "miniGames": [
+    { "id": "tebak-angka", "title": "Tebak Angka", "desc": "Temukan angka rahasia dengan petunjuk lebih besar atau lebih kecil.", "minGrade": 1, "maxGrade": 6, "enabled": true },
+    { "id": "pasangkan-jawaban", "title": "Pasangkan Jawaban", "desc": "Hubungkan pasangan kata, hitungan, atau konsep yang tepat.", "minGrade": 1, "maxGrade": 12, "enabled": true },
+    { "id": "susun-kata", "title": "Susun Kata", "desc": "Rangkai huruf acak menjadi kosakata bahasa Indonesia yang benar.", "minGrade": 1, "maxGrade": 6, "enabled": true },
+    { "id": "pecahan-interaktif", "title": "Pecahan Interaktif", "desc": "Warnai potongan pizza/kue agar sesuai dengan pecahan yang diminta.", "minGrade": 3, "maxGrade": 8, "enabled": true },
+    { "id": "tebak-bangun", "title": "Tebak Bangun Datar", "desc": "Kenali bentuk geometri dan ciri-ciri sisinya dari gambar SVG.", "minGrade": 1, "maxGrade": 7, "enabled": true },
+    { "id": "kuis-cepat", "title": "Kuis Cepat", "desc": "Jawab soal singkat dalam 45 detik untuk melatih fokus dan ketelitian.", "minGrade": 2, "maxGrade": 12, "enabled": true },
+    { "id": "lengkapi-kalimat", "title": "Lengkapi Kalimat", "desc": "Pilih kata yang paling tepat agar kalimat menjadi padu dan bermakna.", "minGrade": 1, "maxGrade": 9, "enabled": true },
+    { "id": "membaca-jam", "title": "Membaca Jam", "desc": "Lihat posisi jarum jam analog dan tebak waktu yang tepat.", "minGrade": 1, "maxGrade": 5, "enabled": true },
+    { "id": "urutkan-bilangan", "title": "Urutkan Bilangan", "desc": "Susun deretan angka dari yang terkecil hingga terbesar.", "minGrade": 1, "maxGrade": 7, "enabled": true },
+    { "id": "tantangan-matematika", "title": "Tantangan Matematika", "desc": "Rangkaian soal hitung beruntun dengan penghitung skor harian.", "minGrade": 3, "maxGrade": 12, "enabled": true }
+  ]
+}

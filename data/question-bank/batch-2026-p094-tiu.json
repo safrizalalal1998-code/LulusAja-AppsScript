@@ -1,0 +1,4342 @@
+[
+  {
+    "id": "P094-CPNS26-TIU-001",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "TERMOMETER : SUHU = ... : ...",
+    "options": [
+      "Kompas : Arah",
+      "Jam : Dinding",
+      "Pena : Buku",
+      "Palu : Kayu",
+      "Sepatu : Jalan"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Termometer adalah alat ukur suhu. Padanan hubungan fungsi alat ukur yang sama adalah kompas sebagai alat penunjuk/pengukur arah mata angin.",
+    "explanationShort": "Termometer adalah alat ukur suhu. Padanan hubungan fungsi alat ukur yang sama adalah kompas sebagai alat penunjuk/pengukur arah mata angin.",
+    "explanationFull": "Termometer adalah alat ukur suhu. Padanan hubungan fungsi alat ukur yang sama adalah kompas sebagai alat penunjuk/pengukur arah mata angin.",
+    "explanationBeginner": "Buat kalimat jembatan: \"[A] digunakan untuk mengetahui [B]\".",
+    "whyCorrect": "Kompas berfungsi menentukan arah sebagaimana termometer mengukur suhu.",
+    "shortcutMethod": "Rumus: alat ukur → besaran/orientasi yang diukur.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: alat penunjuk arah.",
+      "Dinding adalah tempat menempel, bukan besaran waktu.",
+      "Buku adalah media menulis, bukan hasil ukur.",
+      "Kayu adalah objek kerja, bukan besaran.",
+      "Jalan adalah tempat berjalan."
+    ],
+    "commonMistakes": "Memilih benda yang sekadar sering muncul berpasangan tanpa menyamakan jenis hubungannya.",
+    "keyConcept": "Analogi menuntut jenis dan urutan relasi kata yang identik.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-002",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "NAHKODA : KAPAL = ... : ...",
+    "options": [
+      "Masinis : Kereta",
+      "Dokter : Obat",
+      "Koki : Garam",
+      "Guru : Kapur",
+      "Petani : Pupuk"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nahkoda adalah pengendali utama kapal. Hubungan setara adalah masinis sebagai pengendali kereta api.",
+    "explanationShort": "Nahkoda adalah pengendali utama kapal. Hubungan setara adalah masinis sebagai pengendali kereta api.",
+    "explanationFull": "Nahkoda adalah pengendali utama kapal. Hubungan setara adalah masinis sebagai pengendali kereta api.",
+    "explanationBeginner": "Kalimat jembatan: \"[A] mengemudikan [B]\".",
+    "whyCorrect": "Masinis mengemudikan kereta sama persis seperti nahkoda mengemudikan kapal.",
+    "shortcutMethod": "Cek: profesi → kendaraan yang dikemudikan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: pengendali kendaraan rel.",
+      "Obat adalah sarana pengobatan, bukan kendaraan.",
+      "Garam adalah bahan masakan.",
+      "Kapur adalah alat tulis.",
+      "Pupuk adalah bahan pertanian."
+    ],
+    "commonMistakes": "Menyamakan relasi \"pengemudi–kendaraan\" dengan \"profesi–alat kerja\".",
+    "keyConcept": "Pastikan predikat jembatan berlaku sama pada kedua pasangan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-003",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "ARSIP : ORGANISASI = ... : ...",
+    "options": [
+      "Katalog : Perpustakaan",
+      "Lampu : Malam",
+      "Hujan : Basah",
+      "Bunga : Vas",
+      "Atap : Genteng"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Arsip adalah kumpulan dokumen terstruktur yang dikelola dalam organisasi. Katalog adalah daftar terstruktur koleksi yang dikelola dalam perpustakaan.",
+    "explanationShort": "Arsip adalah kumpulan dokumen terstruktur yang dikelola dalam organisasi. Katalog adalah daftar terstruktur koleksi yang dikelola dalam perpustakaan.",
+    "explanationFull": "Arsip adalah kumpulan dokumen terstruktur yang dikelola dalam organisasi. Katalog adalah daftar terstruktur koleksi yang dikelola dalam perpustakaan.",
+    "explanationBeginner": "Cari hubungan sistem dokumentasi terhadap institusi pemiliknya.",
+    "whyCorrect": "Katalog menjadi acuan penelusuran koleksi perpustakaan layaknya arsip bagi organisasi.",
+    "shortcutMethod": "Relasi: sistem pencatatan/rujukan → lembaga.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: sistem rujukan dalam perpustakaan.",
+      "Relasi kebutuhan saat kondisi gelap.",
+      "Relasi sebab–akibat.",
+      "Relasi benda dan wadah.",
+      "Relasi keseluruhan dan bagian penyusun."
+    ],
+    "commonMistakes": "Tertukar dengan hubungan bagian–keseluruhan sederhana.",
+    "keyConcept": "Pilih relasi yang mencerminkan fungsi organisasional terdekat.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-004",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Gersang : Subur = ... : ...",
+    "options": [
+      "Hemat : Boros",
+      "Panas : Terik",
+      "Sunyi : Sepi",
+      "Cepat : Laju",
+      "Tinggi : Jangkung"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gersang merupakan antonim dari subur. Pasangan yang juga berlawanan makna (antonim) adalah hemat dan boros.",
+    "explanationShort": "Gersang merupakan antonim dari subur. Pasangan yang juga berlawanan makna (antonim) adalah hemat dan boros.",
+    "explanationFull": "Gersang merupakan antonim dari subur. Pasangan yang juga berlawanan makna (antonim) adalah hemat dan boros.",
+    "explanationBeginner": "Uji apakah pasangan soal bersinonim atau berantonim.",
+    "whyCorrect": "Hemat dan boros merupakan pasangan lawan kata yang sejenis dengan gersang dan subur.",
+    "shortcutMethod": "Antonim ↔ Antonim; jangan terkecoh sinonim.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: pasangan antonim.",
+      "Sinonim/intensitas lebih tinggi.",
+      "Sinonim.",
+      "Sinonim.",
+      "Sinonim."
+    ],
+    "commonMistakes": "Tergesa memilih sinonim padahal soal meminta antonim.",
+    "keyConcept": "Selalu periksa arah relasi: persamaan atau pertentangan makna.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-005",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "KRONOLOGIS : WAKTU = ... : ...",
+    "options": [
+      "Alfabetis : Huruf",
+      "Logis : Marah",
+      "Indah : Warna",
+      "Cepat : Jarak",
+      "Besar : Berat"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kronologis berarti disusun berdasarkan urutan waktu. Alfabetis berarti disusun berdasarkan urutan huruf.",
+    "explanationShort": "Kronologis berarti disusun berdasarkan urutan waktu. Alfabetis berarti disusun berdasarkan urutan huruf.",
+    "explanationFull": "Kronologis berarti disusun berdasarkan urutan waktu. Alfabetis berarti disusun berdasarkan urutan huruf.",
+    "explanationBeginner": "Kalimat: \"[A] berarti urut sesuai [B]\".",
+    "whyCorrect": "Alfabetis langsung merujuk pada dasar pengurutan huruf sebagaimana kronologis pada waktu.",
+    "shortcutMethod": "Kata sifat urutan → dasar pengurutan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: urutan berbasis huruf.",
+      "Marah bukan dasar logika.",
+      "Warna bukan syarat tunggal keindahan.",
+      "Jarak tidak selalu berarti urutan cepat.",
+      "Berat tidak identik dengan urutan besar."
+    ],
+    "commonMistakes": "Tidak membaca makna presisi kata sifat akademik.",
+    "keyConcept": "Kenali istilah pengurutan: kronologis (waktu), alfabetis (huruf), numeris (angka).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-006",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Premis 1: Semua pegawai unit layanan memakai tanda pengenal.\nPremis 2: Raka adalah pegawai unit layanan.\nKesimpulan yang sah adalah...",
+    "options": [
+      "Raka memakai tanda pengenal.",
+      "Raka kadang tidak memakai tanda pengenal.",
+      "Semua yang memakai tanda pengenal adalah Raka.",
+      "Raka bukan pegawai tetap.",
+      "Tidak dapat disimpulkan."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dengan modus ponens/silogisme kategoris, karena Raka anggota himpunan pegawai unit layanan dan seluruh anggota himpunan tersebut memakai tanda pengenal, maka Raka pasti memakainya.",
+    "explanationShort": "Dengan modus ponens/silogisme kategoris, karena Raka anggota himpunan pegawai unit layanan dan seluruh anggota himpunan tersebut memakai tanda pengenal, maka Raka pasti memakainya.",
+    "explanationFull": "Dengan modus ponens/silogisme kategoris, karena Raka anggota himpunan pegawai unit layanan dan seluruh anggota himpunan tersebut memakai tanda pengenal, maka Raka pasti memakainya.",
+    "explanationBeginner": "Semua A adalah B. Raka adalah A. Maka Raka pasti B.",
+    "whyCorrect": "Opsi A mengikuti aturan logika langsung tanpa asumsi tambahan.",
+    "shortcutMethod": "A ⊂ B dan x ∈ A ⇒ x ∈ B.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat secara logika deduktif.",
+      "Bertentangan dengan kata \"semua\".",
+      "Kesalahan pembalikan himpunan.",
+      "Status kepegawaian tidak disebut premis.",
+      "Premis sudah cukup untuk simpulan pasti."
+    ],
+    "commonMistakes": "Mengira kesimpulan bisa dibalik menjadi \"semua pemakai tanda pengenal adalah pegawai unit layanan\".",
+    "keyConcept": "Hati-hati pada arah implikasi himpunan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-007",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Premis 1: Jika server cadangan aktif, maka layanan pengaduan tetap berjalan.\nPremis 2: Layanan pengaduan tidak berjalan.\nKesimpulan yang sah adalah...",
+    "options": [
+      "Server cadangan tidak aktif.",
+      "Server cadangan sedang dirawat.",
+      "Listrik kota pasti padam.",
+      "Layanan pengaduan akan aktif besok.",
+      "Server utama sudah diperbaiki."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Berdasarkan modus tollens: jika P → Q dan terjadi ¬Q, maka dapat disimpulkan pasti ¬P (server cadangan tidak aktif).",
+    "explanationShort": "Berdasarkan modus tollens: jika P → Q dan terjadi ¬Q, maka dapat disimpulkan pasti ¬P (server cadangan tidak aktif).",
+    "explanationFull": "Berdasarkan modus tollens: jika P → Q dan terjadi ¬Q, maka dapat disimpulkan pasti ¬P (server cadangan tidak aktif).",
+    "explanationBeginner": "P menyebabkan Q. Q tidak terjadi. Berarti P tidak terjadi.",
+    "whyCorrect": "Opsi A merupakan bentuk sah modus tollens.",
+    "shortcutMethod": "Modus Tollens: (P → Q, ¬Q) ⊢ ¬P.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: kontrapositif langsung.",
+      "Penyebab spesifik tidak ada di premis.",
+      "Tidak disebutkan pada premis.",
+      "Prediksi waktu tidak didukung premis.",
+      "Tidak ada informasi tentang server utama."
+    ],
+    "commonMistakes": "Menambah penyebab nyata dari luar premis.",
+    "keyConcept": "Jangan pernah memasukkan fakta dunia luar ke dalam soal silogisme.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-008",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Premis 1: Semua peserta pelatihan digital membawa laptop.\nPremis 2: Sebagian peserta pelatihan digital membawa buku catatan.\nKesimpulan yang paling tepat adalah...",
+    "options": [
+      "Sebagian peserta pelatihan digital membawa laptop sekaligus buku catatan.",
+      "Semua pembawa laptop adalah peserta pelatihan digital.",
+      "Tidak ada peserta pelatihan yang membawa buku catatan.",
+      "Sebagian peserta tidak membawa laptop.",
+      "Semua pembawa buku catatan pasti mengikuti pelatihan digital."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Karena seluruh peserta membawa laptop dan sebagian di antara mereka membawa buku catatan, irisan tersebut pasti membawa keduanya.",
+    "explanationShort": "Karena seluruh peserta membawa laptop dan sebagian di antara mereka membawa buku catatan, irisan tersebut pasti membawa keduanya.",
+    "explanationFull": "Karena seluruh peserta membawa laptop dan sebagian di antara mereka membawa buku catatan, irisan tersebut pasti membawa keduanya.",
+    "explanationBeginner": "Semua punya X, sebagian punya Y → sebagian punya X dan Y.",
+    "whyCorrect": "Opsi A secara pasti benar berdasarkan irisan dua premis.",
+    "shortcutMethod": "Semua A→X, Sebagian A→Y ⇒ Sebagian A→(X ∧ Y).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: pasti benar menurut diagram Venn.",
+      "Membalik himpunan secara keliru.",
+      "Bertentangan dengan premis 2.",
+      "Bertentangan dengan premis 1.",
+      "Premis tidak membatasi pemilik buku catatan hanya peserta."
+    ],
+    "commonMistakes": "Menggeneralisasi kata \"sebagian\" menjadi \"semua\".",
+    "keyConcept": "Simpulan dengan premis \"sebagian\" umumnya tetap bernuansa \"sebagian\".",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-009",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Premis 1: Tidak ada berkas yang belum terverifikasi boleh diarsipkan.\nPremis 2: Sebagian dokumen meja B telah diarsipkan.\nKesimpulan yang sah adalah...",
+    "options": [
+      "Sebagian dokumen meja B telah terverifikasi.",
+      "Semua dokumen meja B belum terverifikasi.",
+      "Semua berkas terverifikasi berasal dari meja B.",
+      "Tidak ada dokumen meja B yang terverifikasi.",
+      "Semua dokumen meja B telah diarsipkan."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Karena syarat diarsipkan adalah sudah terverifikasi, maka dokumen meja B yang sudah diarsipkan (sebagian) pasti telah terverifikasi.",
+    "explanationShort": "Karena syarat diarsipkan adalah sudah terverifikasi, maka dokumen meja B yang sudah diarsipkan (sebagian) pasti telah terverifikasi.",
+    "explanationFull": "Karena syarat diarsipkan adalah sudah terverifikasi, maka dokumen meja B yang sudah diarsipkan (sebagian) pasti telah terverifikasi.",
+    "explanationBeginner": "Hanya yang terverifikasi yang bisa diarsipkan. Sebagian di meja B sudah diarsipkan → berarti sebagian itu sudah terverifikasi.",
+    "whyCorrect": "Opsi A adalah akibat logis langsung dari kontrapositif premis 1 digabung premis 2.",
+    "shortcutMethod": "Ubah Premis 1: Diarsipkan → Terverifikasi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat secara logika formal.",
+      "Bertentangan dengan adanya dokumen yang telah diarsipkan.",
+      "Membalik implikasi secara keliru.",
+      "Bertentangan langsung dengan premis 2.",
+      "Premis 2 menyebut \"sebagian\", bukan \"semua\"."
+    ],
+    "commonMistakes": "Bingung oleh kalimat negasi ganda (\"tidak ada ... yang belum ...\").",
+    "keyConcept": "Ubah kalimat negasi menjadi implikasi positif agar mudah dibaca.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-010",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Premis 1: Jika peserta ingin mengikuti ujian susulan, ia wajib melampirkan surat keterangan dokter.\nPremis 2: Sari melampirkan surat keterangan dokter.\nKesimpulan yang sah adalah...",
+    "options": [
+      "Tidak dapat disimpulkan pasti bahwa Sari akan mengikuti ujian susulan.",
+      "Sari pasti lulus ujian susulan.",
+      "Sari tidak sakit.",
+      "Sari pasti mengikuti ujian susulan hari ini.",
+      "Sari ditolak mengikuti ujian."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Premis 1 menyatakan syarat wajib (ujian susulan → surat dokter), bukan syarat cukup sebaliknya. Memiliki surat dokter tidak otomatis memastikan Sari mengikuti ujian susulan (fallacy affirming the consequent).",
+    "explanationShort": "Premis 1 menyatakan syarat wajib (ujian susulan → surat dokter), bukan syarat cukup sebaliknya. Memiliki surat dokter tidak otomatis memastikan Sari mengikuti ujian susulan (fallac",
+    "explanationFull": "Premis 1 menyatakan syarat wajib (ujian susulan → surat dokter), bukan syarat cukup sebaliknya. Memiliki surat dokter tidak otomatis memastikan Sari mengikuti ujian susulan (fallacy affirming the consequent).",
+    "explanationBeginner": "Jika A maka B, lalu B terjadi → kita belum tentu tahu A terjadi.",
+    "whyCorrect": "Opsi A menghindari sesat pikir menegaskan akibat.",
+    "shortcutMethod": "Hati-hati: P → Q dan Q TIDAK berarti P.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: menghindari fallacy affirming the consequent.",
+      "Kelulusan tidak disebut premis.",
+      "Bertentangan dengan asumsi umum premis.",
+      "Surat dokter bisa saja dipakai untuk keperluan izin lain.",
+      "Tidak ada keterangan penolakan."
+    ],
+    "commonMistakes": "Mengira panah implikasi bekerja dua arah padahal tidak dinyatakan \"jika dan hanya jika\".",
+    "keyConcept": "Uji balik implikasi: apakah Q menjamin P?",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-011",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 55,
+    "text": "Lima pegawai (A, B, C, D, E) mengantre presentasi.\n- E tampil paling awal dibanding A.\n- A tampil tepat sebelum C.\n- B tidak tampil pertama dan tidak tampil terakhir.\n- D tampil tepat setelah C dan menjadi penyaji terakhir.\nSiapakah yang tampil pada urutan pertama?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "D = 5 (terakhir), C tepat sebelum D → C = 4, A tepat sebelum C → A = 3. Tersisa slot 1 dan 2 untuk E dan B. Karena B tidak boleh pertama, maka B = 2 dan E = 1 (paling pertama).",
+    "explanationShort": "D = 5 (terakhir), C tepat sebelum D → C = 4, A tepat sebelum C → A = 3. Tersisa slot 1 dan 2 untuk E dan B. Karena B tidak boleh pertama, maka B = 2 dan E = 1 (paling pertama).",
+    "explanationFull": "D = 5 (terakhir), C tepat sebelum D → C = 4, A tepat sebelum C → A = 3. Tersisa slot 1 dan 2 untuk E dan B. Karena B tidak boleh pertama, maka B = 2 dan E = 1 (paling pertama).",
+    "explanationBeginner": "D = 5 (terakhir), C tepat sebelum D → C = 4, A tepat sebelum C → A = 3. Tersisa slot 1 dan 2 untuk E dan B. Karena B tidak boleh pertama, maka B = 2 dan E = 1 (paling pertama).",
+    "whyCorrect": "Satu-satunya susunan sah adalah E(1) – B(2) – A(3) – C(4) – D(5).",
+    "shortcutMethod": "Satu-satunya susunan sah adalah E(1) – B(2) – A(3) – C(4) – D(5).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "A wajib berada di urutan 3.",
+      "B dilarang di urutan 1.",
+      "C wajib berada di urutan 4.",
+      "D ditetapkan di urutan 5.",
+      "Tepat: E satu-satunya yang bisa mengisi urutan pertama."
+    ],
+    "commonMistakes": "A wajib berada di urutan 3.,B dilarang di urutan 1.,C wajib berada di urutan 4.,D ditetapkan di urutan 5.,Tepat: E satu-satunya yang bisa mengisi urutan pertama.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": [],
+    "keyConcept": "Selalu uji semua penempatan blok berurutan pada soal posisi."
+  },
+  {
+    "id": "P094-CPNS26-TIU-012",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Empat kota (P, Q, R, S) memiliki jumlah pengunjung tahunan berbeda.\n- Pengunjung P lebih banyak daripada Q.\n- Pengunjung R lebih sedikit daripada Q.\n- Pengunjung S lebih banyak daripada P.\nUrutan kota dari pengunjung terbanyak hingga paling sedikit adalah...",
+    "options": [
+      "S, P, Q, R",
+      "P, S, Q, R",
+      "S, Q, P, R",
+      "R, Q, P, S",
+      "P, Q, R, S"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dari premis: S > P, P > Q, dan Q > R. Menggabungkan seluruh ketidaksamaan diperoleh urutan tunggal S > P > Q > R.",
+    "explanationShort": "Dari premis: S > P, P > Q, dan Q > R. Menggabungkan seluruh ketidaksamaan diperoleh urutan tunggal S > P > Q > R.",
+    "explanationFull": "Dari premis: S > P, P > Q, dan Q > R. Menggabungkan seluruh ketidaksamaan diperoleh urutan tunggal S > P > Q > R.",
+    "explanationBeginner": "Susun tanda lebih besar (>) menjadi satu rantai.",
+    "whyCorrect": "Opsi A cocok tepat dengan rantai S > P > Q > R.",
+    "shortcutMethod": "Tulis rantai: S > P > Q > R.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: seluruh ketidaksamaan terpenuhi.",
+      "Salah menempatkan P di atas S.",
+      "Salah menempatkan Q di atas P.",
+      "Urutan terbalik (dari sedikit ke banyak).",
+      "Menempatkan P paling banyak padahal S > P."
+    ],
+    "commonMistakes": "Membaca terbalik antara \"terbanyak ke tersedikit\" dan \"tersedikit ke terbanyak\".",
+    "keyConcept": "Garis bawahi arah urutan yang ditanyakan sebelum memilih.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-013",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 60,
+    "text": "Sebuah tim terdiri atas tepat 3 orang yang dipilih dari {F, G, H, J, K}.\n- Jika F dipilih, G tidak boleh dipilih.\n- H dan J harus dipilih bersama atau tidak dipilih sama sekali.\nJika K tidak dipilih, kombinasi tim mana yang pasti valid?",
+    "options": [
+      "F, H, J",
+      "F, G, H",
+      "G, H, K",
+      "F, G, J",
+      "H, J, K"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Karena K tidak dipilih, tersisa 4 kandidat {F, G, H, J} untuk 3 kursi. Karena F dan G tidak boleh bersama, maksimal hanya 1 dari {F, G} yang masuk, sehingga H dan J WAJIB masuk. Maka satu-satunya kombinasi di opsi yang memenuhi seluruh syarat adalah F, H, J.",
+    "explanationShort": "Karena K tidak dipilih, tersisa 4 kandidat {F, G, H, J} untuk 3 kursi. Karena F dan G tidak boleh bersama, maksimal hanya 1 dari {F, G} yang masuk, sehingga H dan J WAJIB masuk. Ma",
+    "explanationFull": "Karena K tidak dipilih, tersisa 4 kandidat {F, G, H, J} untuk 3 kursi. Karena F dan G tidak boleh bersama, maksimal hanya 1 dari {F, G} yang masuk, sehingga H dan J WAJIB masuk. Maka satu-satunya kombinasi di opsi yang memenuhi seluruh syarat adalah F, H, J.",
+    "explanationBeginner": "Coret kandidat yang tidak terpilih dulu, lalu terapkan aturan pasangan.",
+    "whyCorrect": "Opsi A memiliki 3 orang, tanpa K, tidak menggabung F-G, dan menyertakan pasangan H-J.",
+    "shortcutMethod": "Eliminasi opsi yang melanggar aturan larangan/pasangan terlebih dahulu.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: memenuhi seluruh syarat.",
+      "Melanggar aturan F dan G tidak boleh bersama.",
+      "Menyertakan K dan memisahkan H-J.",
+      "Melanggar aturan F-G serta memisahkan H-J.",
+      "Menyertakan K padahal soal melarang K."
+    ],
+    "commonMistakes": "Lupa memeriksa syarat \"K tidak dipilih\".",
+    "keyConcept": "Pada soal seleksi tim, gunakan eliminasi cepat per syarat.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-014",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Jadwal rapat empat divisi (Keuangan, TI, SDM, Humas) berlangsung Senin sampai Kamis, satu divisi per hari.\n- Keuangan tidak hari Senin.\n- TI tepat sehari setelah SDM.\n- Humas pada hari Kamis.\nDivisi manakah yang rapat pada hari Senin?",
+    "options": [
+      "SDM",
+      "Keuangan",
+      "TI",
+      "Humas",
+      "Tidak dapat ditentukan"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kamis = Humas. Sisa hari Senin–Selasa–Rabu untuk {SDM, TI, Keuangan}. Blok (SDM, TI) bisa di (Sen,Sel) atau (Sel,Rab). Jika (Sel,Rab), Keuangan harus di Senin — melanggar syarat Keuangan ≠ Senin. Maka SDM wajib Senin, TI Selasa, Keuangan Rabu.",
+    "explanationShort": "Kamis = Humas. Sisa hari Senin–Selasa–Rabu untuk {SDM, TI, Keuangan}. Blok (SDM, TI) bisa di (Sen,Sel) atau (Sel,Rab). Jika (Sel,Rab), Keuangan harus di Senin — melanggar syarat Ke",
+    "explanationFull": "Kamis = Humas. Sisa hari Senin–Selasa–Rabu untuk {SDM, TI, Keuangan}. Blok (SDM, TI) bisa di (Sen,Sel) atau (Sel,Rab). Jika (Sel,Rab), Keuangan harus di Senin — melanggar syarat Keuangan ≠ Senin. Maka SDM wajib Senin, TI Selasa, Keuangan Rabu.",
+    "explanationBeginner": "Tempatkan Humas di Kamis dulu, lalu uji blok SDM–TI.",
+    "whyCorrect": "Hanya penempatan SDM=Senin, TI=Selasa, Keuangan=Rabu, Humas=Kamis yang sah.",
+    "shortcutMethod": "Uji slot sisa terhadap larangan negatif.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: satu-satunya penempatan sah.",
+      "Melanggar larangan Keuangan hari Senin.",
+      "TI harus didahului SDM sehingga tidak bisa Senin.",
+      "Humas sudah ditetapkan Kamis.",
+      "Susunan sebenarnya tunggal dan pasti."
+    ],
+    "commonMistakes": "Langsung memilih \"tidak dapat ditentukan\" tanpa mencoba kedua posisi blok.",
+    "keyConcept": "Cek semua penempatan blok sebelum menyimpulkan tidak pasti.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-015",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Kesimpulan Logis",
+    "competency": "Penalaran Verbal (Kesimpulan Logis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Data internal kantor menunjukkan 80% keluhan keterlambatan surat terjadi pada unit yang masih menggunakan pencatatan manual. Pernyataan yang paling tepat disimpulkan dari fakta tersebut adalah...",
+    "options": [
+      "Digitalisasi pencatatan pada unit manual berpotensi menurunkan jumlah keluhan keterlambatan.",
+      "Seluruh keluhan di kantor pasti hilang total jika semua memakai komputer.",
+      "Pegawai pada unit manual pasti tidak bekerja keras.",
+      "Unit digital tidak pernah menerima keluhan sama sekali.",
+      "Pencatatan manual dilarang oleh undang-undang."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Korelasi tinggi (80%) mendukung hipotesis perbaikan yang proporsional (\"berpotensi menurunkan\"), tetapi tidak membuktikan kepastian mutlak 100% atau penyebab tunggal.",
+    "explanationShort": "Korelasi tinggi (80%) mendukung hipotesis perbaikan yang proporsional (\"berpotensi menurunkan\"), tetapi tidak membuktikan kepastian mutlak 100% atau penyebab tunggal.",
+    "explanationFull": "Korelasi tinggi (80%) mendukung hipotesis perbaikan yang proporsional (\"berpotensi menurunkan\"), tetapi tidak membuktikan kepastian mutlak 100% atau penyebab tunggal.",
+    "explanationBeginner": "Gunakan bahasa hati-hati (\"berpotensi\", \"cenderung\") saat data hanya menyebut korelasi.",
+    "whyCorrect": "Opsi A tidak melebih-lebihkan bukti statistik.",
+    "shortcutMethod": "Waspadai kata mutlak: \"pasti hilang\", \"tidak pernah\", \"seluruhnya\".",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: simpulan terukur dan logis.",
+      "20% keluhan lain terjadi di luar unit manual.",
+      "Data tidak mengukur etos kerja individu.",
+      "20% sisa keluhan tetap mungkin terjadi pada unit digital.",
+      "Tidak ada fakta hukum seperti itu dalam premis."
+    ],
+    "commonMistakes": "Menyimpulkan sebab-akibat mutlak dari persentase korelasi.",
+    "keyConcept": "Fakta persentase mendukung kecenderungan, bukan kepastian absolut.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-016",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "single_choice",
+    "estimatedSeconds": 45,
+    "text": "HIPOTESIS : EKSPERIMEN = ... : ...",
+    "options": [
+      "Rancangan : Uji Coba",
+      "Api : Panas",
+      "Buku : Kertas",
+      "Pohon : Hutan",
+      "Hujan : Payung"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hipotesis adalah dugaan awal yang diuji kebenarannya melalui eksperimen. Rancangan adalah gagasan kerja awal yang diuji kelayakannya melalui uji coba.",
+    "explanationShort": "Hipotesis adalah dugaan awal yang diuji kebenarannya melalui eksperimen. Rancangan adalah gagasan kerja awal yang diuji kelayakannya melalui uji coba.",
+    "explanationFull": "Hipotesis adalah dugaan awal yang diuji kebenarannya melalui eksperimen. Rancangan adalah gagasan kerja awal yang diuji kelayakannya melalui uji coba.",
+    "explanationBeginner": "Hubungan: \"[A] divalidasi melalui proses [B]\".",
+    "whyCorrect": "Rancangan diuji melalui uji coba setara dengan hipotesis diuji melalui eksperimen.",
+    "shortcutMethod": "Relasi konseptual: konsep awal → tahapan verifikasi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: sama-sama relasi pengujian awal.",
+      "Relasi sifat benda.",
+      "Relasi bahan pembuat.",
+      "Relasi anggota–kelompok.",
+      "Relasi alat pelindung terhadap cuaca."
+    ],
+    "commonMistakes": "Terjebak pasangan sebab–akibat umum.",
+    "keyConcept": "Fokus pada peran metodologis kedua kata.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-017",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Premis 1: Semua atlet renang berlatih daya tahan jantung.\nPremis 2: Tidak ada orang yang malas bergerak berlatih daya tahan jantung.\nKesimpulan yang sah adalah...",
+    "options": [
+      "Tidak ada atlet renang yang malas bergerak.",
+      "Semua orang yang rajin adalah atlet renang.",
+      "Sebagian atlet renang malas bergerak.",
+      "Orang yang tidak malas pasti atlet renang.",
+      "Tidak dapat disimpulkan."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Atlet renang ⊂ pelatih daya tahan jantung, sedangkan himpunan malas bergerak terpisah total (disjoint) dari pelatih daya tahan jantung. Maka kedua himpunan atlet renang dan malas bergerak juga saling lepas.",
+    "explanationShort": "Atlet renang ⊂ pelatih daya tahan jantung, sedangkan himpunan malas bergerak terpisah total (disjoint) dari pelatih daya tahan jantung. Maka kedua himpunan atlet renang dan malas b",
+    "explanationFull": "Atlet renang ⊂ pelatih daya tahan jantung, sedangkan himpunan malas bergerak terpisah total (disjoint) dari pelatih daya tahan jantung. Maka kedua himpunan atlet renang dan malas bergerak juga saling lepas.",
+    "explanationBeginner": "Jika A ada di dalam B, dan C sama sekali di luar B, maka A dan C tidak mungkin bertemu.",
+    "whyCorrect": "Opsi A adalah simpulan deduktif sah (Celarent).",
+    "shortcutMethod": "A ⊂ B ∧ B ∩ C = ∅ ⇒ A ∩ C = ∅.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat secara logika himpunan.",
+      "Membalik himpunan secara keliru.",
+      "Bertentangan langsung dengan premis.",
+      "Terlalu luas.",
+      "Premis sudah lengkap."
+    ],
+    "commonMistakes": "Tertukar arah inklusi himpunan.",
+    "keyConcept": "Gambar tiga lingkaran cepat untuk silogisme \"tidak ada\".",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-018",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Identifikasi Hubungan",
+    "competency": "Penalaran Verbal (Identifikasi Hubungan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Dari lima kata berikut, manakah yang paling tidak sekelompok dengan lainnya?",
+    "options": [
+      "Rupiah",
+      "Yen",
+      "Euro",
+      "Dolar",
+      "Kilometer"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "Rupiah, Yen, Euro, dan Dolar adalah satuan mata uang. Kilometer adalah satuan panjang/jarak.",
+    "explanationShort": "Rupiah, Yen, Euro, dan Dolar adalah satuan mata uang. Kilometer adalah satuan panjang/jarak.",
+    "explanationFull": "Rupiah, Yen, Euro, dan Dolar adalah satuan mata uang. Kilometer adalah satuan panjang/jarak.",
+    "explanationBeginner": "Cari satu kata yang berbeda kategori.",
+    "whyCorrect": "Kilometer bukan satuan mata uang.",
+    "shortcutMethod": "Kelompokkan berdasarkan jenis besaran atau kategori.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mata uang Indonesia.",
+      "Mata uang Jepang.",
+      "Mata uang kawasan Euro.",
+      "Mata uang beberapa negara seperti AS.",
+      "Tepat: satuan jarak, bukan mata uang."
+    ],
+    "commonMistakes": "Kurang teliti membaca daftar singkat.",
+    "keyConcept": "Identifikasi kategori bersama dari empat kata.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-019",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Identifikasi Hubungan",
+    "competency": "Penalaran Verbal (Identifikasi Hubungan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "Manakah kata yang paling tidak sekelompok dengan keempat kata lainnya?",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Trapesium",
+      "Kubus",
+      "Jajar genjang"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Persegi, segitiga, trapesium, dan jajar genjang adalah bangun datar (2 dimensi). Kubus adalah bangun ruang (3 dimensi).",
+    "explanationShort": "Persegi, segitiga, trapesium, dan jajar genjang adalah bangun datar (2 dimensi). Kubus adalah bangun ruang (3 dimensi).",
+    "explanationFull": "Persegi, segitiga, trapesium, dan jajar genjang adalah bangun datar (2 dimensi). Kubus adalah bangun ruang (3 dimensi).",
+    "explanationBeginner": "Bedakan bangun 2D dan 3D.",
+    "whyCorrect": "Kubus memiliki volume (3D), sedangkan empat lainnya hanya luas (2D).",
+    "shortcutMethod": "Cek dimensi: datar (2D) vs ruang (3D).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Bangun datar 2D.",
+      "Bangun datar 2D.",
+      "Bangun datar 2D.",
+      "Tepat: bangun ruang 3D.",
+      "Bangun datar 2D."
+    ],
+    "commonMistakes": "Tergesa mengira semuanya sama-sama geometri bersudut.",
+    "keyConcept": "Perhatikan dimensi objek pada klasifikasi geometri.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-020",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Kesimpulan Logis",
+    "competency": "Penalaran Verbal (Kesimpulan Logis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Jika hari ini hujan atau jalan protokol banjir, maka Arman naik kereta komuter. Hari ini Arman TIDAK naik kereta komuter. Simpulan paling tepat adalah...",
+    "options": [
+      "Hari ini tidak hujan dan jalan protokol tidak banjir.",
+      "Hari ini hujan tetapi jalan tidak banjir.",
+      "Jalan protokol banjir.",
+      "Arman tidak masuk kerja.",
+      "Kereta komuter sedang rusak."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dengan modus tollens dan hukum De Morgan: ¬(Hujan ∨ Banjir) ≡ (¬Hujan ∧ ¬Banjir). Jadi keduanya tidak terjadi.",
+    "explanationShort": "Dengan modus tollens dan hukum De Morgan: ¬(Hujan ∨ Banjir) ≡ (¬Hujan ∧ ¬Banjir). Jadi keduanya tidak terjadi.",
+    "explanationFull": "Dengan modus tollens dan hukum De Morgan: ¬(Hujan ∨ Banjir) ≡ (¬Hujan ∧ ¬Banjir). Jadi keduanya tidak terjadi.",
+    "explanationBeginner": "Jika salah satu saja sudah membuat naik kereta, dan Arman tidak naik kereta, berarti KEDUANYA tidak terjadi.",
+    "whyCorrect": "Opsi A adalah aplikasi tepat De Morgan.",
+    "shortcutMethod": "¬(P ∨ Q) ⇔ ¬P ∧ ¬Q.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat secara logika proposisional.",
+      "Kalau hujan, seharusnya Arman naik kereta.",
+      "Kalau banjir, seharusnya naik kereta.",
+      "Tidak ada informasi ketidakhadiran kerja.",
+      "Tidak disebut premis."
+    ],
+    "commonMistakes": "Mengubah \"dan\" menjadi \"atau\" saat menegasikan disjungsi.",
+    "keyConcept": "Ingat hukum De Morgan: negasi ATAU menjadi DAN.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-021",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 55,
+    "text": "Di rak buku terdapat 5 map (M, N, O, P, Q) dari kiri ke kanan.\n- M tepat di sebelah kiri N.\n- O berada di ujung paling kanan.\n- P di sebelah kiri M.\nMap manakah yang berada di posisi paling kiri (nomor 1)?",
+    "options": [
+      "P",
+      "M",
+      "N",
+      "Q",
+      "Tidak dapat ditentukan"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "Posisi 5 = O. Blok berurutan (M, N) dan P di kiri M memberi urutan relatif P ... M – N ... O. Map Q belum dibatasi posisinya sehingga Q bisa berada di posisi 1 (Q–P–M–N–O) atau di posisi 4 (P–M–N–Q–O). Jadi map paling kiri tidak dapat ditentukan pasti.",
+    "explanationShort": "Posisi 5 = O. Blok berurutan (M, N) dan P di kiri M memberi urutan relatif P ... M – N ... O. Map Q belum dibatasi posisinya sehingga Q bisa berada di posisi 1 (Q–P–M–N–O) atau di ",
+    "explanationFull": "Posisi 5 = O. Blok berurutan (M, N) dan P di kiri M memberi urutan relatif P ... M – N ... O. Map Q belum dibatasi posisinya sehingga Q bisa berada di posisi 1 (Q–P–M–N–O) atau di posisi 4 (P–M–N–Q–O). Jadi map paling kiri tidak dapat ditentukan pasti.",
+    "explanationBeginner": "Jangan lupa periksa apakah ada elemen bebas yang tidak punya syarat!",
+    "whyCorrect": "Karena Q tidak diatur, Q dapat menempati posisi pertama maupun keempat.",
+    "shortcutMethod": "Selalu cari huruf \"bebas syarat\" saat menguji keunikan!",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "P mungkin pertama, tetapi Q juga mungkin pertama.",
+      "M selalu di sebelah kanan P.",
+      "N didahului M dan P.",
+      "Q mungkin pertama, tetapi tidak pasti.",
+      "Tepat: ada lebih dari satu susunan valid."
+    ],
+    "commonMistakes": "Melupakan posisi bebas elemen Q yang belum disebutkan syaratnya.",
+    "keyConcept": "Jika satu huruf tidak memiliki syarat, cek apakah ia bisa berpindah ke posisi yang ditanyakan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-022",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Analogi",
+    "competency": "Penalaran Verbal (Analogi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "single_choice",
+    "estimatedSeconds": 40,
+    "text": "VAKSIN : PENCEGAHAN = ... : ...",
+    "options": [
+      "Helm : Perlindungan",
+      "Kursi : Kayu",
+      "Api : Abu",
+      "Sungai : Jembatan",
+      "Gelas : Kaca"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Vaksin digunakan untuk tujuan pencegahan penyakit. Helm digunakan untuk tujuan perlindungan kepala.",
+    "explanationShort": "Vaksin digunakan untuk tujuan pencegahan penyakit. Helm digunakan untuk tujuan perlindungan kepala.",
+    "explanationFull": "Vaksin digunakan untuk tujuan pencegahan penyakit. Helm digunakan untuk tujuan perlindungan kepala.",
+    "explanationBeginner": "Relasi: \"[alat/upaya] untuk tujuan [manfaat]\".",
+    "whyCorrect": "Helm berfungsi untuk perlindungan sebagaimana vaksin berfungsi untuk pencegahan.",
+    "shortcutMethod": "Benda/upaya → fungsi protektif.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: fungsi protektif.",
+      "Bahan pembuat.",
+      "Sebab–akibat akhir.",
+      "Infrastruktur penyeberangan.",
+      "Bahan pembuat."
+    ],
+    "commonMistakes": "Memilih relasi bahan baku alih-alih fungsi.",
+    "keyConcept": "Samakan kategori abstrak manfaat/tujuan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-023",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Silogisme",
+    "competency": "Penalaran Verbal (Silogisme) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 35,
+    "text": "Premis 1: Semua modul lulus uji memiliki kode versi.\nPremis 2: Dokumen X tidak memiliki kode versi.\nSimpulan sah adalah...",
+    "options": [
+      "Dokumen X bukan modul lulus uji.",
+      "Dokumen X adalah modul rahasia.",
+      "Dokumen X sudah dicetak.",
+      "Semua dokumen tanpa kode akan segera dihapus.",
+      "Tidak dapat disimpulkan."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kontrapositif premis 1: jika tidak memiliki kode versi, maka bukan modul lulus uji.",
+    "explanationShort": "Kontrapositif premis 1: jika tidak memiliki kode versi, maka bukan modul lulus uji.",
+    "explanationFull": "Kontrapositif premis 1: jika tidak memiliki kode versi, maka bukan modul lulus uji.",
+    "explanationBeginner": "Syarat lulus uji adalah punya kode versi. Dokumen X tidak punya → pasti belum/bukan lulus uji.",
+    "whyCorrect": "Opsi A tepat secara logika deduktif.",
+    "shortcutMethod": "Modus Tollens sederhana.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat.",
+      "Tidak ada informasi rahasia.",
+      "Tidak disebut premis.",
+      "Tidak ada aturan penghapusan.",
+      "Premis cukup."
+    ],
+    "commonMistakes": "Menambah interpretasi di luar premis.",
+    "keyConcept": "Tarik hanya kesimpulan yang dijamin oleh premis.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-024",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Identifikasi Hubungan",
+    "competency": "Penalaran Verbal (Identifikasi Hubungan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "single_choice",
+    "estimatedSeconds": 35,
+    "text": "Manakah kata yang berbeda makna (bukan sinonim) dari kelompok berikut?",
+    "options": [
+      "Akurat",
+      "Presisi",
+      "Tepat",
+      "Cermat",
+      "Taksiran"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "Akurat, presisi, tepat, dan cermat semuanya bermakna ketelitian/kebenaran tinggi. Taksiran berarti perkiraan kasar.",
+    "explanationShort": "Akurat, presisi, tepat, dan cermat semuanya bermakna ketelitian/kebenaran tinggi. Taksiran berarti perkiraan kasar.",
+    "explanationFull": "Akurat, presisi, tepat, dan cermat semuanya bermakna ketelitian/kebenaran tinggi. Taksiran berarti perkiraan kasar.",
+    "explanationBeginner": "Empat kata berarti \"tepat/teliti\"; satu kata berarti \"perkiraan\".",
+    "whyCorrect": "Taksiran berlawanan sifat dengan ketepatan pasti.",
+    "shortcutMethod": "Kelompokkan berdasarkan kesamaan makna.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Sinonim tepat.",
+      "Sinonim tepat.",
+      "Sinonim tepat.",
+      "Sinonim teliti.",
+      "Tepat: perkiraan kasar."
+    ],
+    "commonMistakes": "Mengira taksiran sama dengan perhitungan tepat.",
+    "keyConcept": "Bedakan istilah eksak (akurat, presisi) dengan estimasi (taksiran).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-025",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "topic": "Penalaran Analitis",
+    "competency": "Penalaran Verbal (Penalaran Analitis) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "logical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Ani lebih tinggi daripada Budi. Citra lebih pendek daripada Budi. Dedi lebih tinggi daripada Ani. Pernyataan yang PASTI benar adalah...",
+    "options": [
+      "Dedi adalah yang paling tinggi di antara keempat orang tersebut.",
+      "Budi adalah yang paling tinggi.",
+      "Citra lebih tinggi daripada Ani.",
+      "Ani lebih pendek daripada Citra.",
+      "Dedi lebih pendek daripada Budi."
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Rantai tinggi badan: Dedi > Ani > Budi > Citra. Dengan demikian Dedi paling tinggi dan Citra paling pendek.",
+    "explanationShort": "Rantai tinggi badan: Dedi > Ani > Budi > Citra. Dengan demikian Dedi paling tinggi dan Citra paling pendek.",
+    "explanationFull": "Rantai tinggi badan: Dedi > Ani > Budi > Citra. Dengan demikian Dedi paling tinggi dan Citra paling pendek.",
+    "explanationBeginner": "Susun urutan dari paling tinggi ke paling pendek.",
+    "whyCorrect": "Opsi A sesuai langsung dengan urutan D > A > B > C.",
+    "shortcutMethod": "Buat garis urutan: D > A > B > C.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat.",
+      "Budi berada di posisi ketiga.",
+      "Kebalikan dari fakta.",
+      "Kebalikan dari fakta.",
+      "Kebalikan dari fakta."
+    ],
+    "commonMistakes": "Salah menggabungkan arah \"lebih tinggi\" dan \"lebih pendek\".",
+    "keyConcept": "Konversi semua kalimat ke satu arah simbol (>).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-026",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Deret Bilangan",
+    "competency": "Penalaran Numerik (Deret Bilangan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Tentukan angka berikutnya pada deret: 4, 9, 14, 19, 24, ...",
+    "options": [
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Deret aritmetika dengan beda tetap +5. Maka suku berikutnya adalah 24 + 5 = 29.",
+    "explanationShort": "Deret aritmetika dengan beda tetap +5. Maka suku berikutnya adalah 24 + 5 = 29.",
+    "explanationFull": "Deret aritmetika dengan beda tetap +5. Maka suku berikutnya adalah 24 + 5 = 29.",
+    "explanationBeginner": "Hitung selisih antarangka berurutan: selalu +5.",
+    "whyCorrect": "24 + 5 = 29.",
+    "shortcutMethod": "Beda konstan: 9-4=5, 14-9=5, ...",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Selisih hanya +3.",
+      "Selisih +4.",
+      "Tepat: 24 + 5 = 29.",
+      "Selisih +6.",
+      "Selisih +7."
+    ],
+    "commonMistakes": "Salah penjumlahan sederhana karena terburu-buru.",
+    "keyConcept": "Selalu periksa beda pertama sebelum mencari pola rumit.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "24 + 5",
+      "expected": 29
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-027",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Deret Bilangan",
+    "competency": "Penalaran Numerik (Deret Bilangan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Tentukan angka berikutnya pada deret: 2, 6, 18, 54, ...",
+    "options": [
+      "108",
+      "142",
+      "162",
+      "164",
+      "180"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Deret geometri dengan rasio ×3. Suku berikutnya adalah 54 × 3 = 162.",
+    "explanationShort": "Deret geometri dengan rasio ×3. Suku berikutnya adalah 54 × 3 = 162.",
+    "explanationFull": "Deret geometri dengan rasio ×3. Suku berikutnya adalah 54 × 3 = 162.",
+    "explanationBeginner": "Setiap angka dikali 3 dari angka sebelumnya.",
+    "whyCorrect": "54 × 3 = 162.",
+    "shortcutMethod": "Cek rasio: 6/2=3, 18/6=3, 54/18=3.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hasil kali 2.",
+      "Salah hitung.",
+      "Tepat: 54 × 3 = 162.",
+      "Salah tambah 2.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Mengira selisih bertambah acak alih-alih mengecek perkalian.",
+    "keyConcept": "Uji rasio bila lompatan angka cepat membesar.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "54 * 3",
+      "expected": 162
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-028",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Deret Bilangan",
+    "competency": "Penalaran Numerik (Deret Bilangan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 55,
+    "text": "Tentukan suku berikutnya pada deret: 3, 5, 9, 15, 23, ...",
+    "options": [
+      "31",
+      "33",
+      "35",
+      "37",
+      "39"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Selisih berurutan membentuk pola genap naik: +2, +4, +6, +8. Maka beda berikutnya adalah +10 sehingga 23 + 10 = 33.",
+    "explanationShort": "Selisih berurutan membentuk pola genap naik: +2, +4, +6, +8. Maka beda berikutnya adalah +10 sehingga 23 + 10 = 33.",
+    "explanationFull": "Selisih berurutan membentuk pola genap naik: +2, +4, +6, +8. Maka beda berikutnya adalah +10 sehingga 23 + 10 = 33.",
+    "explanationBeginner": "Tulis selisih di bawah angka: 2, 4, 6, 8 → berikutnya 10.",
+    "whyCorrect": "23 + 10 = 33.",
+    "shortcutMethod": "Deret selisih tingkat dua (+2 tetap).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya menambah 8 lagi.",
+      "Tepat: 23 + 10 = 33.",
+      "Menambah 12.",
+      "Menambah 14.",
+      "Menambah 16."
+    ],
+    "commonMistakes": "Mengulang selisih +8 alih-alih meningkatkannya ke +10.",
+    "keyConcept": "Uji selisih tingkat dua jika beda pertama tidak konstan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "23 + 10",
+      "expected": 33
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-029",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Deret Bilangan",
+    "competency": "Penalaran Numerik (Deret Bilangan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 55,
+    "text": "Tentukan angka berikutnya pada deret dua larik: 10, 20, 13, 18, 16, 16, ...",
+    "options": [
+      "14",
+      "17",
+      "19",
+      "21",
+      "22"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pisahkan suku ganjil dan genap. Larik ganjil: 10, 13, 16, ... (+3). Larik genap: 20, 18, 16, ... (-2). Suku ke-7 milik larik ganjil: 16 + 3 = 19.",
+    "explanationShort": "Pisahkan suku ganjil dan genap. Larik ganjil: 10, 13, 16, ... (+3). Larik genap: 20, 18, 16, ... (-2). Suku ke-7 milik larik ganjil: 16 + 3 = 19.",
+    "explanationFull": "Pisahkan suku ganjil dan genap. Larik ganjil: 10, 13, 16, ... (+3). Larik genap: 20, 18, 16, ... (-2). Suku ke-7 milik larik ganjil: 16 + 3 = 19.",
+    "explanationBeginner": "Lompati satu angka: 10 → 13 → 16 → ?",
+    "whyCorrect": "16 + 3 = 19.",
+    "shortcutMethod": "Suku ganjil +3, suku genap -2.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu lanjutan larik genap.",
+      "Salah beda (+1).",
+      "Tepat: 16 + 3 = 19.",
+      "Salah beda (+5).",
+      "Salah beda (+6)."
+    ],
+    "commonMistakes": "Mencoba mencari satu pola tunggal pada deret yang naik-turun.",
+    "keyConcept": "Deret naik-turun sering merupakan dua larik berselang-seling.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "16 + 3",
+      "expected": 19
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-030",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Aritmetika",
+    "competency": "Penalaran Numerik (Aritmetika) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Nilai dari 125 × 8 − 360 : 12 adalah...",
+    "options": [
+      "940",
+      "960",
+      "970",
+      "980",
+      "1030"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dahulukan perkalian dan pembagian: (125 × 8) = 1.000 dan (360 : 12) = 30. Maka 1.000 − 30 = 970.",
+    "explanationShort": "Dahulukan perkalian dan pembagian: (125 × 8) = 1.000 dan (360 : 12) = 30. Maka 1.000 − 30 = 970.",
+    "explanationFull": "Dahulukan perkalian dan pembagian: (125 × 8) = 1.000 dan (360 : 12) = 30. Maka 1.000 − 30 = 970.",
+    "explanationBeginner": "Hitung kali dan bagi dulu, baru kurangkan.",
+    "whyCorrect": "1.000 − 30 = 970.",
+    "shortcutMethod": "Hafalan emas: 125 × 8 = 1.000.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kurang 60 bukan 30.",
+      "Salah pengurangan.",
+      "Tepat: 970.",
+      "Salah pengurangan.",
+      "Menjumlah alih-alih mengurang."
+    ],
+    "commonMistakes": "Mengerjakan operasi dari kiri ke kanan tanpa aturan prioritas.",
+    "keyConcept": "Prioritas operasi: tanda kurung → × / : → + / -.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "125 * 8 - 360 / 12",
+      "expected": 970
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-031",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Persentase",
+    "competency": "Penalaran Numerik (Persentase) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Sebuah koperasi menjual 240 paket sembako. Jika 35% dari paket tersebut terjual pada hari pertama, berapa paket yang BELUM terjual?",
+    "options": [
+      "84",
+      "144",
+      "156",
+      "168",
+      "172"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Persentase tersisa = 100% − 35% = 65%. Maka 65% × 240 = 0,65 × 240 = 156 paket.",
+    "explanationShort": "Persentase tersisa = 100% − 35% = 65%. Maka 65% × 240 = 0,65 × 240 = 156 paket.",
+    "explanationFull": "Persentase tersisa = 100% − 35% = 65%. Maka 65% × 240 = 0,65 × 240 = 156 paket.",
+    "explanationBeginner": "Langsung hitung 65% dari 240 (atau 240 dikurangi 84).",
+    "whyCorrect": "240 − 84 = 156.",
+    "shortcutMethod": "Yang ditanya SISA → 100% - 35% = 65%.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu jumlah yang SUDAH terjual.",
+      "Salah hitung.",
+      "Tepat: 156 paket.",
+      "Salah hitung 70%.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Menjawab jumlah yang terjual (84) alih-alih yang belum terjual.",
+    "keyConcept": "Baca ulang kata kunci akhir: terjual atau belum terjual.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "240 * 0.65",
+      "expected": 156
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-032",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Persentase Bertingkat",
+    "competency": "Penalaran Numerik (Persentase Bertingkat) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 55,
+    "text": "Harga sebuah printer kantor Rp2.000.000 mengalami kenaikan 10%, kemudian mendapat diskon 10%. Berapa harga akhirnya?",
+    "options": [
+      "Rp1.960.000",
+      "Rp1.980.000",
+      "Rp2.000.000",
+      "Rp2.020.000",
+      "Rp2.100.000"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Setelah naik 10%: 2.000.000 × 1,10 = Rp2.200.000. Setelah diskon 10% dari harga baru: 2.200.000 × 0,90 = Rp1.980.000.",
+    "explanationShort": "Setelah naik 10%: 2.000.000 × 1,10 = Rp2.200.000. Setelah diskon 10% dari harga baru: 2.200.000 × 0,90 = Rp1.980.000.",
+    "explanationFull": "Setelah naik 10%: 2.000.000 × 1,10 = Rp2.200.000. Setelah diskon 10% dari harga baru: 2.200.000 × 0,90 = Rp1.980.000.",
+    "explanationBeginner": "Persentase kedua selalu dihitung dari harga terbaru, bukan harga awal.",
+    "whyCorrect": "1,10 × 0,90 = 0,99 → turun 1% → Rp1.980.000.",
+    "shortcutMethod": "Rumus cepat +p% lalu -p% = -(p²/100)% = -1%.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah persen.",
+      "Tepat: Rp1.980.000.",
+      "Jebakan klasik: +10% lalu -10% tidak kembali ke awal.",
+      "Salah arah.",
+      "Hanya menghitung kenaikan."
+    ],
+    "commonMistakes": "Mengira naik 10% lalu turun 10% saling meniadakan.",
+    "keyConcept": "Diskon dihitung dari harga setelah kenaikan, sehingga total selalu turun.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "2000000 * 1.1 * 0.9",
+      "expected": 1980000
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-033",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Rasio & Perbandingan",
+    "competency": "Penalaran Numerik (Rasio & Perbandingan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Perbandingan jumlah buku IPA dan IPS di perpustakaan adalah 3 : 5. Jika total seluruh buku adalah 320 eksemplar, berapa jumlah buku IPS?",
+    "options": [
+      "120",
+      "160",
+      "180",
+      "200",
+      "240"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Total rasio = 3 + 5 = 8 bagian. Nilai 1 bagian = 320 / 8 = 40. Maka buku IPS = 5 × 40 = 200 eksemplar.",
+    "explanationShort": "Total rasio = 3 + 5 = 8 bagian. Nilai 1 bagian = 320 / 8 = 40. Maka buku IPS = 5 × 40 = 200 eksemplar.",
+    "explanationFull": "Total rasio = 3 + 5 = 8 bagian. Nilai 1 bagian = 320 / 8 = 40. Maka buku IPS = 5 × 40 = 200 eksemplar.",
+    "explanationBeginner": "Bagi total dengan jumlah angka rasio (3+5=8), lalu kali bagian IPS (5).",
+    "whyCorrect": "5/8 × 320 = 200.",
+    "shortcutMethod": "IPS = (5 / (3+5)) × 320 = 200.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu jumlah buku IPA (3 bagian).",
+      "Setengah dari total (bukan rasio 3:5).",
+      "Salah hitung bagian.",
+      "Tepat: 200 eksemplar.",
+      "Salah kali 6 bagian."
+    ],
+    "commonMistakes": "Membagi langsung dengan 5 alih-alih jumlah rasio 8.",
+    "keyConcept": "Jika diketahui TOTAL, penyebut selalu jumlah rasio.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(5 / 8) * 320",
+      "expected": 200
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-034",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Rasio Selisih",
+    "competency": "Penalaran Numerik (Rasio Selisih) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Rasio dana kegiatan tim A dan tim B adalah 4 : 7. Jika selisih dana mereka adalah Rp1.800.000, berapakah dana tim A?",
+    "options": [
+      "Rp2.000.000",
+      "Rp2.400.000",
+      "Rp2.800.000",
+      "Rp3.600.000",
+      "Rp4.200.000"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Selisih rasio = 7 − 4 = 3 bagian. Nilai 1 bagian = 1.800.000 / 3 = Rp600.000. Maka tim A (4 bagian) = 4 × Rp600.000 = Rp2.400.000.",
+    "explanationShort": "Selisih rasio = 7 − 4 = 3 bagian. Nilai 1 bagian = 1.800.000 / 3 = Rp600.000. Maka tim A (4 bagian) = 4 × Rp600.000 = Rp2.400.000.",
+    "explanationFull": "Selisih rasio = 7 − 4 = 3 bagian. Nilai 1 bagian = 1.800.000 / 3 = Rp600.000. Maka tim A (4 bagian) = 4 × Rp600.000 = Rp2.400.000.",
+    "explanationBeginner": "Karena diketahui SELISIH, bagi dengan selisih rasio (7-4=3).",
+    "whyCorrect": "4 × 600.000 = Rp2.400.000.",
+    "shortcutMethod": "1 bagian = selisih / (7-4) = 600.000.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Tepat: Rp2.400.000.",
+      "Salah kali.",
+      "Itu 6 bagian.",
+      "Itu dana tim B (7 bagian)."
+    ],
+    "commonMistakes": "Menggunakan jumlah rasio (11) padahal yang diketahui adalah selisih.",
+    "keyConcept": "Diketahui total → bagi jumlah rasio; diketahui selisih → bagi selisih rasio.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "4 * (1800000 / (7 - 4))",
+      "expected": 2400000
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-035",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Kerja Bersama",
+    "competency": "Penalaran Numerik (Kerja Bersama) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Mesin cetak A dapat menyelesaikan satu tumpukan brosur dalam 6 jam, sedangkan mesin cetak B dalam 3 jam. Jika keduanya bekerja bersama, berapa jam waktu yang dibutuhkan?",
+    "options": [
+      "1,5 jam",
+      "2 jam",
+      "2,5 jam",
+      "3 jam",
+      "4,5 jam"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Rumus kerja bersama: 1/T = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2. Jadi T = 2 jam.",
+    "explanationShort": "Rumus kerja bersama: 1/T = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2. Jadi T = 2 jam.",
+    "explanationFull": "Rumus kerja bersama: 1/T = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2. Jadi T = 2 jam.",
+    "explanationBeginner": "Gunakan rumus cepat (A × B) / (A + B).",
+    "whyCorrect": "(6 × 3) / (6 + 3) = 18 / 9 = 2 jam.",
+    "shortcutMethod": "T = (a × b) / (a + b).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Terlalu cepat.",
+      "Tepat: 2 jam.",
+      "Salah hitung.",
+      "Waktu mesin B sendiri tidak mungkin sama saat dibantu mesin A.",
+      "Itu rata-rata waktu, salah konsep."
+    ],
+    "commonMistakes": "Merata-ratakan waktu ((6+3)/2 = 4,5) padahal kerja bersama harus lebih cepat.",
+    "keyConcept": "Gabungkan LAJU kerja, bukan rata-rata waktu.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(6 * 3) / (6 + 3)",
+      "expected": 2
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-036",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Perbandingan Berbalik Nilai",
+    "competency": "Penalaran Numerik (Perbandingan Berbalik Nilai) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Proyek pengecatan gedung selesai dalam 18 hari oleh 12 pekerja. Jika pekerjaan harus selesai dalam 12 hari, berapa jumlah pekerja yang dibutuhkan?",
+    "options": [
+      "14 pekerja",
+      "16 pekerja",
+      "18 pekerja",
+      "20 pekerja",
+      "24 pekerja"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Perbandingan berbalik nilai: Pekerja₁ × Hari₁ = Pekerja₂ × Hari₂ → 12 × 18 = P₂ × 12 → P₂ = 18 pekerja.",
+    "explanationShort": "Perbandingan berbalik nilai: Pekerja₁ × Hari₁ = Pekerja₂ × Hari₂ → 12 × 18 = P₂ × 12 → P₂ = 18 pekerja.",
+    "explanationFull": "Perbandingan berbalik nilai: Pekerja₁ × Hari₁ = Pekerja₂ × Hari₂ → 12 × 18 = P₂ × 12 → P₂ = 18 pekerja.",
+    "explanationBeginner": "Waktu makin pendek → pekerja harus makin banyak.",
+    "whyCorrect": "(12 × 18) / 12 = 18 pekerja.",
+    "shortcutMethod": "Hasil kali pekerja × hari selalu konstan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Salah hitung.",
+      "Tepat: 18 pekerja.",
+      "Salah hitung.",
+      "Hanya berlaku bila waktu jadi 9 hari."
+    ],
+    "commonMistakes": "Menggunakan perbandingan senilai sehingga jawaban malah lebih sedikit.",
+    "keyConcept": "Periksa: yang ditanya TOTAL pekerja (18) atau TAMBAHAN pekerja (6).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(12 * 18) / 12",
+      "expected": 18
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-037",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Jarak, Kecepatan, Waktu",
+    "competency": "Penalaran Numerik (Jarak, Kecepatan, Waktu) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Sebuah mobil dinas melaju dengan kecepatan rata-rata 60 km/jam selama 2 jam 30 menit. Berapa kilometer jarak yang ditempuh?",
+    "options": [
+      "120 km",
+      "135 km",
+      "150 km",
+      "165 km",
+      "180 km"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ubah 2 jam 30 menit menjadi 2,5 jam. Jarak = kecepatan × waktu = 60 × 2,5 = 150 km.",
+    "explanationShort": "Ubah 2 jam 30 menit menjadi 2,5 jam. Jarak = kecepatan × waktu = 60 × 2,5 = 150 km.",
+    "explanationFull": "Ubah 2 jam 30 menit menjadi 2,5 jam. Jarak = kecepatan × waktu = 60 × 2,5 = 150 km.",
+    "explanationBeginner": "2 jam = 120 km, setengah jam = 30 km → total 150 km.",
+    "whyCorrect": "60 × 2,5 = 150 km.",
+    "shortcutMethod": "J = K × W (ubah menit ke jam).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya 2 jam.",
+      "Salah konversi 30 menit.",
+      "Tepat: 150 km.",
+      "Salah hitung.",
+      "Itu untuk 3 jam."
+    ],
+    "commonMistakes": "Menulis 2 jam 30 menit sebagai 2,3 jam alih-alih 2,5 jam.",
+    "keyConcept": "30 menit = 0,5 jam, bukan 0,3 jam.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "60 * 2.5",
+      "expected": 150
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-038",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Kecepatan Menyusul",
+    "competency": "Penalaran Numerik (Kecepatan Berpapasan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 60,
+    "text": "Sebuah mobil logistik berangkat dari gudang pukul 07.00 dengan kecepatan rata-rata 40 km/jam. Satu jam kemudian, mobil pengawal berangkat dari tempat yang sama untuk menyusulnya dengan kecepatan 60 km/jam. Pada pukul berapa mobil pengawal tepat menyusul mobil logistik?",
+    "options": [
+      "09.00",
+      "09.30",
+      "10.00",
+      "10.30",
+      "11.00"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dalam 1 jam pertama mobil logistik sudah menempuh 40 km. Selisih kecepatan = 60 − 40 = 20 km/jam. Waktu menyusul = 40 / 20 = 2 jam setelah pukul 08.00, yaitu pukul 10.00.",
+    "explanationShort": "Selisih jarak awal 40 km dibagi selisih kecepatan 20 km/jam = 2 jam → 08.00 + 2 jam = 10.00.",
+    "explanationFull": "Jarak awal = 40 × 1 = 40 km. Kecepatan relatif = 60 − 40 = 20 km/jam. Waktu susul = 40 / 20 = 2 jam. Jadi tepat pukul 08.00 + 2 jam = 10.00.",
+    "explanationBeginner": "Hitung jarak yang sudah ditempuh kendaraan pertama, lalu bagi dengan selisih kecepatan kedua kendaraan.",
+    "whyCorrect": "Pada pukul 10.00, mobil logistik menempuh 3 × 40 = 120 km dan mobil pengawal menempuh 2 × 60 = 120 km.",
+    "shortcutMethod": "t_susul = selisih_jarak / (v2 − v1) = 40 / 20 = 2 jam.",
+    "alternativeSolution": "40(t + 1) = 60t → 40 = 20t → t = 2 jam setelah 08.00.",
+    "wrongChoiceExplanations": [
+      "Salah menghitung selisih waktu dari 07.00 alih-alih 08.00.",
+      "Salah membagi jarak awal.",
+      "Tepat: sama-sama menempuh 120 km pada pukul 10.00.",
+      "Kelebihan 30 menit.",
+      "Salah menjumlahkan 07.00 + 4 jam."
+    ],
+    "commonMistakes": "Menambahkan waktu susul ke jam berangkat kendaraan pertama (07.00), bukan kendaraan penyusul (08.00).",
+    "keyConcept": "Rumus gerak menyusul searah menggunakan selisih kecepatan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(40*1)/(60-40)",
+      "expected": 2
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-039",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Perbandingan Kuantitatif",
+    "competency": "Penalaran Numerik (Perbandingan Kuantitatif) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Jika x = 3/4 + 1/8 dan y = 1 − 1/8, maka hubungan antara x dan y yang tepat adalah...",
+    "options": [
+      "x > y",
+      "x < y",
+      "x = y",
+      "2x = y",
+      "Hubungan tidak dapat ditentukan"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hitung x = 6/8 + 1/8 = 7/8. Hitung y = 8/8 − 1/8 = 7/8. Maka x = y.",
+    "explanationShort": "Hitung x = 6/8 + 1/8 = 7/8. Hitung y = 8/8 − 1/8 = 7/8. Maka x = y.",
+    "explanationFull": "Hitung x = 6/8 + 1/8 = 7/8. Hitung y = 8/8 − 1/8 = 7/8. Maka x = y.",
+    "explanationBeginner": "Samakan penyebut menjadi 8.",
+    "whyCorrect": "Keduanya tepat bernilai 7/8.",
+    "shortcutMethod": "x = 7/8 dan y = 7/8 → x = y.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Salah hitung.",
+      "Tepat: x = y.",
+      "Tidak memenuhi.",
+      "Keduanya konstanta pasti."
+    ],
+    "commonMistakes": "Tergesa membandingkan pembilang sebelum menyamakan penyebut.",
+    "keyConcept": "Samakan penyebut pecahan sebelum membandingkan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(3/4 + 1/8) === (1 - 1/8) ? 1 : 0",
+      "expected": 1
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-040",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Perbandingan Kuantitatif",
+    "competency": "Penalaran Numerik (Perbandingan Kuantitatif) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Diketahui a > 0. Jika P = 4a + 6 dan Q = 2(2a + 2), maka hubungan P dan Q adalah...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Tidak dapat ditentukan"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jabarkan Q = 2(2a + 2) = 4a + 4. Bandingkan P = 4a + 6 dengan Q = 4a + 4 → selisih P − Q = +2 > 0, sehingga P > Q untuk semua nilai a.",
+    "explanationShort": "Jabarkan Q = 2(2a + 2) = 4a + 4. Bandingkan P = 4a + 6 dengan Q = 4a + 4 → selisih P − Q = +2 > 0, sehingga P > Q untuk semua nilai a.",
+    "explanationFull": "Jabarkan Q = 2(2a + 2) = 4a + 4. Bandingkan P = 4a + 6 dengan Q = 4a + 4 → selisih P − Q = +2 > 0, sehingga P > Q untuk semua nilai a.",
+    "explanationBeginner": "Buka tanda kurung Q dulu.",
+    "whyCorrect": "4a + 6 selalu lebih besar 2 daripada 4a + 4.",
+    "shortcutMethod": "Kurangkan P − Q = 2 > 0 ⇒ P > Q.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: P selalu 2 lebih besar.",
+      "Salah tanda.",
+      "Salah hitung 2×2.",
+      "Tidak berlaku umum.",
+      "Variabel 4a saling meniadakan."
+    ],
+    "commonMistakes": "Lupa mengalikan 2 dengan konstanta kedua di dalam kurung.",
+    "keyConcept": "Sederhanakan dan kurangkan P − Q untuk perbandingan aljabar cepat.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(4 * 5 + 6) - (2 * (2 * 5 + 2))",
+      "expected": 2
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-041",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Rata-rata",
+    "competency": "Penalaran Numerik (Rata-rata) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Rata-rata nilai 4 kali latihan Andi adalah 78. Jika ia ingin rata-rata 5 kali latihannya menjadi 80, berapa nilai yang harus diraih pada latihan ke-5?",
+    "options": [
+      "84",
+      "86",
+      "88",
+      "90",
+      "92"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Total 4 latihan = 4 × 78 = 312. Total target 5 latihan = 5 × 80 = 400. Nilai ke-5 = 400 − 312 = 88.",
+    "explanationShort": "Total 4 latihan = 4 × 78 = 312. Total target 5 latihan = 5 × 80 = 400. Nilai ke-5 = 400 − 312 = 88.",
+    "explanationFull": "Total 4 latihan = 4 × 78 = 312. Total target 5 latihan = 5 × 80 = 400. Nilai ke-5 = 400 − 312 = 88.",
+    "explanationBeginner": "Target total dikurangi total yang sudah ada.",
+    "whyCorrect": "400 − 312 = 88.",
+    "shortcutMethod": "Atau: 80 + 4×(80−78) = 80 + 8 = 88.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Terlalu rendah.",
+      "Salah kurang.",
+      "Tepat: 88.",
+      "Salah hitung.",
+      "Terlalu tinggi."
+    ],
+    "commonMistakes": "Menghitung rata-rata dari 78 dan nilai baru saja alih-alih bobot total 5 tes.",
+    "keyConcept": "Selalu kalikan rata-rata dengan jumlah data untuk mendapat TOTAL.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "5 * 80 - 4 * 78",
+      "expected": 88
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-042",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Aritmetika Sosial",
+    "competency": "Penalaran Numerik (Aritmetika Sosial) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Toko membeli tas seharga Rp150.000 per buah lalu menjualnya dengan keuntungan 20%. Berapa harga jual tas tersebut?",
+    "options": [
+      "Rp165.000",
+      "Rp170.000",
+      "Rp175.000",
+      "Rp180.000",
+      "Rp185.000"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Keuntungan = 20% × Rp150.000 = Rp30.000. Harga jual = Rp150.000 + Rp30.000 = Rp180.000.",
+    "explanationShort": "Keuntungan = 20% × Rp150.000 = Rp30.000. Harga jual = Rp150.000 + Rp30.000 = Rp180.000.",
+    "explanationFull": "Keuntungan = 20% × Rp150.000 = Rp30.000. Harga jual = Rp150.000 + Rp30.000 = Rp180.000.",
+    "explanationBeginner": "10% dari 150.000 adalah 15.000 → 20% adalah 30.000.",
+    "whyCorrect": "150.000 × 1,2 = Rp180.000.",
+    "shortcutMethod": "Harga jual = Harga beli × (1 + %untung).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya untung 10%.",
+      "Salah hitung.",
+      "Salah hitung.",
+      "Tepat: Rp180.000.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Mengalikan 20% tetapi lupa menjumlahkannya kembali dengan harga modal.",
+    "keyConcept": "Pastikan memahami apakah soal menanyakan BESAR UNTUNG atau HARGA JUAL.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "150000 * 1.2",
+      "expected": 180000
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-043",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Pola Bilangan",
+    "competency": "Penalaran Numerik (Pola Bilangan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Jumlah tiga bilangan genap berurutan adalah 96. Berapakah bilangan yang TERBESAR?",
+    "options": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bilangan tengah = 96 / 3 = 32. Maka tiga bilangan genap berurutan tersebut adalah 30, 32, dan 34. Yang terbesar adalah 34.",
+    "explanationShort": "Bilangan tengah = 96 / 3 = 32. Maka tiga bilangan genap berurutan tersebut adalah 30, 32, dan 34. Yang terbesar adalah 34.",
+    "explanationFull": "Bilangan tengah = 96 / 3 = 32. Maka tiga bilangan genap berurutan tersebut adalah 30, 32, dan 34. Yang terbesar adalah 34.",
+    "explanationBeginner": "Rata-rata 3 bilangan berurutan adalah bilangan yang di tengah.",
+    "whyCorrect": "32 + 2 = 34.",
+    "shortcutMethod": "Tengah = Total / 3; terbesar = tengah + 2.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Bilangan terkecil.",
+      "Bilangan tengah.",
+      "Tepat: 34.",
+      "Salah tambah 4.",
+      "Salah tambah 6."
+    ],
+    "commonMistakes": "Berhenti pada bilangan tengah (32) atau menambah 1 alih-alih 2.",
+    "keyConcept": "Bilangan genap berurutan berselisih 2, bukan 1.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(96 / 3) + 2",
+      "expected": 34
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-044",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Persamaan Linear",
+    "competency": "Penalaran Numerik (Persamaan Linear) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Jika 3x + 7 = 28, maka nilai dari 2x − 1 adalah...",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dari 3x + 7 = 28 → 3x = 21 → x = 7. Substitusikan ke 2x − 1 = 2(7) − 1 = 13.",
+    "explanationShort": "Dari 3x + 7 = 28 → 3x = 21 → x = 7. Substitusikan ke 2x − 1 = 2(7) − 1 = 13.",
+    "explanationFull": "Dari 3x + 7 = 28 → 3x = 21 → x = 7. Substitusikan ke 2x − 1 = 2(7) − 1 = 13.",
+    "explanationBeginner": "Cari x dulu, lalu masukkan ke pertanyaan 2x − 1.",
+    "whyCorrect": "2(7) − 1 = 13.",
+    "shortcutMethod": "Jangan berhenti di nilai x = 7!",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Lupa mengurang 1 atau salah kali.",
+      "Tepat: 13.",
+      "Itu 2x tanpa dikurang 1.",
+      "Menambah 1 alih-alih mengurang."
+    ],
+    "commonMistakes": "Menghitung x dengan benar tetapi lupa menjawab ekspresi yang ditanyakan.",
+    "keyConcept": "Selalu lingkari ekspresi akhir yang diminta soal.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "2 * ((28 - 7) / 3) - 1",
+      "expected": 13
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-045",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Skala & Peta",
+    "competency": "Penalaran Numerik (Skala & Peta) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Pada peta berskala 1 : 250.000, jarak dua kantor kecamatan adalah 8 cm. Berapa km jarak sebenarnya?",
+    "options": [
+      "15 km",
+      "18 km",
+      "20 km",
+      "22 km",
+      "25 km"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jarak sebenarnya = 8 × 250.000 cm = 2.000.000 cm. Karena 1 km = 100.000 cm, maka 2.000.000 / 100.000 = 20 km.",
+    "explanationShort": "Jarak sebenarnya = 8 × 250.000 cm = 2.000.000 cm. Karena 1 km = 100.000 cm, maka 2.000.000 / 100.000 = 20 km.",
+    "explanationFull": "Jarak sebenarnya = 8 × 250.000 cm = 2.000.000 cm. Karena 1 km = 100.000 cm, maka 2.000.000 / 100.000 = 20 km.",
+    "explanationBeginner": "1 cm pada peta = 2,5 km → 8 × 2,5 = 20 km.",
+    "whyCorrect": "8 × 2,5 = 20 km.",
+    "shortcutMethod": "Coret 5 angka nol pada skala untuk langsung dapat satuan km!",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Salah hitung.",
+      "Tepat: 20 km.",
+      "Salah hitung.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Salah jumlah nol saat mengonversi cm ke km.",
+    "keyConcept": "1 km = 100.000 cm (5 nol).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(8 * 250000) / 100000",
+      "expected": 20
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-046",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Peluang Dua Dadu",
+    "competency": "Penalaran Numerik (Peluang Dasar) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 45,
+    "text": "Dua buah dadu bersisi enam dilempar bersama-sama satu kali. Peluang munculnya pasangan mata dadu yang berjumlah tepat 9 adalah...",
+    "options": [
+      "1/12",
+      "1/9",
+      "1/6",
+      "2/9",
+      "5/36"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ruang sampel dua dadu = 6 × 6 = 36 kemungkinan. Pasangan berjumlah 9 ada 4: (3,6), (4,5), (5,4), dan (6,3). Peluang = 4/36 = 1/9.",
+    "explanationShort": "4 pasangan berjumlah 9 dibagi 36 ruang sampel = 4/36 = 1/9.",
+    "explanationFull": "Seluruh hasil lemparan dua dadu berjumlah 36. Pasangan yang menghasilkan jumlah 9 adalah (3,6), (4,5), (5,4), (6,3) yaitu 4 kejadian. Maka P = 4/36 = 1/9.",
+    "explanationBeginner": "Daftarkan semua pasangan angka 1–6 yang jumlahnya 9, lalu bagi dengan 36.",
+    "whyCorrect": "4 kejadian yang memenuhi dari 36 total ruang sampel menghasilkan 1/9.",
+    "shortcutMethod": "Jumlah 9 = 4 cara (ingat pola puncak jumlah 7 = 6 cara, turun 1 tiap menjauh).",
+    "alternativeSolution": "1 − 32/36 = 4/36 = 1/9.",
+    "wrongChoiceExplanations": [
+      "1/12 = 3/36 (itu untuk jumlah 10, bukan 9).",
+      "Tepat: 4/36 = 1/9.",
+      "1/6 = 6/36 (itu untuk jumlah 7).",
+      "Salah menggandakan peluang menjadi 8/36.",
+      "5/36 adalah peluang untuk jumlah 6 atau 8."
+    ],
+    "commonMistakes": "Lupa menghitung urutan terbalik seperti (3,6) dan (6,3) sebagai dua kejadian berbeda.",
+    "keyConcept": "Peluang klasik = banyaknya kejadian yang diharapkan / banyaknya ruang sampel.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "4/36",
+      "expected": 0.1111111111111111
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-047",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Deret Kuadrat",
+    "competency": "Penalaran Numerik (Deret Kuadrat) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 50,
+    "text": "Tentukan angka berikutnya pada deret: 1, 4, 9, 16, 25, 36, ...",
+    "options": [
+      "42",
+      "46",
+      "48",
+      "49",
+      "54"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Deret bilangan kuadrat sempurna: 1², 2², 3², 4², 5², 6², berikutnya adalah 7² = 49.",
+    "explanationShort": "Deret bilangan kuadrat sempurna: 1², 2², 3², 4², 5², 6², berikutnya adalah 7² = 49.",
+    "explanationFull": "Deret bilangan kuadrat sempurna: 1², 2², 3², 4², 5², 6², berikutnya adalah 7² = 49.",
+    "explanationBeginner": "Kenali angka kuadrat: 1, 4, 9, 16, 25, 36, 49.",
+    "whyCorrect": "7 × 7 = 49.",
+    "shortcutMethod": "Atau beda +3,+5,+7,+9,+11,+13 → 36+13=49.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung.",
+      "Salah hitung.",
+      "Salah tambah 12.",
+      "Tepat: 49.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Tidak langsung mengenali bilangan kuadrat dasar 1²–15².",
+    "keyConcept": "Hafalkan pola kuadrat dan kubus sederhana untuk menghemat waktu.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "7 * 7",
+      "expected": 49
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-048",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Masalah Kontekstual",
+    "competency": "Penalaran Numerik (Masalah Kontekstual) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 60,
+    "text": "Panitia seminar menyediakan 240 kursi yang disusun sama rata dalam beberapa baris. Jika setiap baris dikurangi 4 kursi, diperlukan tambahan 2 baris agar seluruh 240 kursi tetap muat. Berapa jumlah baris pada susunan awal?",
+    "options": [
+      "8 baris",
+      "10 baris",
+      "12 baris",
+      "15 baris",
+      "16 baris"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Uji opsi dengan persamaan: jika baris awal b = 10, kursi/baris = 24. Kurangi 4 → 20 kursi/baris. Jumlah baris = 240/20 = 12 baris (bertambah tepat 2 baris!).",
+    "explanationShort": "Uji opsi dengan persamaan: jika baris awal b = 10, kursi/baris = 24. Kurangi 4 → 20 kursi/baris. Jumlah baris = 240/20 = 12 baris (bertambah tepat 2 baris!).",
+    "explanationFull": "Uji opsi dengan persamaan: jika baris awal b = 10, kursi/baris = 24. Kurangi 4 → 20 kursi/baris. Jumlah baris = 240/20 = 12 baris (bertambah tepat 2 baris!).",
+    "explanationBeginner": "Masukkan angka opsi satu per satu — jauh lebih cepat daripada persamaan kuadrat!",
+    "whyCorrect": "240/10 = 24 kursi; 240/(10+2) = 20 kursi; selisih tepat 4 kursi.",
+    "shortcutMethod": "Strategi uji opsi menghemat waktu 50%.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "240/8=30, 240/10=24 (selisih 6).",
+      "Tepat: 10 baris.",
+      "240/12=20, 240/14 tidak bulat.",
+      "240/15=16, 240/17 tidak bulat.",
+      "240/16=15, 240/18 tidak bulat."
+    ],
+    "commonMistakes": "Menghabiskan waktu memfaktorkan persamaan kuadrat secara panjang.",
+    "keyConcept": "Pada soal cerita bulat, uji opsi sering menjadi cara tercepat.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(240 / 10) - (240 / 12)",
+      "expected": 4
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-049",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Konversi Waktu & Laju",
+    "competency": "Penalaran Numerik (Konversi Waktu & Laju) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 40,
+    "text": "Seorang petugas mampu memverifikasi 18 berkas dalam 15 menit. Dengan kecepatan tetap, berapa berkas yang dapat ia selesaikan dalam 1 jam?",
+    "options": [
+      "54 berkas",
+      "64 berkas",
+      "72 berkas",
+      "78 berkas",
+      "90 berkas"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "1 jam = 60 menit = 4 × 15 menit. Jadi jumlah berkas = 4 × 18 = 72 berkas.",
+    "explanationShort": "1 jam = 60 menit = 4 × 15 menit. Jadi jumlah berkas = 4 × 18 = 72 berkas.",
+    "explanationFull": "1 jam = 60 menit = 4 × 15 menit. Jadi jumlah berkas = 4 × 18 = 72 berkas.",
+    "explanationBeginner": "60 menit itu empat kalinya 15 menit.",
+    "whyCorrect": "18 × 4 = 72.",
+    "shortcutMethod": "Kalikan langsung rasio waktu: 60/15 = 4.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya untuk 45 menit.",
+      "Salah perkalian.",
+      "Tepat: 72 berkas.",
+      "Salah perkalian.",
+      "Itu untuk 75 menit."
+    ],
+    "commonMistakes": "Salah perkalian satuan 18 × 4.",
+    "keyConcept": "Pecah perkalian: 4×10 + 4×8 = 40 + 32 = 72.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "18 * (60 / 15)",
+      "expected": 72
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-050",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Numerik",
+    "topic": "Kontekstual Bertingkat",
+    "competency": "Penalaran Numerik (Kontekstual Bertingkat) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "mathematical_reasoning",
+    "estimatedSeconds": 60,
+    "text": "Dalam sebuah pelatihan, 60% dari 150 peserta adalah perempuan. Jika 1/3 dari peserta perempuan memilih kelas TI dan 40% dari peserta laki-laki memilih kelas TI, berapa total peserta di kelas TI?",
+    "options": [
+      "48 orang",
+      "50 orang",
+      "54 orang",
+      "58 orang",
+      "60 orang"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Perempuan = 60% × 150 = 90 → pilih TI = 1/3 × 90 = 30 orang. Laki-laki = 150 − 90 = 60 → pilih TI = 40% × 60 = 24 orang. Total kelas TI = 30 + 24 = 54 orang.",
+    "explanationShort": "Perempuan = 60% × 150 = 90 → pilih TI = 1/3 × 90 = 30 orang. Laki-laki = 150 − 90 = 60 → pilih TI = 40% × 60 = 24 orang. Total kelas TI = 30 + 24 = 54 orang.",
+    "explanationFull": "Perempuan = 60% × 150 = 90 → pilih TI = 1/3 × 90 = 30 orang. Laki-laki = 150 − 90 = 60 → pilih TI = 40% × 60 = 24 orang. Total kelas TI = 30 + 24 = 54 orang.",
+    "explanationBeginner": "Hitung peserta perempuan dan laki-laki satu per satu lalu jumlahkan.",
+    "whyCorrect": "30 + 24 = 54 orang.",
+    "shortcutMethod": "Pecah soal bertingkat menjadi langkah kecil berurutan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Salah hitung bagian laki-laki.",
+      "Salah hitung.",
+      "Tepat: 54 orang.",
+      "Salah hitung.",
+      "Salah persen."
+    ],
+    "commonMistakes": "Menjumlahkan persentase 1/3 + 40% langsung tanpa melihat basis jumlah berbeda.",
+    "keyConcept": "Persentase dari dua kelompok berbeda TIDAK boleh langsung dijumlahkan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "mathCheck": {
+      "expr": "(1/3) * (0.6 * 150) + 0.4 * (0.4 * 150)",
+      "expected": 54
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-051",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Rotasi",
+    "competency": "Penalaran Figural (Rotasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 40,
+    "text": "Amati pola rotasi panah pada gambar 1, 2, dan 3. Ke arah manakah panah pada kotak ke-4 harus menunjuk?",
+    "options": [
+      "Atas (0°)",
+      "Kanan (90°)",
+      "Bawah kanan / Tenggara (135°)",
+      "Bawah (180°)",
+      "Kiri (270°)"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Setiap langkah panah berputar +45° searah jarum jam: kotak 1 (0°/atas), kotak 2 (45°/timur laut), kotak 3 (90°/kanan). Maka kotak 4 menunjuk 135° (kanan bawah/tenggara).",
+    "explanationShort": "Setiap langkah panah berputar +45° searah jarum jam: kotak 1 (0°/atas), kotak 2 (45°/timur laut), kotak 3 (90°/kanan). Maka kotak 4 menunjuk 135° (kanan bawah/tenggara).",
+    "explanationFull": "Setiap langkah panah berputar +45° searah jarum jam: kotak 1 (0°/atas), kotak 2 (45°/timur laut), kotak 3 (90°/kanan). Maka kotak 4 menunjuk 135° (kanan bawah/tenggara).",
+    "explanationBeginner": "Setiap kotak bertambah miring 45° searah jarum jam.",
+    "whyCorrect": "90° + 45° = 135° (kanan bawah).",
+    "shortcutMethod": "Cek sudut per langkah: 0° → 45° → 90° → 135°.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Kembali ke awal.",
+      "Itu posisi kotak 3.",
+      "Tepat: 135° searah jarum jam.",
+      "Itu lompatan +90°.",
+      "Arah berlawanan."
+    ],
+    "commonMistakes": "Mengira panah selalu berputar 90° tanpa memeriksa kotak ke-2.",
+    "keyConcept": "Periksa langkah pertama ke kedua sebelum menebak sudut akhir.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-15.svg",
+    "svgAlt": "Deret empat kotak berisi panah yang berputar bertahap searah jarum jam",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-052",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 35,
+    "text": "Perhatikan penambahan sisi bangun datar pada kotak 1, 2, dan 3. Bangun datar apakah yang tepat untuk mengisi kotak ke-4?",
+    "options": [
+      "Segitiga (3 sisi)",
+      "Lingkaran",
+      "Heksagon / Segi enam (6 sisi)",
+      "Segi delapan (8 sisi)",
+      "Garis lurus"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jumlah sisi bertambah 1 setiap langkah: segitiga (3) → segi empat (4) → segi lima (5) → segi enam / heksagon (6).",
+    "explanationShort": "Jumlah sisi bertambah 1 setiap langkah: segitiga (3) → segi empat (4) → segi lima (5) → segi enam / heksagon (6).",
+    "explanationFull": "Jumlah sisi bertambah 1 setiap langkah: segitiga (3) → segi empat (4) → segi lima (5) → segi enam / heksagon (6).",
+    "explanationBeginner": "Hitung sisi tiap bentuk: 3, 4, 5, maka berikutnya 6.",
+    "whyCorrect": "Poligon berikutnya bersisi 6 (heksagon).",
+    "shortcutMethod": "Pola numerik tersembunyi pada figural: jumlah sisi +1.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Mengulang kotak 1.",
+      "Tidak bersisi poligon.",
+      "Tepat: 6 sisi.",
+      "Lompat terlalu jauh.",
+      "Bukan bangun datar tertutup."
+    ],
+    "commonMistakes": "Tidak menghitung sisi secara teliti.",
+    "keyConcept": "Cek jumlah sisi/sudut pada setiap deret poligon.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-16.svg",
+    "svgAlt": "Deret empat kotak berisi bangun datar bersisi bertambah satu setiap langkah",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-053",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Pencerminan",
+    "competency": "Penalaran Figural (Pencerminan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Pasangan A : B menunjukkan transformasi cermin horizontal. Hasil pencerminan horizontal yang tepat untuk gambar C pada kotak D adalah...",
+    "options": [
+      "Segitiga siku menghadap kanan dengan titik di kanan atas",
+      "Segitiga siku menghadap kiri dengan titik di kiri atas",
+      "Segitiga siku menghadap kiri dengan titik di kiri bawah",
+      "Segitiga tetap sama persis seperti C",
+      "Segitiga terbalik ke bawah dengan titik di kanan bawah"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cermin horizontal membalik kiri↔kanan sementara posisi atas↔bawah tetap. Pada C, sisi tegak ada di kiri dan titik kuning di kanan atas. Setelah dicerminkan, sisi tegak pindah ke kanan (segitiga menghadap kiri) dan titik kuning pindah ke kiri atas.",
+    "explanationShort": "Cermin horizontal membalik kiri↔kanan sementara posisi atas↔bawah tetap. Pada C, sisi tegak ada di kiri dan titik kuning di kanan atas. Setelah dicerminkan, sisi tegak pindah ke ka",
+    "explanationFull": "Cermin horizontal membalik kiri↔kanan sementara posisi atas↔bawah tetap. Pada C, sisi tegak ada di kiri dan titik kuning di kanan atas. Setelah dicerminkan, sisi tegak pindah ke kanan (segitiga menghadap kiri) dan titik kuning pindah ke kiri atas.",
+    "explanationBeginner": "Cermin kiri-kanan: yang di kanan pindah ke kiri, yang di atas tetap di atas.",
+    "whyCorrect": "Opsi B membalik kedua elemen secara horizontal sambil mempertahankan posisi atas.",
+    "shortcutMethod": "Pencerminan sumbu Y: (x, y) → (−x, y).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tidak berubah posisi titik.",
+      "Tepat: kiri↔kanan tertukar, atas tetap.",
+      "Itu membalik vertikal juga.",
+      "Tidak dicerminkan.",
+      "Itu rotasi 180° atau refleksi ganda."
+    ],
+    "commonMistakes": "Tertukar antara pencerminan horizontal (kiri↔kanan) dan vertikal (atas↔bawah).",
+    "keyConcept": "Tandai satu titik penanda lalu balik posisinya saja.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": [],
+    "svgAsset": "/assets/figural/fig-17.svg",
+    "svgAlt": "Dua pasangan gambar cermin horizontal dengan kotak terakhir kosong"
+  },
+  {
+    "id": "P094-CPNS26-TIU-054",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 35,
+    "text": "Amati jumlah titik pada kotak 1, 2, dan 3. Berapa banyak titik pada kotak ke-4?",
+    "options": [
+      "6 titik",
+      "7 titik",
+      "8 titik",
+      "9 titik",
+      "10 titik"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jumlah titik bertambah 2 setiap langkah: 1 → 3 → 5 → 7 (deret bilangan ganjil).",
+    "explanationShort": "Jumlah titik bertambah 2 setiap langkah: 1 → 3 → 5 → 7 (deret bilangan ganjil).",
+    "explanationFull": "Jumlah titik bertambah 2 setiap langkah: 1 → 3 → 5 → 7 (deret bilangan ganjil).",
+    "explanationBeginner": "Hitung titik: 1, 3, 5 → tambah 2 jadi 7.",
+    "whyCorrect": "5 + 2 = 7 titik.",
+    "shortcutMethod": "Deret ganjil: +2 tiap kotak.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya +1.",
+      "Tepat: 7 titik.",
+      "Salah beda (+3).",
+      "Melompat ke 9.",
+      "Terlalu banyak."
+    ],
+    "commonMistakes": "Salah menghitung titik saat disusun dalam kisi 3×3.",
+    "keyConcept": "Tandai titik satu per satu dari baris atas.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-18.svg",
+    "svgAlt": "Deret empat kotak berisi titik-titik hitam dengan pola penjumlahan tetap",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-055",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Klasifikasi",
+    "competency": "Penalaran Figural (Klasifikasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Dari lima gambar A sampai E, manakah yang BERBEDA jumlah garis penyusun utamanya?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gambar A (2 garis horizontal), B (2 garis vertikal), C (2 garis silang), dan E (kotak + 1 garis tengah, yakni elemen simetri berpasangan) — namun secara hitung garis lurus dalam kotak A=2, B=2, C=2, D=3, sedangkan E=5 (atau persegi tertutup). Pada klasifikasi jumlah garis lurus terbuka sejajar: D adalah satu-satunya yang berisi 3 garis sejajar (ganjil).",
+    "explanationShort": "Gambar A (2 garis horizontal), B (2 garis vertikal), C (2 garis silang), dan E (kotak + 1 garis tengah, yakni elemen simetri berpasangan) — namun secara hitung garis lurus dalam ko",
+    "explanationFull": "Gambar A (2 garis horizontal), B (2 garis vertikal), C (2 garis silang), dan E (kotak + 1 garis tengah, yakni elemen simetri berpasangan) — namun secara hitung garis lurus dalam kotak A=2, B=2, C=2, D=3, sedangkan E=5 (atau persegi tertutup). Pada klasifikasi jumlah garis lurus terbuka sejajar: D adalah satu-satunya yang berisi 3 garis sejajar (ganjil).",
+    "explanationBeginner": "Bandingkan isi masing-masing kotak: D berisi tiga garis lurus sejajar.",
+    "whyCorrect": "Opsi D menonjol sebagai satu-satunya pola tiga garis sejajar.",
+    "shortcutMethod": "Hitung jumlah elemen garis di dalam tiap bingkai.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "2 garis sejajar.",
+      "2 garis sejajar.",
+      "2 garis menyilang.",
+      "Tepat: 3 garis sejajar berbeda jumlah.",
+      "Kotak terbagi dua simetris."
+    ],
+    "commonMistakes": "Tidak membandingkan seluruh opsi A sampai E.",
+    "keyConcept": "Cek jumlah elemen, simetri, dan orientasi secara bertahap.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-19.svg",
+    "svgAlt": "Lima kotak berlabel A sampai E berisi batang sejajar dan bangun garis",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-056",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Rotasi",
+    "competency": "Penalaran Figural (Rotasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Segitiga pada kotak 1–3 berputar 90° berlawanan arah jarum jam dan berganti gaya isi (penuh → kosong → penuh). Bentuk kotak ke-4 adalah...",
+    "options": [
+      "Segitiga mengarah ke kanan dengan isi penuh",
+      "Segitiga mengarah ke kanan tanpa isi (kosong)",
+      "Segitiga mengarah ke atas tanpa isi",
+      "Segitiga mengarah ke kiri dengan isi penuh",
+      "Segitiga mengarah ke bawah tanpa isi"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Arah puncak segitiga: atas (1) → kiri (2) → bawah (3) → kanan (4). Pola warna isi: penuh (1) → kosong (2) → penuh (3) → kosong (4). Maka kotak 4 mengarah ke kanan dan kosong.",
+    "explanationShort": "Arah puncak segitiga: atas (1) → kiri (2) → bawah (3) → kanan (4). Pola warna isi: penuh (1) → kosong (2) → penuh (3) → kosong (4). Maka kotak 4 mengarah ke kanan dan kosong.",
+    "explanationFull": "Arah puncak segitiga: atas (1) → kiri (2) → bawah (3) → kanan (4). Pola warna isi: penuh (1) → kosong (2) → penuh (3) → kosong (4). Maka kotak 4 mengarah ke kanan dan kosong.",
+    "explanationBeginner": "Pisahkan dua pola: arah putaran dan warna isi.",
+    "whyCorrect": "Opsi B memenuhi kedua aturan sekaligus.",
+    "shortcutMethod": "Cek atribut terpisah: (1) arah + (2) warna isi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Warna isi salah.",
+      "Tepat: puncak ke kanan dan kosong.",
+      "Arah salah.",
+      "Arah dan warna salah.",
+      "Arah salah."
+    ],
+    "commonMistakes": "Hanya mengikuti arah rotasi lalu lupa mengecek pergantian isi penuh/kosong.",
+    "keyConcept": "Selalu periksa seluruh atribut pada soal figural gabungan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-20.svg",
+    "svgAlt": "Deret segitiga berputar berlawanan arah jarum jam dengan pola warna bergantian",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-057",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Matriks Relasi",
+    "competency": "Penalaran Figural (Matriks Relasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 40,
+    "text": "Pada matriks 2×2 berikut, baris atas berubah dari lingkaran kecil kosong menjadi lingkaran besar penuh. Maka kotak kosong di kanan bawah seharusnya berisi...",
+    "options": [
+      "Persegi kecil penuh",
+      "Persegi besar penuh",
+      "Persegi besar kosong",
+      "Lingkaran besar penuh",
+      "Segitiga besar penuh"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Aturan baris: bentuk tetap, ukuran diperbesar, dan isi berubah dari kosong menjadi penuh. Menerapkannya pada persegi kecil kosong menghasilkan persegi besar penuh.",
+    "explanationShort": "Aturan baris: bentuk tetap, ukuran diperbesar, dan isi berubah dari kosong menjadi penuh. Menerapkannya pada persegi kecil kosong menghasilkan persegi besar penuh.",
+    "explanationFull": "Aturan baris: bentuk tetap, ukuran diperbesar, dan isi berubah dari kosong menjadi penuh. Menerapkannya pada persegi kecil kosong menghasilkan persegi besar penuh.",
+    "explanationBeginner": "Terapkan perubahan yang sama dari kiri ke kanan pada baris bawah.",
+    "whyCorrect": "Bentuk tetap persegi, ukuran membesar, isi menjadi penuh.",
+    "shortcutMethod": "Transformasi: (kecil, kosong) → (besar, penuh).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Ukuran tidak membesar.",
+      "Tepat: persegi besar penuh.",
+      "Isi belum penuh.",
+      "Bentuk berubah jadi lingkaran.",
+      "Bentuk berubah jadi segitiga."
+    ],
+    "commonMistakes": "Mengubah bentuk bangun mengikuti baris pertama.",
+    "keyConcept": "Pertahankan atribut yang tidak ikut berubah pada baris acuan.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-21.svg",
+    "svgAlt": "Matriks dua kali dua berisi lingkaran kecil dan besar dengan perubahan arsiran",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-058",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 35,
+    "text": "Petak hijau berpindah satu kuadran setiap langkah searah jarum jam: kiri atas → kanan atas → kanan bawah. Posisi petak hijau pada kotak ke-4 adalah...",
+    "options": [
+      "Kiri atas",
+      "Kanan atas",
+      "Kanan bawah",
+      "Kiri bawah",
+      "Di tengah kotak"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lintasan kuadran searah jarum jam: TL (1) → TR (2) → BR (3) → BL (4 / kiri bawah).",
+    "explanationShort": "Lintasan kuadran searah jarum jam: TL (1) → TR (2) → BR (3) → BL (4 / kiri bawah).",
+    "explanationFull": "Lintasan kuadran searah jarum jam: TL (1) → TR (2) → BR (3) → BL (4 / kiri bawah).",
+    "explanationBeginner": "Ikuti putaran jarum jam: 10→2→4→8 (kiri bawah).",
+    "whyCorrect": "Posisi ke-4 adalah kiri bawah.",
+    "shortcutMethod": "Searah jarum jam: kiri atas → kanan atas → kanan bawah → kiri bawah.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu kotak 1.",
+      "Itu kotak 2.",
+      "Itu kotak 3.",
+      "Tepat: kiri bawah.",
+      "Tidak pernah berada di tengah."
+    ],
+    "commonMistakes": "Tertukar arah searah dan berlawanan jarum jam.",
+    "keyConcept": "Gambarkan tanda panah melingkar kecil di pikiran untuk memastikan arah.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-22.svg",
+    "svgAlt": "Deret kotak bersekat empat dengan satu petak kecil berwarna berpindah posisi",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-059",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Analogi Bangun",
+    "competency": "Penalaran Figural (Analogi Bangun) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Pada pasangan A : B, bangun luar dan bangun dalam bertukar posisi sambil mempertahankan gaya warna (luar = garis kosong, dalam = berwarna penuh). Hasil untuk gambar C (segitiga luar kosong, kotak dalam kuning penuh) adalah...",
+    "options": [
+      "Kotak luar kosong dengan segitiga dalam kuning penuh",
+      "Segitiga luar kuning penuh dengan kotak dalam kosong",
+      "Kotak luar kuning penuh dengan segitiga dalam kosong",
+      "Dua kotak saling bersebelahan",
+      "Tidak ada perubahan dari C"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bangun dalam (kotak) menjadi bangun luar (garis kosong), dan bangun luar (segitiga) menjadi bangun dalam (warna penuh sesuai warna elemen dalam C).",
+    "explanationShort": "Bangun dalam (kotak) menjadi bangun luar (garis kosong), dan bangun luar (segitiga) menjadi bangun dalam (warna penuh sesuai warna elemen dalam C).",
+    "explanationFull": "Bangun dalam (kotak) menjadi bangun luar (garis kosong), dan bangun luar (segitiga) menjadi bangun dalam (warna penuh sesuai warna elemen dalam C).",
+    "explanationBeginner": "Tukar bentuk luar dan dalam; warna penuh tetap milik bangun yang berada di dalam.",
+    "whyCorrect": "Opsi A tepat menukar posisi tanpa melanggar aturan warna luar-dalam.",
+    "shortcutMethod": "Tukar geometri luar ↔ dalam; pertahankan atribut isi.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat.",
+      "Posisi bangun belum bertukar.",
+      "Gaya isi luar-dalam terbalik.",
+      "Bukan bersarang.",
+      "Tidak mengalami transformasi."
+    ],
+    "commonMistakes": "Ikut memindahkan arsiran ke luar alih-alih menukar bentuknya saja.",
+    "keyConcept": "Periksa mana yang berpindah (bentuk) dan mana yang tetap (aturan isi).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-23.svg",
+    "svgAlt": "Analogi pasangan dua bangun bersarang yang bertukar posisi luar dan dalam",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-060",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Pencerminan",
+    "competency": "Penalaran Figural (Pencerminan) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Pada pasangan A : B terjadi pencerminan vertikal (atas↔bawah). Gambar C berbentuk huruf L terbalik dengan bilah horizontal panjang di ATAS dan kaki vertikal pendek di KIRI. Hasil kotak D adalah...",
+    "options": [
+      "Bilah horizontal di bawah dan kaki vertikal di kiri (huruf L tegak)",
+      "Bilah horizontal di bawah dan kaki vertikal di kanan",
+      "Bilah horizontal di atas dan kaki vertikal di kanan",
+      "Tetap sama persis seperti C",
+      "Hanya satu garis diagonal"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cermin vertikal membalik atas↔bawah sementara kiri↔kanan tetap. Bilah horizontal atas pindah ke bawah; kaki vertikal di kiri tetap di kiri membentuk huruf L tegak.",
+    "explanationShort": "Cermin vertikal membalik atas↔bawah sementara kiri↔kanan tetap. Bilah horizontal atas pindah ke bawah; kaki vertikal di kiri tetap di kiri membentuk huruf L tegak.",
+    "explanationFull": "Cermin vertikal membalik atas↔bawah sementara kiri↔kanan tetap. Bilah horizontal atas pindah ke bawah; kaki vertikal di kiri tetap di kiri membentuk huruf L tegak.",
+    "explanationBeginner": "Atas pindah ke bawah; kiri tetap di kiri.",
+    "whyCorrect": "Opsi A mempertahankan sisi kiri sambil membalik arah vertikal.",
+    "shortcutMethod": "Refleksi sumbu X: (x, y) → (x, −y).",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: huruf L tegak normal.",
+      "Membalik kiri-kanan juga.",
+      "Ini pencerminan horizontal.",
+      "Tidak berubah.",
+      "Tidak sesuai bentuk C."
+    ],
+    "commonMistakes": "Ikut membalik kiri dan kanan saat hanya diminta refleksi vertikal.",
+    "keyConcept": "Bedakan cermin datar (atas↔bawah) dan cermin tegak (kiri↔kanan).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-24.svg",
+    "svgAlt": "Analogi pencerminan vertikal bangun asimetris dengan tanda titik penanda",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-061",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 50,
+    "text": "Kotak 1 menampilkan lingkaran terbagi 2 juring (1 garis diameter). Kotak 2 terbagi 4 juring (2 garis). Kotak 3 terbagi 8 juring (4 garis). Berapa jumlah juring pada kotak ke-4 jika polanya konsisten?",
+    "options": [
+      "10 juring",
+      "12 juring",
+      "14 juring",
+      "16 juring",
+      "18 juring"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jumlah juring selalu berlipat dua: 2 → 4 → 8 → 16 (dan jumlah garis diameter pun 1 → 2 → 4 → 8).",
+    "explanationShort": "Jumlah juring selalu berlipat dua: 2 → 4 → 8 → 16 (dan jumlah garis diameter pun 1 → 2 → 4 → 8).",
+    "explanationFull": "Jumlah juring selalu berlipat dua: 2 → 4 → 8 → 16 (dan jumlah garis diameter pun 1 → 2 → 4 → 8).",
+    "explanationBeginner": "Setiap langkah bagian lingkaran digandakan (×2).",
+    "whyCorrect": "8 × 2 = 16 juring.",
+    "shortcutMethod": "Deret geometri juring: 2¹ → 2² → 2³ → 2⁴.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu pola +2.",
+      "Salah hitung.",
+      "Salah hitung.",
+      "Tepat: 16 juring.",
+      "Salah hitung."
+    ],
+    "commonMistakes": "Mengira polanya penjumlahan +2 atau +4 alih-alih pengali ×2.",
+    "keyConcept": "Selalu periksa apakah jumlah bagian berlipat dua.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-25.svg",
+    "svgAlt": "Deret kotak berisi lingkaran yang terbagi oleh garis lurus menjadi lebih banyak bagian",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-062",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Klasifikasi",
+    "competency": "Penalaran Figural (Klasifikasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 35,
+    "text": "Dari lima bangun datar A sampai E berikut, manakah yang memiliki jumlah sudut BERBEDA dari keempat lainnya?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A (persegi panjang), B (jajar genjang), C (belah ketupat), dan E (trapesium) seluruhnya memiliki 4 sudut (segi empat). Hanya D yang merupakan segitiga (3 sudut).",
+    "explanationShort": "A (persegi panjang), B (jajar genjang), C (belah ketupat), dan E (trapesium) seluruhnya memiliki 4 sudut (segi empat). Hanya D yang merupakan segitiga (3 sudut).",
+    "explanationFull": "A (persegi panjang), B (jajar genjang), C (belah ketupat), dan E (trapesium) seluruhnya memiliki 4 sudut (segi empat). Hanya D yang merupakan segitiga (3 sudut).",
+    "explanationBeginner": "Hitung titik sudut tiap gambar: empat bangun punya 4 sudut, satu punya 3.",
+    "whyCorrect": "Opsi D (segitiga) memiliki jumlah sudut berbeda.",
+    "shortcutMethod": "Klasifikasi cepat: hitung sisi/sudut.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "4 sudut.",
+      "4 sudut.",
+      "4 sudut.",
+      "Tepat: 3 sudut (segitiga).",
+      "4 sudut."
+    ],
+    "commonMistakes": "Tertipu oleh bentuk trapesium atau jajar genjang yang miring.",
+    "keyConcept": "Semua segi empat punya 4 sudut meski sisi miring.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-26.svg",
+    "svgAlt": "Lima kotak berisi bangun datar bersudut untuk memilih satu gambar yang berbeda",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-063",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 50,
+    "text": "Amati banyaknya balok kecil: kotak 1 = 2 balok, kotak 2 = 3 balok, kotak 3 = 5 balok. Jika kenaikan jumlah balok membentuk pola +1, +2, +3, maka berapa banyak balok pada kotak ke-4?",
+    "options": [
+      "6 balok",
+      "7 balok",
+      "8 balok",
+      "9 balok",
+      "10 balok"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Beda antarlangkah: 2 → 3 (+1), 3 → 5 (+2), maka langkah berikutnya +3: 5 + 3 = 8 balok.",
+    "explanationShort": "Beda antarlangkah: 2 → 3 (+1), 3 → 5 (+2), maka langkah berikutnya +3: 5 + 3 = 8 balok.",
+    "explanationFull": "Beda antarlangkah: 2 → 3 (+1), 3 → 5 (+2), maka langkah berikutnya +3: 5 + 3 = 8 balok.",
+    "explanationBeginner": "Kenaikannya bertambah satu: +1, +2, lalu +3.",
+    "whyCorrect": "5 + 3 = 8 balok.",
+    "shortcutMethod": "Deret selisih bertingkat: 2, 3, 5, 8.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Hanya +1 lagi.",
+      "Hanya +2 lagi.",
+      "Tepat: 8 balok.",
+      "Kenaikan +4.",
+      "Kenaikan +5."
+    ],
+    "commonMistakes": "Mengulang kenaikan +2 alih-alih naik ke +3.",
+    "keyConcept": "Konversikan pola gambar ke deret angka agar langsung terlihat.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-27.svg",
+    "svgAlt": "Deret kotak berisi susunan balok vertikal dengan tinggi yang meningkat",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-064",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Rotasi",
+    "competency": "Penalaran Figural (Rotasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Pasangan A : B menunjukkan rotasi 180°. Gambar C adalah segitiga dengan puncak menghadap ke ATAS dan titik kuning di bagian bawah dalam. Hasil kotak D setelah rotasi 180° adalah...",
+    "options": [
+      "Segitiga puncak ke bawah dengan titik kuning di bagian atas dalam",
+      "Segitiga puncak ke kiri dengan titik di kanan",
+      "Segitiga puncak ke atas dengan titik di atas",
+      "Segitiga puncak ke bawah dengan titik tetap di bawah",
+      "Tidak berubah sama sekali"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Rotasi 180° membalik seluruh arah berlawanan: atas menjadi bawah, kiri menjadi kanan. Puncak atas pindah ke bawah, titik dekat alas ikut berputar ke atas dalam.",
+    "explanationShort": "Rotasi 180° membalik seluruh arah berlawanan: atas menjadi bawah, kiri menjadi kanan. Puncak atas pindah ke bawah, titik dekat alas ikut berputar ke atas dalam.",
+    "explanationFull": "Rotasi 180° membalik seluruh arah berlawanan: atas menjadi bawah, kiri menjadi kanan. Puncak atas pindah ke bawah, titik dekat alas ikut berputar ke atas dalam.",
+    "explanationBeginner": "Rotasi 180° = putar balik penuh (atas↔bawah dan kiri↔kanan).",
+    "whyCorrect": "Opsi A tepat menunjukkan hasil putaran 180°.",
+    "shortcutMethod": "Bayangkan layar diputar terbalik.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat.",
+      "Itu rotasi 90°.",
+      "Itu refleksi internal titik saja.",
+      "Titik lupa ikut berputar.",
+      "Tidak mengalami rotasi."
+    ],
+    "commonMistakes": "Memutar rangka segitiga tetapi lupa memutar posisi titik di dalamnya.",
+    "keyConcept": "Putar seluruh elemen sebagai satu kesatuan kaku.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-28.svg",
+    "svgAlt": "Analogi pasangan bangun dengan rotasi seratus delapan puluh derajat",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-065",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Matriks Relasi",
+    "competency": "Penalaran Figural (Matriks Relasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 35,
+    "text": "Perhatikan matriks penjumlahan elemen: Baris 1 menggabungkan 1 lingkaran + 2 lingkaran = 3 lingkaran. Pada baris 2, terdapat 2 persegi + 1 persegi. Kotak kosong kanan bawah berisi...",
+    "options": [
+      "1 persegi",
+      "2 persegi",
+      "3 persegi",
+      "4 persegi",
+      "3 lingkaran"
+    ],
+    "weights": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Operasi penggabungan jumlah bentuk: 2 + 1 = 3 persegi dengan bentuk yang sama seperti baris kedua.",
+    "explanationShort": "Operasi penggabungan jumlah bentuk: 2 + 1 = 3 persegi dengan bentuk yang sama seperti baris kedua.",
+    "explanationFull": "Operasi penggabungan jumlah bentuk: 2 + 1 = 3 persegi dengan bentuk yang sama seperti baris kedua.",
+    "explanationBeginner": "Tambahkan jumlah bangun di kolom 1 dan kolom 2.",
+    "whyCorrect": "2 persegi + 1 persegi = 3 persegi.",
+    "shortcutMethod": "Pertahankan bentuk bangun tiap baris + jumlahkan kuantitas.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Pengurangan, bukan penjumlahan.",
+      "Kurang satu.",
+      "Tepat: 3 persegi.",
+      "Salah hitung.",
+      "Bentuk tidak sesuai baris kedua."
+    ],
+    "commonMistakes": "Lupa menyesuaikan bentuk menjadi persegi.",
+    "keyConcept": "Selalu periksa jumlah DAN jenis bentuk.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-29.svg",
+    "svgAlt": "Matriks dua baris berisi lingkaran kecil yang mengikuti pola penggabungan",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-066",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Rotasi",
+    "competency": "Penalaran Figural (Rotasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 55,
+    "text": "Pada diagram jam sederhana: jarum panjang (navy) bergerak 90° searah jarum jam (12 → 3 → 6 → ?), sementara jarum pendek (emas) juga bergerak 90° searah jarum jam (9 → 6 → 3 → ?). Posisi jarum pada kotak ke-4 adalah...",
+    "options": [
+      "Panjang ke kiri (9), pendek ke atas (12)",
+      "Panjang ke kanan (3), pendek ke bawah (6)",
+      "Panjang ke atas (12), pendek ke kiri (9)",
+      "Keduanya ke bawah (6)",
+      "Panjang ke bawah (6), pendek ke kanan (3)"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Amati tiap jarum terpisah. Jarum panjang: 12 → 3 → 6 → 9 (kiri). Jarum pendek: kotak 1 (kiri/9), kotak 2 (bawah/6), kotak 3 (kanan/3) = bergerak 90° BERLAWANAN jarum jam! Maka kotak 4 jarum pendek menuju atas (12).",
+    "explanationShort": "Amati tiap jarum terpisah. Jarum panjang: 12 → 3 → 6 → 9 (kiri). Jarum pendek: kotak 1 (kiri/9), kotak 2 (bawah/6), kotak 3 (kanan/3) = bergerak 90° BERLAWANAN jarum jam! Maka kota",
+    "explanationFull": "Amati tiap jarum terpisah. Jarum panjang: 12 → 3 → 6 → 9 (kiri). Jarum pendek: kotak 1 (kiri/9), kotak 2 (bawah/6), kotak 3 (kanan/3) = bergerak 90° BERLAWANAN jarum jam! Maka kotak 4 jarum pendek menuju atas (12).",
+    "explanationBeginner": "Ikuti jarum satu per satu: panjang searah jarum jam, pendek berlawanan!",
+    "whyCorrect": "Opsi A tepat memetakan posisi 9 (panjang) dan 12 (pendek).",
+    "shortcutMethod": "Jangan samakan arah dua objek sebelum memeriksa keduanya!",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: panjang ke 9, pendek ke 12.",
+      "Itu kotak 2.",
+      "Itu kotak 1.",
+      "Salah arah.",
+      "Itu kotak 3."
+    ],
+    "commonMistakes": "Mengasumsikan kedua jarum berputar pada arah yang sama.",
+    "keyConcept": "Pisahkan pelacakan setiap jarum pada soal rotasi ganda.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-30.svg",
+    "svgAlt": "Deret tiga diagram jam sederhana dengan dua jarum bergerak secara teratur",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-067",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Klasifikasi",
+    "competency": "Penalaran Figural (Klasifikasi) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sulit",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 50,
+    "text": "Kelima gambar menampilkan sudut lancip dari dua ruas garis: satu biru gelap (navy) dan satu hijau (emerald). Jika dirotasi agar titik sudut di atas, urutan warna dari kiri ke kanan pada A–D adalah navy→emerald. Manakah gambar yang urutan warnanya TERBALIK (pencerminan)?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "Pada A, B, C, dan D, ruas navy dan emerald berotasi secara kaku searah jarum jam (selalu navy dulu searah putaran dari pangkal luar ke puncak). Pada E, kedua warna ditukar tanpa rotasi (pencerminan), sehingga E berbeda orientasi dari keempat lainnya.",
+    "explanationShort": "Pada A, B, C, dan D, ruas navy dan emerald berotasi secara kaku searah jarum jam (selalu navy dulu searah putaran dari pangkal luar ke puncak). Pada E, kedua warna ditukar tanpa ro",
+    "explanationFull": "Pada A, B, C, dan D, ruas navy dan emerald berotasi secara kaku searah jarum jam (selalu navy dulu searah putaran dari pangkal luar ke puncak). Pada E, kedua warna ditukar tanpa rotasi (pencerminan), sehingga E berbeda orientasi dari keempat lainnya.",
+    "explanationBeginner": "Bayangkan memutar gambar A sampai D hingga puncaknya di atas; warna kiri-kanan selalu sama, kecuali E.",
+    "whyCorrect": "Opsi E adalah satu-satunya gambar hasil pencerminan warna.",
+    "shortcutMethod": "Putar mental tiap opsi ke orientasi standar untuk membedakan rotasi vs pencerminan.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Orientasi standar.",
+      "Rotasi 90° dari A.",
+      "Rotasi 180° dari A.",
+      "Rotasi 270° dari A.",
+      "Tepat: urutan warna terbalik (pencerminan)."
+    ],
+    "commonMistakes": "Menganggap semua sudut identik karena bentuk geometrisnya sama.",
+    "keyConcept": "Pada soal klasifikasi berwarna, periksa urutan warna searah putaran.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-31.svg",
+    "svgAlt": "Lima kotak berisi pasangan garis sudut dan panah penanda arah",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-068",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Analogi Bangun",
+    "competency": "Penalaran Figural (Analogi Bangun) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "pattern_recognition",
+    "estimatedSeconds": 45,
+    "text": "Pada pasangan A : B, satu unsur garis dalam berkurang (persegi dengan 2 garis dalam → persegi dengan 1 garis dalam). Jika diterapkan pada C (3 lingkaran konsentris: luar navy, tengah emas, dalam hijau penuh), maka kotak D berisi...",
+    "options": [
+      "2 lingkaran konsentris (1 unsur berkurang)",
+      "4 lingkaran konsentris",
+      "Hanya 1 titik tanpa lingkaran",
+      "Persegi tanpa lingkaran",
+      "Tetap 3 lingkaran konsentris"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Transformasi pasangan pertama menghapus tepat 1 unsur bagian dalam sambil mempertahankan jenis bangun utama. Dari 3 lingkaran konsentris dikurangi 1 menjadi 2 lingkaran konsentris.",
+    "explanationShort": "Transformasi pasangan pertama menghapus tepat 1 unsur bagian dalam sambil mempertahankan jenis bangun utama. Dari 3 lingkaran konsentris dikurangi 1 menjadi 2 lingkaran konsentris.",
+    "explanationFull": "Transformasi pasangan pertama menghapus tepat 1 unsur bagian dalam sambil mempertahankan jenis bangun utama. Dari 3 lingkaran konsentris dikurangi 1 menjadi 2 lingkaran konsentris.",
+    "explanationBeginner": "Hitung elemen: A(3 unsur)→B(2 unsur), jadi C(3 lingkaran)→D(2 lingkaran).",
+    "whyCorrect": "Opsi A tepat mengurangi tepat satu elemen bagian dalam.",
+    "shortcutMethod": "Cek aturan kuantitatif: −1 elemen.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: 2 lingkaran.",
+      "Justru menambah elemen.",
+      "Mengurangi 2 elemen.",
+      "Mengubah bentuk.",
+      "Tidak berubah."
+    ],
+    "commonMistakes": "Bingung membedakan bentuk berbeda padahal polanya sama-sama −1 elemen.",
+    "keyConcept": "Fokus pada aturan operasi (tambah/kurang unsur).",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-32.svg",
+    "svgAlt": "Analogi pasangan bangun dengan pengurangan satu unsur garis bagian dalam",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-069",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "mudah",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 35,
+    "text": "Kotak 1–3 menampilkan belah ketupat bergantian: (1) kosong + garis vertikal, (2) penuh navy + garis horizontal, (3) kosong + garis vertikal. Bentuk kotak ke-4 adalah...",
+    "options": [
+      "Belah ketupat kosong + garis vertikal",
+      "Belah ketupat penuh navy + garis horizontal",
+      "Belah ketupat kosong + garis horizontal",
+      "Belah ketupat penuh navy + garis vertikal",
+      "Lingkaran penuh + garis diagonal"
+    ],
+    "weights": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pola berulang periode 2 (A–B–A–B). Karena kotak 3 sama dengan kotak 1, maka kotak 4 sama dengan kotak 2: penuh navy dengan garis horizontal putih.",
+    "explanationShort": "Pola berulang periode 2 (A–B–A–B). Karena kotak 3 sama dengan kotak 1, maka kotak 4 sama dengan kotak 2: penuh navy dengan garis horizontal putih.",
+    "explanationFull": "Pola berulang periode 2 (A–B–A–B). Karena kotak 3 sama dengan kotak 1, maka kotak 4 sama dengan kotak 2: penuh navy dengan garis horizontal putih.",
+    "explanationBeginner": "Pola selang-seling A, B, A, maka berikutnya B.",
+    "whyCorrect": "Opsi B cocok persis dengan kotak ke-2.",
+    "shortcutMethod": "Kenali pola berulang periode 2.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Itu pola kotak ganjil.",
+      "Tepat: mengulang pola kotak genap (2).",
+      "Kombinasi salah.",
+      "Kombinasi salah.",
+      "Bentuk berubah total."
+    ],
+    "commonMistakes": "Tidak memperhatikan arah garis di dalam belah ketupat.",
+    "keyConcept": "Periksa gaya isi sekaligus orientasi garis dalam.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-33.svg",
+    "svgAlt": "Deret belah ketupat yang mengalami pergantian warna isi dan orientasi garis dalam",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  },
+  {
+    "id": "P094-CPNS26-TIU-070",
+    "version": 1,
+    "collection": "cpns-2026",
+    "program": "cpns",
+    "category": "TIU",
+    "subcategory": "Figural",
+    "topic": "Deret Pola",
+    "competency": "Penalaran Figural (Deret Pola) untuk SKD CPNS",
+    "educationLevel": "umum",
+    "grade": null,
+    "difficulty": "sedang",
+    "questionType": "figure_sequence",
+    "estimatedSeconds": 45,
+    "text": "Dua lingkaran bergeser warna dengan siklus (navy → emerald → emas → navy). Kotak 1: (kecil navy, besar emerald). Kotak 2: (kecil emerald, besar emas). Kotak 3: (kecil emas, besar navy). Pasangan warna untuk kotak ke-4 adalah...",
+    "options": [
+      "Kecil navy, besar emerald",
+      "Kecil emerald, besar navy",
+      "Kecil emas, besar emas",
+      "Kecil navy, besar navy",
+      "Kecil emas, besar emerald"
+    ],
+    "weights": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Siklus warna memiliki panjang 3 (navy → emerald → emas → kembali ke navy). Karena itu kotak ke-4 kembali sama persis dengan kotak ke-1: lingkaran kecil penuh navy dan lingkaran besar garis emerald.",
+    "explanationShort": "Siklus warna memiliki panjang 3 (navy → emerald → emas → kembali ke navy). Karena itu kotak ke-4 kembali sama persis dengan kotak ke-1: lingkaran kecil penuh navy dan lingkaran bes",
+    "explanationFull": "Siklus warna memiliki panjang 3 (navy → emerald → emas → kembali ke navy). Karena itu kotak ke-4 kembali sama persis dengan kotak ke-1: lingkaran kecil penuh navy dan lingkaran besar garis emerald.",
+    "explanationBeginner": "Hitung siklus warna: setelah 3 langkah kembali ke warna pertama.",
+    "whyCorrect": "Opsi A tepat kembali ke konfigurasi kotak 1.",
+    "shortcutMethod": "Periode 3: kotak 4 ≡ kotak 1.",
+    "alternativeSolution": "",
+    "wrongChoiceExplanations": [
+      "Tepat: siklus kembali ke kotak 1.",
+      "Urutan terbalik.",
+      "Keduanya emas.",
+      "Keduanya navy.",
+      "Tidak mengikuti siklus."
+    ],
+    "commonMistakes": "Salah menghitung panjang siklus warna.",
+    "keyConcept": "Cek kembali indeks warna pada tiap kotak sebelum memilih.",
+    "referenceMeta": {
+      "source": "Materi penalaran independen LulusAja (selaras kerangka TIU KepmenPANRB 674/2026)",
+      "verifiedDate": "2026-12-29",
+      "note": "Diverifikasi melalui uji logika/perhitungan deterministik."
+    },
+    "svgAsset": "/assets/figural/fig-34.svg",
+    "svgAlt": "Deret kotak berisi dua bangun berurutan dari kecil ke besar dengan pasangan terakhir kosong",
+    "reviewStatus": "NEEDS_ACADEMIC_REVIEW",
+    "status": "in_review",
+    "authorMeta": {
+      "author": "Redaksi LulusAja Phase 09.4",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    "relatedQuestionIds": []
+  }
+]

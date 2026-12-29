@@ -1,0 +1,56 @@
+{
+  "anon_sch_my7gbvb4_sw7zpqkv": {
+    "attempts": [
+      {
+        "id": "ATTS-1798472963724-d2c8",
+        "program": "school",
+        "level": "sd",
+        "grade": 4,
+        "major": "",
+        "subject": "Matematika",
+        "mode": "latihan",
+        "answeredCount": 1,
+        "gradedCount": 1,
+        "pendingReviewCount": 0,
+        "correctCount": 1,
+        "totalScore": 1,
+        "maxPossible": 1,
+        "percentage": 100,
+        "durationSec": 0,
+        "finished": true,
+        "answers": [
+          {
+            "questionId": "SCH-SD4-MAT-001",
+            "category": "Matematika",
+            "subcategory": "Pecahan Senilai",
+            "correct": true,
+            "score": 1,
+            "maxScore": 1
+          }
+        ],
+        "dayKey": "2026-12-28",
+        "updatedAt": "2026-12-28T15:49:23.724Z"
+      }
+    ],
+    "reviews": {
+      "SCH-SD4-MAT-001": {
+        "program": "school",
+        "questionId": "SCH-SD4-MAT-001",
+        "category": "Matematika",
+        "stage": 0,
+        "intervalDays": 1,
+        "status": "scheduled",
+        "dueAt": 1798477200000,
+        "dueDateKey": "2026-12-29",
+        "reviewCount": 1,
+        "mistakeCount": 0,
+        "lastResult": "correct",
+        "lastReviewedAt": "2026-12-28T15:49:23.724Z",
+        "subcategory": "Pecahan Senilai",
+        "prompt": "Pecahan yang senilai dengan 2/3 adalah …",
+        "grade": 4,
+        "level": "sd"
+      }
+    }
+  }
+}

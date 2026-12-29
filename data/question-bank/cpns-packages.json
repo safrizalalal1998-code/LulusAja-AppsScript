@@ -1,0 +1,3036 @@
+{
+  "schemaVersion": 1,
+  "series": "SKD-2026-SERIES",
+  "blueprintId": "SKD-2026-V1",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "summary": {
+    "totalBlueprintSlots": 10,
+    "completePublishedPackages": 1,
+    "completeReviewPackages": 3,
+    "incompleteDraftSlots": 6,
+    "crossPackageOverlapCount": 0,
+    "unassignedPublishedReserve": {
+      "TWK": 32,
+      "TIU": 32,
+      "TKP": 32,
+      "total": 96
+    }
+  },
+  "overlaps": [],
+  "packages": [
+    {
+      "id": "SKD-PKG-01",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Dasar",
+      "description": "Simulasi penuh pengenalan struktur resmi SKD 2026 (30 TWK, 35 TIU, 45 TKP) dengan materi terpublikasi.",
+      "difficultyProfile": "dasar",
+      "entitlement": "free_preview_premium_full",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "missingByCategory": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0
+      },
+      "questionRefs": [
+        {
+          "id": "s1",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "s4",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_0",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_1",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_2",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_3",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_4",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK0",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK1",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK2",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK3",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK4",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK5",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK6",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK7",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK8",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK9",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK10",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK11",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK12",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK13",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK14",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK15",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK16",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK17",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK18",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK19",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK20",
+          "version": 2,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK21",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TWK22",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "s0",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "s3",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_5",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_6",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_7",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_8",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_9",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU0",
+          "version": 2,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU1",
+          "version": 2,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU2",
+          "version": 2,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU3",
+          "version": 2,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU4",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU5",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU6",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU7",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU8",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU9",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU10",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU11",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU12",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU13",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU14",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU15",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU16",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU17",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU18",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU19",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU20",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU21",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU22",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU23",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU24",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU25",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU26",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TIU27",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "s2",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "s5",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_10",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_11",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_12",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_13",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "DIAG01_14",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP0",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP1",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP2",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP3",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP4",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP5",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP6",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP7",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP8",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP9",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP10",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP11",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP12",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP13",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP14",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP15",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP16",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP17",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP18",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP19",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP20",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP21",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP22",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP23",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP24",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP25",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP26",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP27",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP28",
+          "version": 2,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP29",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP30",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP31",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP32",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP33",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP34",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP35",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP36",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        },
+        {
+          "id": "SKD26v1TKP37",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "PUBLISHED"
+        }
+      ],
+      "publicationStatus": "published",
+      "academicApprovalStatus": "APPROVED_PUBLISHED",
+      "isComplete": true,
+      "isPlayableForLearners": true,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-02",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Pemantapan",
+      "description": "Simulasi penuh kedua berbasis batch tinjauan akademik Phase 09.3 tanpa tumpang tindih soal dengan Paket 01.",
+      "difficultyProfile": "seimbang",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "missingByCategory": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0
+      },
+      "questionRefs": [
+        {
+          "id": "P09-CPNS26-TWK-001",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-002",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-003",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-004",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-005",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-006",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-007",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-008",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-009",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-010",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-011",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-012",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-013",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-014",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-015",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-016",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-017",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-018",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-019",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-020",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-021",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-022",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-023",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-024",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-025",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-026",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-027",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-028",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-029",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TWK-030",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-001",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-002",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-003",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-004",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-005",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-006",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-007",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-008",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-009",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-010",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-011",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-012",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-013",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-014",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-015",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-016",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-017",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-018",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-019",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-020",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-021",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-022",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-023",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-024",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-025",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-026",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-027",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-028",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-029",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-030",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-031",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-032",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-033",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-034",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TIU-035",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-001",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-002",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-003",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-004",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-005",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-006",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-007",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-008",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-009",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-010",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-011",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-012",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-013",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-014",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-015",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-016",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-017",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-018",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-019",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-020",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-021",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-022",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-023",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-024",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-025",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-026",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-027",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-028",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-029",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-030",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-031",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-032",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-033",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-034",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-035",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-036",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-037",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-038",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-039",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-040",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-041",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-042",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-043",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-044",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P09-CPNS26-TKP-045",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        }
+      ],
+      "publicationStatus": "in_review",
+      "academicApprovalStatus": "NEEDS_ACADEMIC_REVIEW",
+      "isComplete": true,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-03",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Menengah",
+      "description": "Simulasi penuh ketiga berbasis batch tinjauan akademik Phase 09.4A dengan proporsi penalaran aplikatif.",
+      "difficultyProfile": "menengah",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "missingByCategory": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0
+      },
+      "questionRefs": [
+        {
+          "id": "P094-CPNS26-TWK-001",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-002",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-003",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-004",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-005",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-006",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-007",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-008",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-009",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-010",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-011",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-012",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-013",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-014",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-015",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-016",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-017",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-018",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-019",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-020",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-021",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-022",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-023",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-024",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-025",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-026",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-027",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-028",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-029",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-030",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-001",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-002",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-003",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-004",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-005",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-006",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-007",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-008",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-009",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-010",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-011",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-012",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-013",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-014",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-015",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-016",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-017",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-018",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-019",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-020",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-021",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-022",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-023",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-024",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-025",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-026",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-027",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-028",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-029",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-030",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-031",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-032",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-033",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-034",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-035",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-001",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-002",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-003",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-004",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-005",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-006",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-007",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-008",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-009",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-010",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-011",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-012",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-013",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-014",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-015",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-016",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-017",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-018",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-019",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-020",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-021",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-022",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-023",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-024",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-025",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-026",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-027",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-028",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-029",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-030",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-031",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-032",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-033",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-034",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-035",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-036",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-037",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-038",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-039",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-040",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-041",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-042",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-043",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-044",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-045",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        }
+      ],
+      "publicationStatus": "in_review",
+      "academicApprovalStatus": "NEEDS_ACADEMIC_REVIEW",
+      "isComplete": true,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-04",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Penalaran",
+      "description": "Simulasi penuh keempat berbasis batch tinjauan akademik Phase 09.4B dengan fokus analitis dan figural.",
+      "difficultyProfile": "menengah-sulit",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "missingByCategory": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0
+      },
+      "questionRefs": [
+        {
+          "id": "P094-CPNS26-TWK-031",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-032",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-033",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-034",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-035",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-036",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-037",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-038",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-039",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-040",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-041",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-042",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-043",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-044",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-045",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-046",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-047",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-048",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-049",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-050",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-051",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-052",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-053",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-054",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-055",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-056",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-057",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-058",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-059",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TWK-060",
+          "version": 1,
+          "category": "TWK",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-036",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-037",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-038",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-039",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-040",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-041",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-042",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-043",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-044",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-045",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-046",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-047",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-048",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-049",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-050",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-051",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-052",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-053",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-054",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-055",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-056",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-057",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-058",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-059",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-060",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-061",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-062",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-063",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-064",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-065",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-066",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-067",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-068",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-069",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TIU-070",
+          "version": 1,
+          "category": "TIU",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-046",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-047",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-048",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-049",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-050",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-051",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-052",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-053",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-054",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-055",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-056",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-057",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-058",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-059",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-060",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-061",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-062",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-063",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-064",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-065",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-066",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-067",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-068",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-069",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-070",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-071",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-072",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-073",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-074",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-075",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-076",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-077",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-078",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-079",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-080",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-081",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-082",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-083",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-084",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-085",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-086",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-087",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-088",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-089",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        },
+        {
+          "id": "P094-CPNS26-TKP-090",
+          "version": 1,
+          "category": "TKP",
+          "reviewStatus": "NEEDS_ACADEMIC_REVIEW"
+        }
+      ],
+      "publicationStatus": "in_review",
+      "academicApprovalStatus": "NEEDS_ACADEMIC_REVIEW",
+      "isComplete": true,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-05",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Lanjutan",
+      "description": "Slot cetak biru Persiapan CPNS 2027 — menunggu penulisan batch soal unik berikutnya.",
+      "difficultyProfile": "menengah-sulit",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-06",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Numerik Intensif",
+      "description": "Slot cetak biru simulasi penuh dengan penekanan latihan manajemen waktu TIU Numerik.",
+      "difficultyProfile": "sulit",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-07",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Analitis",
+      "description": "Slot cetak biru simulasi penuh dengan penekanan penalaran logis dan pemecahan masalah.",
+      "difficultyProfile": "sulit",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-08",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Tantangan",
+      "description": "Slot cetak biru simulasi penuh tingkat tinggi — belum tersedia sebelum 110 soal unik disetujui.",
+      "difficultyProfile": "sulit",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-09",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Evaluasi",
+      "description": "Slot cetak biru evaluasi menyeluruh pra-ujian — menunggu bank soal unik.",
+      "difficultyProfile": "evaluasi",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "SKD-PKG-10",
+      "version": 1,
+      "series": "SKD-2026-SERIES",
+      "blueprintId": "SKD-2026-V1",
+      "title": "SKD Akhir",
+      "description": "Slot cetak biru simulasi penutup seri — menunggu bank soal unik.",
+      "difficultyProfile": "simulasi-akhir",
+      "entitlement": "premium",
+      "durationMinutes": 100,
+      "blindDisabilityDurationMinutes": 130,
+      "maxScore": 550,
+      "requiredQuota": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45,
+        "total": 110
+      },
+      "actualCounts": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 0,
+        "total": 0
+      },
+      "missingByCategory": {
+        "TWK": 30,
+        "TIU": 35,
+        "TKP": 45
+      },
+      "questionRefs": [],
+      "publicationStatus": "draft_incomplete",
+      "academicApprovalStatus": "AWAITING_CONTENT",
+      "isComplete": false,
+      "isPlayableForLearners": false,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z"
+    }
+  ]
+}

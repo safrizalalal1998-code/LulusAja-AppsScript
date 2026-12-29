@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28",
+  "targetTotalCpns": 440,
+  "disclaimer": "Seluruh soal pada koleksi ini adalah materi latihan orisinal buatan LulusAja, bukan soal bocoran atau naskah resmi pemerintah.",
+  "collections": [
+    {
+      "id": "cpns-2024",
+      "title": "Latihan Pola CPNS 2024",
+      "year": 2024,
+      "description": "Latihan orisinal mengacu pada pola struktur SKD dan ambang batas KepmenPANRB Nomor 321 Tahun 2024 (110 soal, 100 menit).",
+      "reference": {
+        "regulation": "KepmenPANRB Nomor 321 Tahun 2024",
+        "sources": ["bkn.go.id", "menpan.go.id", "jdih.menpan.go.id"],
+        "verified": true,
+        "verifiedAt": "2026-12-28",
+        "notes": "TWK 30 soal (ambang batas 65), TIU 35 soal (80), TKP 45 soal (166); durasi standar 100 menit."
+      },
+      "editorialTarget": { "TWK": 30, "TIU": 35, "TKP": 45, "total": 110 },
+      "status": "active"
+    },
+    {
+      "id": "cpns-2025",
+      "title": "Pengayaan Kompetensi 2025",
+      "year": 2025,
+      "description": "Materi pengayaan penalaran, integritas pelayanan publik, dan literasi digital lintas subtopik SKD untuk menjaga konsistensi belajar.",
+      "reference": {
+        "regulation": "Pengayaan Lintas Kisi-Kisi SKD (non-seleksi baru)",
+        "sources": ["bkn.go.id", "cat.bkn.go.id"],
+        "verified": true,
+        "verifiedAt": "2026-12-28",
+        "notes": "Digunakan sebagai jembatan latihan analitis sebelum memasuki pembaruan kisi-kisi 2026."
+      },
+      "editorialTarget": { "TWK": 30, "TIU": 35, "TKP": 45, "total": 110 },
+      "status": "planned"
+    },
+    {
+      "id": "cpns-2026",
+      "title": "Persiapan CPNS 2026",
+      "year": 2026,
+      "description": "Latihan orisinal selaras pembaruan KepmenPANRB Nomor 674 Tahun 2026, termasuk penguatan penalaran induktif, matriks figural, perbandingan kuantitatif, dan TKP berbasis skenario digital.",
+      "reference": {
+        "regulation": "KepmenPANRB Nomor 674 Tahun 2026",
+        "sources": ["menpan.go.id", "jdih.menpan.go.id", "bkn.go.id"],
+        "verified": true,
+        "verifiedAt": "2026-12-28",
+        "notes": "Ditetapkan 20 November 2026. 110 soal, 100 menit (130 menit disabilitas netra). TWK 30 (min 65), TIU 35 (min 80; penekanan penalaran induktif & matriks), TKP 45 (min 166). Cumlaude/Diaspora >=311 & TIU >=85; Disabilitas/Papua >=286 & TIU >=60. Opsi pemakaian nilai SKD 2024 bila NIK, jenjang pendidikan, dan ambang batas 2026 terpenuhi."
+      },
+      "editorialTarget": { "TWK": 30, "TIU": 35, "TKP": 45, "total": 110 },
+      "status": "active"
+    },
+    {
+      "id": "cpns-2027",
+      "title": "Persiapan dan Prediksi CPNS 2027",
+      "year": 2027,
+      "description": "Koleksi latihan prediktif berorientasi penalaran tingkat tinggi (HOTS), literasi pemerintahan digital, dan adaptabilitas kebijakan publik.",
+      "reference": {
+        "regulation": "Proyeksi Edukasi (regulasi resmi 2027 belum terbit)",
+        "sources": ["menpan.go.id", "bkn.go.id"],
+        "verified": false,
+        "verifiedAt": "2026-12-28",
+        "notes": "Tidak mengklaim regulasi resmi 2027. Diperbarui setelah aturan resmi pemerintah diterbitkan."
+      },
+      "editorialTarget": { "TWK": 30, "TIU": 35, "TKP": 45, "total": 110 },
+      "status": "planned"
+    }
+  ]
+}

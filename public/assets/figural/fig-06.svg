@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" role="img" aria-label="Jaring-jaring kubus dengan label A sampai F">
+  <title>Jaring-jaring Kubus Berlabel A-F</title>
+  <rect x="0" y="0" width="340" height="150" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(86,15)" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">
+    <!-- Top A -->
+    <rect x="42" y="0" width="40" height="40" fill="#102942" rx="4"/><text x="62" y="26" fill="#fff">A</text>
+    <!-- Middle row B C D E -->
+    <rect x="0" y="42" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2" rx="4"/><text x="20" y="68" fill="#102942">B</text>
+    <rect x="42" y="42" width="40" height="40" fill="#087f63" rx="4"/><text x="62" y="68" fill="#fff">C</text>
+    <rect x="84" y="42" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2" rx="4"/><text x="104" y="68" fill="#102942">D</text>
+    <rect x="126" y="42" width="40" height="40" fill="#d4a843" rx="4"/><text x="146" y="68" fill="#102942">E</text>
+    <!-- Bottom F -->
+    <rect x="42" y="84" width="40" height="40" fill="#ffffff" stroke="#102942" stroke-width="2" rx="4"/><text x="62" y="110" fill="#102942">F</text>
+  </g>
+</svg>

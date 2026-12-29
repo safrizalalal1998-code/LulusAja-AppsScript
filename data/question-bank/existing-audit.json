@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "auditDate": "2026-12-28",
+  "summary": {
+    "embeddedAudited": 131,
+    "duplicateIds": 0,
+    "duplicateTexts": 0,
+    "invalidOptions": 0,
+    "invalidTkpWeights": 0,
+    "invalidTwkTiuKeys": 0,
+    "regulatoryVerified": 14,
+    "legacyAnalogyTagged": 4,
+    "shortTkpEnriched": 7
+  },
+  "defaultCollectionBySource": {
+    "seed": "cpns-2024",
+    "diag": "cpns-2024",
+    "skd": "cpns-2024"
+  },
+  "overlays": {
+    "DIAG01_3": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 28I ayat (2)",
+        "verifiedDate": "2026-12-28",
+        "note": "Substansi hak bebas dari perlakuan diskriminatif terverifikasi sesuai naskah UUD 1945."
+      }
+    },
+    "SKD26v1TWK5": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 3 ayat (1)",
+        "verifiedDate": "2026-12-28",
+        "note": "MPR berwenang mengubah dan menetapkan UUD. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK6": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 24C ayat (1)",
+        "verifiedDate": "2026-12-28",
+        "note": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK7": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 24A ayat (1)",
+        "verifiedDate": "2026-12-28",
+        "note": "Mahkamah Agung berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK8": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 23E ayat (1)",
+        "verifiedDate": "2026-12-28",
+        "note": "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK9": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 7",
+        "verifiedDate": "2026-12-28",
+        "note": "Presiden dan Wakil Presiden menjabat 5 tahun dan dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK10": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 1 ayat (1)",
+        "verifiedDate": "2026-12-28",
+        "note": "Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK11": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 1 ayat (2)",
+        "verifiedDate": "2026-12-28",
+        "note": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK12": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 1 ayat (3)",
+        "verifiedDate": "2026-12-28",
+        "note": "Negara Indonesia adalah negara hukum. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK14": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 29 ayat (2)",
+        "verifiedDate": "2026-12-28",
+        "note": "Negara menjamin kemerdekaan tiap-tiap penduduk memeluk agama dan beribadat menurut agamanya dan kepercayaannya. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK15": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "UUD NRI Tahun 1945 Pasal 36",
+        "verifiedDate": "2026-12-28",
+        "note": "Bahasa Negara ialah Bahasa Indonesia. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK16": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "Pembukaan UUD NRI Tahun 1945 Alinea Keempat",
+        "verifiedDate": "2026-12-28",
+        "note": "Memuat tujuan negara dan rumusan dasar negara Pancasila. Terverifikasi."
+      }
+    },
+    "SKD26v1TWK19": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "Kronologi sejarah nasional (28 Okt 1928, 17 Agt 1945, 18 Agt 1945)",
+        "verifiedDate": "2026-12-28",
+        "note": "Urutan Sumpah Pemuda, Proklamasi Kemerdekaan, dan Pengesahan UUD 1945 terverifikasi."
+      }
+    },
+    "SKD26v1TWK20": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "auditStatus": "verified_regulatory",
+      "referenceMeta": {
+        "source": "Sidang PPKI tanggal 18 Agustus 1945",
+        "verifiedDate": "2026-12-28",
+        "note": "PPKI mengesahkan UUD 1945 pada 18 Agustus 1945. Terverifikasi."
+      }
+    },
+    "SKD26v1TIU0": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Verbal — Analogi (Pola 2024)",
+      "auditStatus": "legacy_syllabus_note",
+      "syllabusNote": "Valid untuk latihan pola KepmenPANRB 321/2024. Pada KepmenPANRB 674/2026, porsi verbal menekankan silogisme dan analitis."
+    },
+    "SKD26v1TIU1": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Verbal — Analogi (Pola 2024)",
+      "auditStatus": "legacy_syllabus_note",
+      "syllabusNote": "Valid untuk latihan pola KepmenPANRB 321/2024. Pada KepmenPANRB 674/2026, porsi verbal menekankan silogisme dan analitis."
+    },
+    "SKD26v1TIU2": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Verbal — Analogi (Pola 2024)",
+      "auditStatus": "legacy_syllabus_note",
+      "syllabusNote": "Valid untuk latihan pola KepmenPANRB 321/2024. Pada KepmenPANRB 674/2026, porsi verbal menekankan silogisme dan analitis."
+    },
+    "SKD26v1TIU3": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Verbal — Analogi (Pola 2024)",
+      "auditStatus": "legacy_syllabus_note",
+      "syllabusNote": "Valid untuk latihan pola KepmenPANRB 321/2024. Pada KepmenPANRB 674/2026, porsi verbal menekankan silogisme dan analitis."
+    },
+    "SKD26v1TKP4": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Pelayanan Publik Inklusif",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 menanyakan preferensi komunikasi pemohon tuli dan menyiapkan panduan visual agar layanan benar-benar setara.",
+      "explanationFull": "Dalam standar pelayanan publik inklusif, petugas tidak boleh berasumsi semua penyandang disabilitas tuli menggunakan cara komunikasi yang sama. Menanyakan preferensi komunikasi pemohon dan menyediakan panduan visual (skor 5) menggabungkan penghormatan martabat dengan solusi aksesibel yang praktis. Menyediakan penjelasan tertulis saja (skor 4) baik tetapi belum memverifikasi kebutuhan individu, sedangkan menolak layanan tanpa penerjemah (skor 1) menghambat hak warga atas pelayanan publik.",
+      "explanationBeginner": "Bayangkan kamu melayani warga dengan kebutuhan komunikasi berbeda. Langkah paling adil adalah bertanya dulu cara yang paling nyaman bagi mereka, lalu memberikan panduan visual yang jelas.",
+      "shortcutMethod": "Pilih opsi yang paling menghormati otonomi pemohon sekaligus memberi solusi konkret."
+    },
+    "SKD26v1TKP6": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Profesionalisme — Evaluasi Mutu",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 menggabungkan analisis akar masalah, uji perbaikan, dan pengukuran dampak secara objektif.",
+      "explanationFull": "Ketika indeks kepuasan menurun, tindakan profesional berbasis bukti dimulai dari menganalisis keluhan berulang untuk menemukan akar masalah, menguji perbaikan secara terukur, lalu mengevaluasi dampaknya (skor 5). Mewawancarai sampel pengguna (skor 4) membantu memahami konteks namun belum memuat tahap perbaikan dan pengukuran. Menghilangkan ulasan negatif (skor 1) justru merusak integritas data dan transparansi.",
+      "explanationBeginner": "Jangan hanya menyembunyikan nilai jelek atau mengganti tampilan. Cari tahu dulu mengapa warga mengeluh, perbaiki penyebabnya, lalu cek apakah kepuasan membaik.",
+      "shortcutMethod": "Cari siklus lengkap: diagnosis data → aksi perbaikan → evaluasi hasil."
+    },
+    "SKD26v1TKP7": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Pelayanan Publik & Integritas",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 memadukan kepatuhan terhadap syarat hukum dengan empati melalui alternatif yang sah.",
+      "explanationFull": "Aparatur yang berintegritas tidak melanggar aturan hanya karena rasa iba (skor 1), tetapi juga tidak bersikap kaku tanpa membantu (skor 2). Menjelaskan dasar persyaratan secara santun dan mencari alternatif sah yang meringankan beban perjalanan warga—misalnya pengiriman digital atau layanan daring yang diakui aturan—(skor 5) adalah wujud tertinggi pelayanan publik yang akuntabel sekaligus humanis.",
+      "explanationBeginner": "Aturan tetap harus ditaati, tetapi petugas tetap bisa ramah dan mencarikan cara resmi yang memudahkan warga agar tidak bolak-balik jauh.",
+      "shortcutMethod": "Seimbangkan dua nilai kunci: patuh aturan + solutif bagi warga."
+    },
+    "SKD26v1TKP16": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Sosial Budaya — Inklusi Partisipasi",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 merancang mekanisme giliran bicara dan kanal tertulis agar seluruh suara warga terwakili.",
+      "explanationFull": "Dalam rapat masyarakat yang beragam, dominasi suara mayoritas sering menghambat kelompok minoritas untuk menyampaikan aspirasi. Mengatur giliran bicara sekaligus membuka saluran masukan tertulis (skor 5) menciptakan keadilan prosedural dan rasa aman bagi semua pihak. Mengundang perwakilan secara lisan (skor 4) positif namun belum menyediakan opsi tertulis bagi peserta yang enggan berbicara di forum terbuka.",
+      "explanationBeginner": "Sebagai pemimpin rapat, pastikan semua peserta punya kesempatan yang sama untuk didengar—baik secara lisan dengan bergiliran maupun lewat catatan tertulis.",
+      "shortcutMethod": "Pilih mekanisme struktural yang menjamin keadilan bagi semua kelompok."
+    },
+    "SKD26v1TKP21": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Pelayanan Publik — Aksesibilitas",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 melibatkan langsung pengguna kursi roda untuk menguji akses dan memprioritaskan perbaikan nyata.",
+      "explanationFull": "Prinsip desain inklusif menekankan keterlibatan langsung pengguna terdampak karena hambatan fisik sering luput dari sudut pandang perancang. Melibatkan pengguna kursi roda menguji akses lalu memprioritaskan perbaikan jalur (skor 5) menghasilkan perubahan efektif dan tepat sasaran. Mengajukan pemeriksaan aksesibilitas (skor 4) merupakan langkah baik tetapi kurang komprehensif dibanding uji langsung bersama pengguna.",
+      "explanationBeginner": "Cara terbaik memastikan jalur aman bagi pengguna kursi roda adalah mengajak mereka mencoba langsung, lalu segera memperbaiki bagian yang sulit dilalui.",
+      "shortcutMethod": "Utamakan opsi yang melibatkan pengguna terdampak dan berorientasi perbaikan nyata."
+    },
+    "SKD26v1TKP22": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "Sosial Budaya — Komunikasi Lintas Gaya",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 memfasilitasi klarifikasi dua arah dan menyepakati pola komunikasi bersama yang saling menghormati.",
+      "explanationFull": "Salah paham akibat perbedaan latar budaya atau gaya komunikasi paling efektif diselesaikan dengan dialog dua arah yang setara. Memfasilitasi klarifikasi makna bersama dan menyepakati cara komunikasi yang jelas (skor 5) membangun saling pengertian jangka panjang dan mencegah konflik berulang. Mendengarkan secara terpisah (skor 4) membantu meredakan ketegangan awal tetapi belum menyatukan kesepakatan kerja sama.",
+      "explanationBeginner": "Jika dua orang salah paham karena kebiasaan bicara berbeda, ajak keduanya duduk bersama untuk menyamakan maksud dan membuat aturan komunikasi yang nyaman bagi semua.",
+      "shortcutMethod": "Pilih dialog dua arah yang menghasilkan kesepakatan setara."
+    },
+    "SKD26v1TKP28": {
+      "version": 2,
+      "collection": "cpns-2024",
+      "subcategory": "TIK — Adopsi Sistem & Kolaborasi",
+      "auditStatus": "enriched",
+      "explanationShort": "Skor 5 merancang latihan praktik berbasis tugas nyata disertai evaluasi hambatan pengguna.",
+      "explanationFull": "Adopsi sistem layanan digital baru jarang berhasil bila hanya mengandalkan pengiriman buku panduan (skor 3) atau menunggu staf belajar sendiri (skor 2). Menyusun latihan berbasis tugas nyata dan mengevaluasi hambatan penggunaan (skor 5) mempercepat penguasaan keterampilan sekaligus mengungkap kelemahan sistem lebih dini. Demonstrasi dan tanya jawab (skor 4) bermanfaat untuk pengenalan awal, namun belum menjamin praktik mandiri.",
+      "explanationBeginner": "Belajar aplikasi baru paling cepat dilakukan dengan praktik langsung sesuai pekerjaan sehari-hari, lalu mengecek bagian mana yang masih membingungkan.",
+      "shortcutMethod": "Pilih pembelajaran aktif: praktik langsung + evaluasi hambatan."
+    }
+  }
+}

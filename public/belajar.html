@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Belajar &amp; Materi — LulusAja</title>
+  <meta name="description" content="Pusat materi belajar LulusAja: materi dasar, lanjutan, rangkuman, rumus cepat, tips strategi, kartu hafalan, materi tersimpan, dan catatan pribadi.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="pb-24 lg:pb-10">
+  <div id="laAppShell" class="la-shell">
+    <aside id="laSidebar" class="la-sidebar" aria-label="Menu Samping Utama"></aside>
+    <div class="min-w-0 flex flex-col">
+      <header id="laTopbar" class="la-topbar"></header>
+      <main class="max-w-6xl w-full mx-auto px-4 md:px-6 py-5 grid gap-4">
+        <section class="la-card p-5 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h1 class="text-xl md:text-2xl font-extrabold m-0">Pusat Belajar</h1>
+            <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Pelajari konsep, rumus cepat, dan kartu hafalan sebelum memulai latihan soal.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="belProgSwitch" class="la-btn la-btn-sm" aria-label="Pilih Program">
+              <option value="cpns">CPNS</option>
+              <option value="pppk">PPPK</option>
+              <option value="school">Sekolah</option>
+            </select>
+            <span id="belStatsBadge" class="la-tag" style="background:var(--em-soft);color:var(--em)">0 selesai</span>
+          </div>
+        </section>
+
+        <!-- Search & Category Filter -->
+        <section class="la-card p-4 grid gap-3">
+          <div class="flex flex-wrap gap-2">
+            <input id="belSearch" type="search" class="la-input flex-1 min-w-[200px]" placeholder="Cari materi, rumus, atau topik…" aria-label="Cari materi">
+            <select id="belCategory" class="la-btn la-btn-sm" aria-label="Filter Kategori">
+              <option value="">Semua Kategori</option>
+            </select>
+          </div>
+          <div id="belTabs" class="flex flex-wrap gap-1.5" role="tablist" aria-label="Jenis Materi"></div>
+        </section>
+
+        <div id="belAlert" hidden class="la-card p-3 text-xs font-semibold"></div>
+
+        <!-- Material Reader View -->
+        <section id="belReader" hidden class="la-card p-5 md:p-6 grid gap-4"></section>
+
+        <!-- Materials Grid -->
+        <section id="belList" class="grid md:grid-cols-2 gap-3"></section>
+      </main>
+    </div>
+  </div>
+  <nav id="laBottomNav" class="la-bottom-nav" aria-label="Navigasi Bawah"></nav>
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script defer src="/assets/js/app-nav.js"></script>
+  <script defer src="/assets/js/belajar-app.js"></script>
+</body>
+</html>

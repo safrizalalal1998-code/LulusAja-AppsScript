@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128" role="img" aria-label="Deret segitiga berputar berlawanan arah jarum jam dengan pola warna bergantian">
+  <title>Rotasi Segitiga Berlawanan Arah</title>
+  <rect x="0" y="0" width="360" height="128" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(18,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><polygon points="36,14 56,52 16,52" fill="#102942"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">1</text></g>
+  <g transform="translate(102,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><polygon points="14,36 52,16 52,56" fill="none" stroke="#102942" stroke-width="3"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">2</text></g>
+  <g transform="translate(186,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><polygon points="36,58 16,20 56,20" fill="#087f63"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">3</text></g>
+  <g transform="translate(270,18)"><rect width="72" height="72" rx="9" fill="#effbf6" stroke="#087f63" stroke-width="2" stroke-dasharray="5,4"/><text x="36" y="45" font-family="sans-serif" font-size="26" font-weight="800" text-anchor="middle" fill="#087f63">?</text><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">4</text></g>
+</svg>

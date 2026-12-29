@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Belajar PPPK — LulusAja</title>
+  <meta name="description" content="Ruang belajar khusus PPPK Guru, Teknis, dan Kesehatan dengan simulasi CAT, latihan terarah, dan pembahasan bertingkat.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg:#f5f8fb; --card:#ffffff; --ink:#102942; --muted:#4f6477; --line:#d8e3ea; --em:#087f63; --em-soft:#e8f5ef; --gold:#d4a843; --gold-soft:#fff8e6; --navy:#102942; --fs:16px; }
+    body.dark { --bg:#0b1724; --card:#122436; --ink:#f1f5f9; --muted:#a6bdd1; --line:#233c54; --em-soft:#10382e; --gold-soft:#2b2310; }
+    body.text-lg-mode { --fs:18px; }
+    html, body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; font-size:var(--fs); background:var(--bg); color:var(--ink); overflow-x:clip; margin:0; }
+    [hidden] { display: none !important; }
+    .p-card { background:var(--card); border:1px solid var(--line); border-radius:16px; min-width:0; }
+    .p-btn { min-height:44px; padding:8px 14px; border-radius:12px; font-size:13.5px; font-weight:700; cursor:pointer; border:1px solid var(--line); background:var(--card); color:var(--ink); text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; transition:filter .15s, border-color .15s, background .15s; }
+    .p-btn:hover:not(:disabled) { border-color:var(--em); }
+    .p-btn-primary { background:var(--em); color:#fff; border-color:var(--em); }
+    .p-btn-navy { background:var(--navy); color:#fff; border-color:var(--navy); }
+    .p-btn-gold { background:var(--gold-soft); color:#7a5400; border-color:var(--gold); }
+    body.dark .p-btn-gold { color:#ffda8b; }
+    .p-btn:disabled { opacity:.5; cursor:not-allowed; }
+    .p-btn:focus-visible, button:focus-visible, a:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible { outline:2px solid var(--em); outline-offset:2px; }
+    .p-track-card { background:var(--card); border:1.5px solid var(--line); border-radius:18px; padding:22px; display:flex; flex-direction:column; gap:12px; text-align:left; cursor:pointer; transition:border-color .15s, transform .15s, box-shadow .15s; }
+    .p-track-card:hover { border-color:var(--em); transform:translateY(-2px); box-shadow:0 12px 28px rgba(16,41,66,.08); }
+    .p-track-card.selected { border-color:var(--em); background:var(--em-soft); }
+    .p-occ-btn { min-height:44px; padding:8px 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:13px; font-weight:700; cursor:pointer; text-align:left; display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; }
+    .p-occ-btn:hover:not(:disabled) { border-color:var(--em); background:var(--em-soft); }
+    .p-occ-btn.selected { border-color:var(--em); background:var(--em); color:#fff; }
+    .p-occ-btn:disabled { opacity:.58; cursor:not-allowed; }
+    .p-opt { width:100%; text-align:left; padding:12px 14px; border-radius:12px; border:1.5px solid var(--line); background:var(--card); color:var(--ink); font-size:14px; line-height:1.45; cursor:pointer; display:flex; gap:10px; align-items:flex-start; min-height:48px; }
+    .p-opt.selected { border-color:var(--em); background:var(--em-soft); }
+    .p-opt.best { border-color:#087f63; background:#e8f5ef; color:#065f46; }
+    .p-opt.wrong { border-color:#b42318; background:#fef3f2; color:#7a271a; }
+    .p-input { width:100%; min-height:42px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:13.5px; }
+    .p-badge { display:inline-flex; align-items:center; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:700; white-space:nowrap; }
+    .p-nav-link { font-size:13.5px; font-weight:700; color:var(--muted); background:none; border:0; cursor:pointer; padding:6px 8px; border-radius:8px; min-height:38px; }
+    .p-nav-link.active { color:var(--em); background:var(--em-soft); }
+    dialog::backdrop { background:rgba(16,41,66,.55); }
+    dialog { border:1px solid var(--line); border-radius:16px; background:var(--card); color:var(--ink); max-width:520px; width:calc(100% - 24px); padding:20px; }
+    .p-bar-bg { height:8px; border-radius:99px; background:var(--line); overflow:hidden; }
+    .p-bar-fill { height:100%; border-radius:99px; background:var(--em); transition:width .25s ease; }
+  </style>
+</head>
+<body class="min-h-screen pb-14">
+  <header class="sticky top-0 z-30 border-b px-3 sm:px-6 py-2.5" style="background:var(--card);border-color:var(--line)">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <a href="/" class="shrink-0 flex items-center gap-2 no-underline">
+          <img id="pppkLogo" src="/assets/logos/lulusaja-logo.svg" alt="LulusAja" class="h-7 sm:h-8">
+        </a>
+        <span class="p-badge shrink-0" style="background:#102942;color:#ffda8b">PPPK</span>
+        <nav aria-label="Navigasi PPPK" class="hidden md:flex items-center gap-1 ml-1">
+          <a href="/dashboard?program=pppk" class="p-nav-link no-underline inline-flex items-center">Dashboard Utama</a>
+          <button type="button" class="p-nav-link" data-pppk-view="dashboard">Ringkasan PPPK</button>
+          <button type="button" class="p-nav-link" data-pppk-view="practice">Sesi Latihan</button>
+          <button type="button" class="p-nav-link" data-pppk-view="onboarding">Ganti Bidang</button>
+          <a href="/hasil?program=pppk" class="p-nav-link no-underline inline-flex items-center">Hasil &amp; PDF</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="pppkTextBtn" type="button" class="p-btn min-h-[38px] px-2.5 text-xs" aria-label="Ubah ukuran teks">A+</button>
+        <button id="pppkThemeBtn" type="button" class="p-btn min-h-[38px] px-2.5 text-xs" aria-label="Ganti tema">Tema</button>
+      </div>
+    </div>
+    <nav aria-label="Navigasi PPPK Mobile" class="flex md:hidden items-center gap-1 mt-2 overflow-x-auto pb-0.5">
+      <a href="/dashboard?program=pppk" class="p-nav-link text-xs whitespace-nowrap no-underline inline-flex items-center">Dashboard</a>
+      <button type="button" class="p-nav-link text-xs whitespace-nowrap" data-pppk-view="dashboard">PPPK</button>
+      <button type="button" class="p-nav-link text-xs whitespace-nowrap" data-pppk-view="practice">Latihan</button>
+      <button type="button" class="p-nav-link text-xs whitespace-nowrap" data-pppk-view="onboarding">Ganti Bidang</button>
+      <a href="/hasil?program=pppk" class="p-nav-link text-xs whitespace-nowrap no-underline inline-flex items-center">Hasil</a>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-5 grid gap-4">
+    <div id="pppkAlert" hidden role="status" class="p-card p-3 text-sm font-semibold"></div>
+
+    <!-- ONBOARDING VIEW -->
+    <section id="pppkOnboarding" hidden class="grid gap-5">
+      <div class="p-card p-5 sm:p-7">
+        <div class="flex items-start gap-3">
+          <img src="/assets/logos/icon-pppk.svg" alt="Ikon PPPK" class="w-11 h-11 shrink-0 object-contain">
+          <div class="min-w-0">
+            <p class="text-[11px] font-extrabold uppercase tracking-wider m-0" style="color:var(--em)">Ruang Belajar Khusus PPPK</p>
+            <h1 class="text-xl sm:text-2xl font-extrabold m-0 mt-0.5">Pilih Jalur Seleksi PPPK Kamu</h1>
+            <p class="text-xs sm:text-sm m-0 mt-1" style="color:var(--muted)">Materi orisinal terstruktur berdasarkan kerangka resmi <strong>KepmenPANRB 347, 348, 349 Tahun 2024</strong> dan <strong>15/2025</strong>. Pilihanmu disimpan otomatis agar kunjungan berikutnya langsung masuk ke dashboard.</p>
+          </div>
+        </div>
+
+        <div id="pppkTrackGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5"></div>
+
+        <div id="pppkOccPanel" hidden class="mt-6 pt-5 border-t" style="border-color:var(--line)">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 id="pppkOccHeading" class="text-base font-extrabold m-0">Pilih Spesialisasi / Jabatan</h2>
+              <p class="text-xs m-0 mt-0.5" style="color:var(--muted)">Hanya bidang bertanda <em>Siap Digunakan</em> yang memiliki soal tervalidasi saat ini.</p>
+            </div>
+          </div>
+          <div id="pppkOccGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+            <p id="pppkOccNote" class="text-xs m-0" style="color:var(--muted)"></p>
+            <button id="pppkSaveOnboarding" type="button" class="p-btn p-btn-primary px-6" disabled>Masuk ke Dashboard PPPK →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-card p-4 sm:p-5 text-xs sm:text-sm" style="color:var(--muted)">
+        <strong style="color:var(--ink)">Catatan Regulasi &amp; Penilaian Historis CAT PPPK 2024:</strong>
+        145 soal · 130 menit (165 menit disabilitas netra) · sistem peringkat terbaik (skor maks. 670): Teknis 90 soal (benar 5 / salah 0), Manajerial 25 soal (bobot 1–4), Sosial Kultural 20 soal (bobot 1–4), Wawancara 10 soal (bobot 1–4). Koleksi 2026–2027 bersifat latihan prediktif dan akan disesuaikan apabila aturan resmi baru diterbitkan.
+      </div>
+    </section>
+
+    <!-- DASHBOARD VIEW -->
+    <section id="pppkDashboard" hidden class="grid gap-4">
+      <div class="p-card p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4" style="background:linear-gradient(135deg,#102942,#0a4845);color:#fff;border-color:#102942">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="dashTrackBadge" class="p-badge" style="background:rgba(255,218,139,.18);color:#ffda8b;border:1px solid rgba(255,218,139,.4)">PPPK</span>
+            <span id="dashRegBadge" class="p-badge" style="background:rgba(255,255,255,.12);color:#e2f3ee">KepmenPANRB 2024</span>
+          </div>
+          <h1 id="dashHeading" class="text-xl sm:text-2xl font-extrabold m-0">Dashboard PPPK</h1>
+          <p id="dashSubtitle" class="text-xs sm:text-sm m-0 mt-1" style="color:#d0eae2">Lanjutkan latihan harian terarah sesuai bidang pilihanmu.</p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <button type="button" class="p-btn p-btn-primary" data-quick-mode="latihan">Lanjutkan Latihan →</button>
+          <button type="button" class="p-btn" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)" data-pppk-view="onboarding">Ganti Bidang</button>
+        </div>
+      </div>
+
+      <!-- Recommendation + Daily Goal -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="p-card p-4 sm:p-5 lg:col-span-2 flex flex-col justify-between gap-3">
+          <div>
+            <p class="text-[11px] font-extrabold uppercase tracking-wider m-0" style="color:var(--em)">Rekomendasi Belajar Cerdas</p>
+            <p id="dashRecText" class="text-sm sm:text-base font-semibold m-0 mt-1.5">Memuat analisis belajar…</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="dashRecBtn" type="button" class="p-btn p-btn-primary text-xs sm:text-sm">Mulai Rekomendasi</button>
+            <span id="dashDueBadge" class="p-badge" style="background:var(--gold-soft);color:#7a5400">Ulasan H+1/H+3/H+7/H+14: 0</span>
+          </div>
+        </div>
+        <div class="p-card p-4 sm:p-5 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-[11px] font-extrabold uppercase tracking-wider m-0" style="color:var(--muted)">Target Harian</p>
+              <span id="dashGoalStatus" class="text-xs font-extrabold" style="color:var(--em)">0 / 10 soal</span>
+            </div>
+            <div class="p-bar-bg mt-2"><div id="dashGoalBar" class="p-bar-fill" style="width:0%"></div></div>
+            <p class="text-xs m-0 mt-2" style="color:var(--muted)">Streak aktif: <strong id="dashStreak">0 hari</strong> · Akurasi: <strong id="dashAcc">—</strong></p>
+          </div>
+          <label class="flex items-center justify-between gap-2 text-xs font-bold">
+            Ubah target:
+            <select id="dashGoalSelect" class="p-input w-24 min-h-[36px] py-1 text-xs">
+              <option value="5">5 / hari</option>
+              <option value="10">10 / hari</option>
+              <option value="15">15 / hari</option>
+              <option value="20">20 / hari</option>
+              <option value="30">30 / hari</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- 4 Study Modes -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <button type="button" class="p-card p-4 text-left cursor-pointer hover:border-[#087f63]" data-quick-mode="belajar">
+          <span class="p-badge" style="background:var(--em-soft);color:var(--em)">Terpandu</span>
+          <h2 class="text-base font-extrabold m-0 mt-2">Mode Belajar</h2>
+          <p class="text-xs m-0 mt-1" style="color:var(--muted)">Kerjakan satu per satu dengan 6 bagian pembahasan lengkap &amp; versi pemula.</p>
+        </button>
+        <button type="button" class="p-card p-4 text-left cursor-pointer hover:border-[#087f63]" data-quick-mode="latihan">
+          <span class="p-badge" style="background:#eff6ff;color:#1d4ed8">Adaptif</span>
+          <h2 class="text-base font-extrabold m-0 mt-2">Mode Latihan</h2>
+          <p class="text-xs m-0 mt-1" style="color:var(--muted)">Filter kompetensi, tingkat kesulitan, soal belum dikerjakan, atau khusus bidangmu.</p>
+        </button>
+        <button type="button" class="p-card p-4 text-left cursor-pointer hover:border-[#087f63]" data-quick-mode="cat">
+          <span class="p-badge" style="background:var(--gold-soft);color:#7a5400">Berwaktu</span>
+          <h2 class="text-base font-extrabold m-0 mt-2">Mode Simulasi CAT</h2>
+          <p class="text-xs m-0 mt-1" style="color:var(--muted)">Hitung mundur otomatis &amp; kirim otomatis saat waktu habis sesuai bobot 2024.</p>
+        </button>
+        <button type="button" class="p-card p-4 text-left cursor-pointer hover:border-[#087f63]" data-quick-mode="ulang">
+          <span class="p-badge" style="background:#fef3f2;color:#b42318">Fokus Lemah</span>
+          <h2 class="text-base font-extrabold m-0 mt-2">Mode Ulang Kesalahan</h2>
+          <p class="text-xs m-0 mt-1" style="color:var(--muted)">Tuntaskan kembali soal yang sebelumnya belum mencapai skor maksimal.</p>
+        </button>
+      </div>
+
+      <!-- Custom Filter Bar -->
+      <div class="p-card p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h2 class="text-base font-extrabold m-0">Filter Latihan Kustom</h2>
+          <span id="dashPoolInfo" class="text-xs font-semibold" style="color:var(--muted)">—</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+          <label class="grid gap-1 text-xs font-bold">Kompetensi
+            <select id="fltCategory" class="p-input text-xs">
+              <option value="">Semua Kompetensi</option>
+              <option value="Teknis">Teknis Bidang (5/0)</option>
+              <option value="Manajerial">Manajerial (1–4)</option>
+              <option value="Sosial Kultural">Sosial Kultural (1–4)</option>
+              <option value="Wawancara">Wawancara (1–4)</option>
+            </select>
+          </label>
+          <label class="grid gap-1 text-xs font-bold">Jabatan
+            <select id="fltScope" class="p-input text-xs">
+              <option value="all_track">Semua Track + Umum</option>
+              <option value="occupation">Khusus Jabatan + Umum</option>
+            </select>
+          </label>
+          <label class="grid gap-1 text-xs font-bold">Kesulitan
+            <select id="fltDifficulty" class="p-input text-xs">
+              <option value="">Semua Level</option>
+              <option value="mudah">Mudah</option>
+              <option value="sedang">Sedang</option>
+              <option value="sulit">Sulit</option>
+            </select>
+          </label>
+          <label class="grid gap-1 text-xs font-bold">Cakupan
+            <select id="fltType" class="p-input text-xs">
+              <option value="all">Semua Soal</option>
+              <option value="unattempted">Belum Dikerjakan</option>
+              <option value="incorrect">Pernah Salah</option>
+            </select>
+          </label>
+          <label class="grid gap-1 text-xs font-bold">Jumlah Soal
+            <select id="fltCount" class="p-input text-xs"></select>
+          </label>
+          <div class="flex items-end col-span-2 sm:col-span-1">
+            <button id="fltStartBtn" type="button" class="p-btn p-btn-navy w-full text-xs sm:text-sm">Mulai Sesi</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mastery, Study Plan, Recent Mistakes, History -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="p-card p-4 sm:p-5 grid gap-3">
+          <h2 class="text-base font-extrabold m-0">Penguasaan Kompetensi</h2>
+          <div id="dashMasteryList" class="grid gap-2.5 text-xs"></div>
+        </div>
+        <div class="p-card p-4 sm:p-5 grid gap-3">
+          <h2 class="text-base font-extrabold m-0">Rencana Belajar Personal &amp; Ulasan WIB</h2>
+          <div id="dashPlanList" class="grid gap-2 text-xs"></div>
+          <p class="text-[11px] m-0" style="color:var(--muted)">Siklus pengulangan terjadwal: <strong>H+1 → H+3 → H+7 → H+14</strong> (Asia/Jakarta WIB). Kesalahan otomatis mengulang siklus ke H+1.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="p-card p-4 sm:p-5 grid gap-3">
+          <h2 class="text-base font-extrabold m-0">Kesalahan Terbaru</h2>
+          <div id="dashMistakesList" class="grid gap-2 text-xs"></div>
+        </div>
+        <div class="p-card p-4 sm:p-5 grid gap-3">
+          <h2 class="text-base font-extrabold m-0">Riwayat Latihan &amp; Simulasi</h2>
+          <div id="dashHistoryList" class="grid gap-2 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE / CAT VIEW -->
+    <section id="pppkPractice" hidden class="grid gap-4">
+      <div class="p-card p-3 sm:p-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2 min-w-0">
+          <button type="button" class="p-btn min-h-[38px] px-3 text-xs" data-pppk-view="dashboard">← Dashboard</button>
+          <span id="pracModeBadge" class="p-badge" style="background:var(--em-soft);color:var(--em)">Mode Latihan</span>
+          <span id="pracProgressText" class="text-xs font-bold" style="color:var(--muted)">Soal 1 / 1</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="pracTimer" hidden class="p-badge text-xs font-extrabold" style="background:#fef3f2;color:#b42318">00:00</span>
+          <button id="pracFinishCatBtn" hidden type="button" class="p-btn p-btn-navy min-h-[38px] px-3 text-xs">Kumpulkan CAT</button>
+        </div>
+      </div>
+
+      <div id="pracStage" class="grid gap-4"></div>
+
+      <div id="pracNavCard" hidden class="p-card p-4">
+        <p class="text-xs font-bold m-0 mb-2" style="color:var(--muted)">Navigasi Soal</p>
+        <div id="pracNavGrid" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <section id="pracSimilarBox" hidden class="p-card p-4 sm:p-5">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <h2 class="text-base font-extrabold m-0">Latihan Soal Serupa</h2>
+          <button id="pracCloseSimilar" type="button" class="p-btn min-h-[34px] px-2.5 text-xs">Tutup</button>
+        </div>
+        <div id="pracSimilarList" class="grid gap-2"></div>
+      </section>
+    </section>
+
+    <footer class="text-center text-[11px] sm:text-xs pt-2" style="color:var(--muted)">
+      <p id="pppkFooterDisclaimer" class="m-0">Seluruh soal dan simulasi PPPK di LulusAja adalah materi latihan orisinal untuk pembelajaran mandiri, bukan soal bocoran atau naskah resmi BKN/KemenPANRB.</p>
+    </footer>
+  </main>
+
+  <dialog id="pppkReportDialog" aria-labelledby="pppkReportTitle">
+    <form id="pppkReportForm" class="grid gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <h2 id="pppkReportTitle" class="text-base font-extrabold m-0">Laporkan Kesalahan Soal PPPK</h2>
+        <button id="pppkReportCancel" type="button" class="p-btn min-h-[36px] px-3 text-xs">Tutup</button>
+      </div>
+      <p id="pppkReportQid" class="text-xs font-semibold m-0" style="color:var(--muted)"></p>
+      <label class="grid gap-1 text-xs font-bold">Jenis Kendala
+        <select id="pppkReportReason" class="p-input" required>
+          <option value="Kunci atau bobot nilai perlu dicek">Kunci atau bobot nilai perlu dicek</option>
+          <option value="Pembahasan kurang jelas">Pembahasan kurang jelas</option>
+          <option value="Salah ketik / redaksi ambigu">Salah ketik / redaksi ambigu</option>
+          <option value="Rujukan regulasi berubah">Rujukan regulasi berubah</option>
+          <option value="Catatan keselamatan/substansi klinis">Catatan keselamatan/substansi klinis</option>
+        </select>
+      </label>
+      <label class="grid gap-1 text-xs font-bold">Detail Tambahan (opsional)
+        <textarea id="pppkReportDetails" class="p-input min-h-[84px]" maxlength="700" placeholder="Jelaskan bagian yang perlu diperiksa tim redaksi…"></textarea>
+      </label>
+      <button type="submit" class="p-btn p-btn-primary">Kirim Laporan</button>
+    </form>
+  </dialog>
+
+  <dialog id="pppkLeaveCatDialog" aria-labelledby="pppkLeaveTitle">
+    <div class="grid gap-3">
+      <h2 id="pppkLeaveTitle" class="text-base font-extrabold m-0">Tinggalkan Simulasi CAT?</h2>
+      <p class="text-sm m-0" style="color:var(--muted)">Simulasi CAT PPPK sedang berjalan. Jika keluar sekarang, jawaban belum terkumpul tidak akan dinilai.</p>
+      <div class="flex flex-wrap gap-2 justify-end">
+        <button id="pppkLeaveCancel" type="button" class="p-btn">Lanjutkan Ujian</button>
+        <button id="pppkLeaveConfirm" type="button" class="p-btn p-btn-navy">Ya, Keluar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script defer src="/assets/js/pppk-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" role="img" aria-label="Pencerminan horizontal huruf geometris L dengan garis cermin vertikal di tengah">
+  <title>Pencerminan Horizontal Bentuk Asimetris</title>
+  <rect x="0" y="0" width="360" height="140" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(38,24)">
+    <rect width="108" height="84" rx="10" fill="#ffffff" stroke="#102942" stroke-width="2"/>
+    <polygon points="24,18 40,18 40,56 76,56 76,70 24,70" fill="#102942"/>
+    <circle cx="68" cy="28" r="8" fill="#087f63"/>
+    <rect x="82" y="18" width="12" height="24" fill="#d4a843"/>
+    <text x="54" y="102" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">Asli</text>
+  </g>
+  <line x1="180" y1="16" x2="180" y2="118" stroke="#087f63" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="180" y="132" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#087f63">CERMIN</text>
+  <g transform="translate(214,24)">
+    <rect width="108" height="84" rx="10" fill="#effbf6" stroke="#087f63" stroke-width="2" stroke-dasharray="6,4"/>
+    <text x="54" y="52" font-family="sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#087f63">?</text>
+    <text x="54" y="102" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">Bayangan</text>
+  </g>
+</svg>

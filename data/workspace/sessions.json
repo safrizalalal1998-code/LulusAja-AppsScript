@@ -1,0 +1,35 @@
+[
+  {
+    "id": "EXM-1798532614689-b52ee8",
+    "ownerUid": "anon_la_31zfpj5ba4my8ft8ck",
+    "program": "cpns",
+    "type": "exam",
+    "mode": "simulasi",
+    "examType": "mini",
+    "title": "Mini Tryout SKD",
+    "category": "",
+    "difficulty": "",
+    "questionIds": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "DIAG01_0",
+      "DIAG01_1",
+      "DIAG01_2",
+      "DIAG01_3"
+    ],
+    "answers": {},
+    "flaggedIds": [],
+    "currentIndex": 0,
+    "startedAt": "2026-12-29T08:23:34.689Z",
+    "startedAtMs": 1798532614689,
+    "durationLimitSec": 600,
+    "deadlineAt": 1798533214689,
+    "status": "in_progress",
+    "attemptId": "",
+    "updatedAt": "2026-12-29T08:23:34.689Z"
+  }
+]

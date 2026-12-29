@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128" role="img" aria-label="Analogi pasangan bangun dengan rotasi seratus delapan puluh derajat">
+  <title>Analogi Rotasi 180 Derajat</title>
+  <rect x="0" y="0" width="360" height="128" rx="12" fill="#f8fafc" stroke="#dbe6ec" stroke-width="2"/>
+  <g transform="translate(18,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><path d="M22,52 L22,20 L52,20" fill="none" stroke="#102942" stroke-width="4"/><circle cx="48" cy="48" r="6" fill="#087f63"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">A</text></g>
+  <g transform="translate(100,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><path d="M50,20 L50,52 L20,52" fill="none" stroke="#102942" stroke-width="4"/><circle cx="24" cy="24" r="6" fill="#087f63"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">B</text></g>
+<text x="180" y="60" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle" fill="#4f6477">:</text>
+  <g transform="translate(190,18)"><rect width="72" height="72" rx="9" fill="#fff" stroke="#102942" stroke-width="2"/><polygon points="36,16 54,50 18,50" fill="none" stroke="#102942" stroke-width="2.5"/><circle cx="36" cy="40" r="4.5" fill="#d4a843"/><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">C</text></g>
+  <g transform="translate(272,18)"><rect width="72" height="72" rx="9" fill="#effbf6" stroke="#087f63" stroke-width="2" stroke-dasharray="5,4"/><text x="36" y="45" font-family="sans-serif" font-size="26" font-weight="800" text-anchor="middle" fill="#087f63">?</text><text x="36" y="88" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#4f6477">D</text></g>
+</svg>

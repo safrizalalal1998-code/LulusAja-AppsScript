@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akun &amp; Pengaturan — LulusAja</title>
+  <meta name="description" content="Kelola profil, paket dan langganan Premium, riwayat transaksi, pengaturan program belajar, keamanan akun, dan pusat bantuan LulusAja.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="pb-24 lg:pb-10">
+  <div id="laAppShell" class="la-shell">
+    <aside id="laSidebar" class="la-sidebar" aria-label="Menu Samping Utama"></aside>
+    <div class="min-w-0 flex flex-col">
+      <header id="laTopbar" class="la-topbar"></header>
+      <main class="max-w-5xl w-full mx-auto px-4 md:px-6 py-5 grid gap-4">
+        <section class="la-card p-5">
+          <h1 class="text-xl md:text-2xl font-extrabold m-0">Akun &amp; Pengaturan</h1>
+          <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Perubahan program belajar tidak akan menghapus riwayat latihan maupun hasil ujianmu.</p>
+          <div id="akTabs" class="flex gap-1.5 overflow-x-auto pt-4"></div>
+        </section>
+
+        <div id="akAlert" hidden class="la-card p-3 text-xs font-semibold"></div>
+        <section id="akBody" class="la-card p-5 md:p-6"></section>
+      </main>
+    </div>
+  </div>
+  <nav id="laBottomNav" class="la-bottom-nav" aria-label="Navigasi Bawah"></nav>
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script defer src="/assets/js/qris-modal.js"></script>
+  <script defer src="/assets/js/app-nav.js"></script>
+  <script defer src="/assets/js/akun-app.js"></script>
+</body>
+</html>

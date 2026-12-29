@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Ujian &amp; Simulasi CAT — LulusAja</title>
+  <meta name="description" content="Ruang ujian fokus LulusAja: simulasi CAT, tryout mandiri, mini tryout, tes diagnostik, timer server, autosave, dan pemulihan saat muat ulang.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="pb-24 lg:pb-10">
+  <div id="laAppShell" class="la-shell">
+    <aside id="laSidebar" class="la-sidebar" aria-label="Menu Samping Utama"></aside>
+    <div class="min-w-0 flex flex-col">
+      <header id="laTopbar" class="la-topbar"></header>
+      <main class="max-w-6xl w-full min-w-0 mx-auto px-4 md:px-6 py-5 flex flex-col gap-4 box-border">
+        <div id="ujAlert" hidden class="la-card p-3 text-xs font-semibold"></div>
+
+        <!-- Lobby View -->
+        <section id="ujLobby" class="grid gap-4 min-w-0 w-full max-w-full">
+          <div class="la-card p-4 md:p-5 flex flex-wrap items-center justify-between gap-3 min-w-0 max-w-full">
+            <div class="min-w-0 flex-1">
+              <h1 class="text-xl md:text-2xl font-extrabold m-0">Ruang Ujian</h1>
+              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Navigasi otomatis disembunyikan selama ujian agar kamu tetap fokus. Jawaban tersimpan otomatis di server.</p>
+            </div>
+            <select id="ujProgSwitch" class="la-btn la-btn-sm shrink-0" aria-label="Pilih Program">
+              <option value="cpns">CPNS</option>
+              <option value="pppk">PPPK</option>
+              <option value="school">Sekolah</option>
+            </select>
+          </div>
+
+          <div id="ujTabs" class="flex gap-1.5 overflow-x-auto pb-1 min-w-0 w-full max-w-full"></div>
+          <div id="ujReadiness" hidden class="la-card p-4 md:p-5 grid gap-3 min-w-0 max-w-full"></div>
+          <div id="ujActiveBanner" hidden class="la-card p-4 grid gap-2 min-w-0 max-w-full" style="border-color:var(--gold)"></div>
+          <div id="ujPackagesSection" hidden class="grid gap-3 min-w-0 w-full max-w-full"></div>
+          <div id="ujCatalog" class="grid md:grid-cols-2 lg:grid-cols-3 gap-3 min-w-0 w-full max-w-full"></div>
+          <div id="ujExtraSection" class="grid gap-3 min-w-0 w-full max-w-full"></div>
+        </section>
+
+        <!-- Active Focused Exam View -->
+        <section id="ujRunner" hidden class="grid lg:grid-cols-4 gap-4"></section>
+
+        <!-- Post-Exam Verified Summary View -->
+        <section id="ujSummary" hidden class="grid gap-4"></section>
+      </main>
+    </div>
+  </div>
+
+  <nav id="laBottomNav" class="la-bottom-nav" aria-label="Navigasi Bawah"></nav>
+
+  <!-- Pre-exam confirmation dialog -->
+  <dialog id="ujPreDlg" aria-labelledby="preTitle">
+    <div class="grid gap-3">
+      <h2 id="preTitle" class="text-lg font-extrabold m-0">Petunjuk Sebelum Memulai</h2>
+      <div id="preBody" class="text-sm leading-relaxed grid gap-2" style="color:var(--muted)"></div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" id="preCancel" class="la-btn la-btn-sm">Batal</button>
+        <button type="button" id="preConfirm" class="la-btn la-btn-sm la-btn-primary">Mulai Ujian Sekarang</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Submit confirmation dialog -->
+  <dialog id="ujSubmitDlg" aria-labelledby="subTitle">
+    <div class="grid gap-3">
+      <h2 id="subTitle" class="text-lg font-extrabold m-0">Kumpulkan Jawaban Ujian?</h2>
+      <p id="subBody" class="text-sm m-0" style="color:var(--muted)"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" id="subCancel" class="la-btn la-btn-sm">Kembali ke Soal</button>
+        <button type="button" id="subConfirm" class="la-btn la-btn-sm la-btn-primary">Ya, Kumpulkan</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script defer src="/assets/js/app-nav.js"></script>
+  <script defer src="/assets/js/ujian-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "LulusAja 2.0",
+  "description": "Platform belajar & latihan soal CPNS, PPPK, dan Sekolah (LulusAja 2.0 Apps Script migrated to Node.js).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

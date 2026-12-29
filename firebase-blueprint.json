@@ -1,0 +1,251 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated learner profile and program preference isolated per Firebase UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "program": { "type": "string", "enum": ["", "cpns", "pppk", "school"] },
+        "programCode": { "type": "string", "maxLength": 32 },
+        "role": { "type": "string", "enum": ["participant", "student", "teacher", "institution_manager", "admin", "super_admin"] },
+        "schemaVersion": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "lastLoginAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "program", "role", "schemaVersion", "createdAt", "updatedAt"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Trusted server-managed administrator role registry; never writable by client SDKs.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "role": { "type": "string", "enum": ["super_admin", "admin"] },
+        "grantedAt": { "type": "string", "format": "date-time" },
+        "grantedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["uid", "email", "role", "grantedAt", "grantedBy"]
+    },
+    "PortalRecord": {
+      "title": "PortalRecord",
+      "description": "Owner-scoped persistent domain record backing LulusAja portal collections (attempts, groups, schedules, studyGoals, profiles, eduClass, eduTask, eduMember, eduScore).",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kind": { "type": "string", "enum": ["programProfile", "attempt", "studyGoal", "group", "schedule", "eduClass", "eduTask", "eduMember", "eduScore", "eduResult"] },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school", "shared"] },
+        "payload": { "type": "object" },
+        "version": { "type": "integer" },
+        "schemaVersion": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "kind", "docId", "program", "payload", "version", "schemaVersion", "createdAt", "updatedAt"]
+    },
+    "PaymentOrder": {
+      "title": "PaymentOrder",
+      "description": "Static QRIS payment order with server-determined amount and manual owner verification.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "minLength": 3, "maxLength": 64, "pattern": "^[A-Z0-9\\-]+$" },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school"] },
+        "packId": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "scheduleId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "gateway": { "type": "string", "enum": ["qris-static"] },
+        "merchantId": { "type": "string", "enum": ["ID1026521503486"] },
+        "amount": { "type": "integer" },
+        "monthly": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["Menunggu", "Lunas", "Dibatalkan", "Kedaluwarsa"] },
+        "reference": { "type": "string", "maxLength": 64 },
+        "verifiedBy": { "type": "string", "maxLength": 128 },
+        "expiresAt": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "ownerId", "email", "program", "packId", "scheduleId", "gateway", "merchantId", "amount", "monthly", "status", "createdAt", "updatedAt"]
+    },
+    "Entitlement": {
+      "title": "Entitlement",
+      "description": "Server/admin-controlled subscription entitlement record; read-only for the owning user.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "program": { "type": "string", "enum": ["cpns"] },
+        "plan": { "type": "string", "enum": ["Gratis", "Premium", "Max"] },
+        "legacyMax": { "type": "boolean" },
+        "sourceOrderId": { "type": "string", "maxLength": 64 },
+        "expiresAt": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "program", "plan", "legacyMax", "expiresAt", "updatedAt"]
+    },
+    "QuestionKey": {
+      "title": "QuestionKey",
+      "description": "Restricted answer keys and scoring weights; never readable by non-admin clients.",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school"] },
+        "category": { "type": "string", "maxLength": 32 },
+        "weights": { "type": "array" },
+        "explanation": { "type": "string", "maxLength": 2000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["questionId", "program", "category", "weights", "explanation", "updatedAt"]
+    },
+    "Bookmark": {
+      "title": "Bookmark",
+      "description": "Owner-scoped saved question bookmark.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school"] },
+        "questionId": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "note": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "program", "questionId", "note", "createdAt", "updatedAt"]
+    },
+    "MistakeNote": {
+      "title": "MistakeNote",
+      "description": "Owner-scoped mistake notebook entry for focused review.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school"] },
+        "questionId": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": { "type": "string", "maxLength": 32 },
+        "note": { "type": "string", "maxLength": 1000 },
+        "resolved": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "program", "questionId", "category", "note", "resolved", "createdAt", "updatedAt"]
+    },
+    "DailyProgress": {
+      "title": "DailyProgress",
+      "description": "Owner-scoped daily numerical challenge completion record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dayKey": { "type": "string", "minLength": 8, "maxLength": 16, "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "answers": { "type": "array" },
+        "score": { "type": "integer" },
+        "completed": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "dayKey", "answers", "score", "completed", "updatedAt"]
+    },
+    "StudyPlan": {
+      "title": "StudyPlan",
+      "description": "Owner-scoped 7-day study targets and preferences.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "program": { "type": "string", "enum": ["cpns", "pppk", "school"] },
+        "weeklyTarget": { "type": "integer" },
+        "focusTopics": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "program", "weeklyTarget", "focusTopics", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable administrative and payment verification audit log entry.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "action": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "outcome": { "type": "string", "enum": ["ok", "denied", "error"] },
+        "meta": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "action", "targetId", "outcome", "meta", "createdAt"]
+    },
+    "AppSetting": {
+      "title": "AppSetting",
+      "description": "Publicly readable non-sensitive application configuration (pricing metadata, merchant display).",
+      "type": "object",
+      "properties": {
+        "key": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "value": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["key", "value", "updatedAt"]
+    },
+    "HealthProbe": {
+      "title": "HealthProbe",
+      "description": "Non-sensitive connectivity probe document for startup testConnection().",
+      "type": "object",
+      "properties": {
+        "ok": { "type": "boolean" }
+      },
+      "required": ["ok"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profiles isolated to the owner or verified admin."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Trusted administrator role registry (no client writes)."
+    },
+    "/portalRecords/{recordId}": {
+      "schema": { "$ref": "#/entities/PortalRecord" },
+      "description": "Owner-scoped persistent portal records (attempts, groups, schedules, program profiles, school classes/tasks/scores)."
+    },
+    "/paymentOrders/{orderId}": {
+      "schema": { "$ref": "#/entities/PaymentOrder" },
+      "description": "Static QRIS payment invoices. Creation locked to Rp150.000 pending CPNS Premium orders; approval locked to verified admin."
+    },
+    "/entitlements/{userId}": {
+      "schema": { "$ref": "#/entities/Entitlement" },
+      "description": "Authoritative user subscription entitlements (read-only for owner; writable only by verified admin)."
+    },
+    "/questionKeys/{questionId}": {
+      "schema": { "$ref": "#/entities/QuestionKey" },
+      "description": "Restricted answer keys and scoring weights (admin-only)."
+    },
+    "/bookmarks/{bookmarkId}": {
+      "schema": { "$ref": "#/entities/Bookmark" },
+      "description": "Owner-scoped saved question bookmarks."
+    },
+    "/mistakeNotes/{noteId}": {
+      "schema": { "$ref": "#/entities/MistakeNote" },
+      "description": "Owner-scoped mistake notebook entries."
+    },
+    "/dailyProgress/{progressId}": {
+      "schema": { "$ref": "#/entities/DailyProgress" },
+      "description": "Owner-scoped daily numerical challenge records."
+    },
+    "/studyPlans/{userId}": {
+      "schema": { "$ref": "#/entities/StudyPlan" },
+      "description": "Owner-scoped 7-day study targets."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Immutable administrative and payment verification audit log."
+    },
+    "/appSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/AppSetting" },
+      "description": "Public read-only configuration metadata (admin-only writes)."
+    },
+    "/test/{docId}": {
+      "schema": { "$ref": "#/entities/HealthProbe" },
+      "description": "Connectivity check document for startup testConnection()."
+    }
+  }
+}

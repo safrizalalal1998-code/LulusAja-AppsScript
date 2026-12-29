@@ -1,0 +1,25 @@
+{
+  "name": "lulusaja-appsscript",
+  "version": "2.0.0",
+  "private": true,
+  "description": "LulusAja 2.0 - Platform Belajar & Tryout CPNS, PPPK, dan Sekolah (Node.js runtime for imported Google Apps Script)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check gas-runtime.js && node --check lib/firebase-auth.js && node --check lib/repository.js && node --check lib/pricing.js && node --check lib/auth-policy.js && node --check lib/admin-service.js && node --check lib/learning-engine.js && node --check lib/question-bank.js && node --check lib/question-architecture.js && node --check lib/question-selection.js && node --check lib/cpns-blueprint.js && node --check lib/cpns-packages.js && node --check lib/pppk-bank.js && node --check lib/school-math-gen.js && node --check lib/school-bank.js && node --check lib/results-service.js && node --check lib/pdf-generator.js && node --check lib/navigation-config.js && node --check lib/workspace-service.js && node --check lib/analytics-service.js && node --check scripts/validate-questions.js && node --check public/assets/js/app-nav.js && node --check public/assets/js/auth-ui.js && node --check public/assets/js/admin-app.js && node --check public/assets/js/akun-app.js && node --check public/assets/js/belajar-app.js && node --check public/assets/js/dashboard-app.js && node --check public/assets/js/gratis-enhance.js && node --check public/assets/js/hasil-app.js && node --check public/assets/js/latihan-app.js && node --check public/assets/js/pppk-app.js && node --check public/assets/js/sekolah-app.js && node --check public/assets/js/sekolah-games.js && node --check public/assets/js/site-ui.js && node --check public/assets/js/ujian-app.js",
+    "lint": "node --check server.js && node --check gas-runtime.js && node --check lib/firebase-auth.js && node --check lib/repository.js && node --check lib/pricing.js && node --check lib/auth-policy.js && node --check lib/admin-service.js && node --check lib/learning-engine.js && node --check lib/question-bank.js && node --check lib/question-architecture.js && node --check lib/question-selection.js && node --check lib/cpns-blueprint.js && node --check lib/cpns-packages.js && node --check lib/pppk-bank.js && node --check lib/school-math-gen.js && node --check lib/school-bank.js && node --check lib/results-service.js && node --check lib/pdf-generator.js && node --check lib/navigation-config.js && node --check lib/workspace-service.js && node --check lib/analytics-service.js && node --check scripts/validate-questions.js && node --check public/assets/js/app-nav.js && node --check public/assets/js/auth-ui.js && node --check public/assets/js/admin-app.js && node --check public/assets/js/akun-app.js && node --check public/assets/js/belajar-app.js && node --check public/assets/js/dashboard-app.js && node --check public/assets/js/gratis-enhance.js && node --check public/assets/js/hasil-app.js && node --check public/assets/js/latihan-app.js && node --check public/assets/js/pppk-app.js && node --check public/assets/js/sekolah-app.js && node --check public/assets/js/sekolah-games.js && node --check public/assets/js/site-ui.js && node --check public/assets/js/ujian-app.js && npx eslint --no-ignore firestore.rules",
+    "test": "node --test tests/lulusaja.test.js tests/production.test.js tests/phases-02-05.test.js tests/phase-06.test.js tests/phase-07.test.js tests/phase-07-5.test.js tests/phase-07-5-1.test.js tests/phase-08.test.js tests/phase-08-3.test.js tests/phase-08-5.test.js tests/phase-09.test.js tests/phase-09-4.test.js tests/auth-urgent.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pdfkit": "^0.21.0"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "^0.0.2",
+    "eslint": "^10.17.0"
+  }
+}

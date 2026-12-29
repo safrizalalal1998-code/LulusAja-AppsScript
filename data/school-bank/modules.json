@@ -1,0 +1,174 @@
+[
+  {
+    "id": "MOD-SD-1-BIL",
+    "level": "sd",
+    "grade": 1,
+    "phase": "A",
+    "subject": "Matematika",
+    "chapter": "Bilangan 1 sampai 20",
+    "topic": "Penjumlahan dengan Benda",
+    "objective": "Siswa dapat menjumlahkan dua bilangan sampai 20 menggunakan bantuan gambar benda.",
+    "summary": "Penjumlahan berarti menggabungkan dua kelompok benda menjadi satu kelompok besar. Kita selalu menggunakan tanda tambah (+) untuk menjumlahkan.",
+    "workedExample": "Rina punya 4 apel merah dan diberi 3 apel hijau. Jika kita hitung bersama: 1, 2, 3, 4 lalu lanjut 5, 6, 7. Jadi 4 + 3 = 7 apel.",
+    "steps": [
+      "Hitung banyaknya benda pada kelompok pertama.",
+      "Lanjutkan hitungan ke depan sebanyak benda pada kelompok kedua.",
+      "Angka terakhir yang disebutkan adalah jumlah seluruhnya."
+    ],
+    "practiceFilter": { "level": "sd", "grade": 1, "subject": "Matematika" },
+    "explanationTip": "Gunakan jari tangan atau gambar bulatan kecil agar lebih mudah menghitung maju.",
+    "evaluationNote": "Coba 5 soal penjumlahan Kelas 1 hingga minimal 4 jawaban benar.",
+    "remedialActivity": "Mainkan mini-game 'Tebak Angka' atau 'Urutkan Bilangan' untuk menguatkan urutan angka 1–20.",
+    "visual": { "type": "fruits", "left": 4, "right": 3, "op": "+", "label": "apel" }
+  },
+  {
+    "id": "MOD-SD-4-PECAHAN",
+    "level": "sd",
+    "grade": 4,
+    "phase": "B",
+    "subject": "Matematika",
+    "chapter": "Pecahan Senilai & Operasi Dasar",
+    "topic": "Mengenal Pembilang dan Penyebut",
+    "objective": "Siswa dapat membedakan pembilang dan penyebut serta menjumlahkan pecahan berpenyebut sama.",
+    "summary": "Pecahan terdiri dari pembilang (angka di atas: jumlah bagian yang dipilih) dan penyebut (angka di bawah: jumlah seluruh bagian sama besar). Saat menjumlahkan pecahan berpenyebut sama, cukup jumlahkan pembilangnya saja.",
+    "workedExample": "1/4 + 2/4 = (1 + 2)/4 = 3/4. Penyebut tetap 4 karena ukuran tiap potongan kue tidak berubah.",
+    "steps": [
+      "Periksa apakah kedua penyebut sudah sama.",
+      "Jumlahkan angka pembilang di bagian atas.",
+      "Biarkan angka penyebut tetap sama, lalu sederhanakan bila bisa."
+    ],
+    "practiceFilter": { "level": "sd", "grade": 4, "subject": "Matematika" },
+    "explanationTip": "Bayangkan satu loyang pizza dipotong 4 bagian sama besar: 1 potong ditambah 2 potong sama dengan 3 potong dari 4.",
+    "evaluationNote": "Kerjakan latihan pecahan berpenyebut sama dan cek kembali apakah penyebut tidak ikut dijumlahkan.",
+    "remedialActivity": "Gunakan mini-game 'Pecahan Interaktif' untuk mewarnai bagian kue secara visual.",
+    "visual": { "type": "fraction", "numerator": 3, "denominator": 4, "partA": 1, "partB": 2 }
+  },
+  {
+    "id": "MOD-SD-5-BI",
+    "level": "sd",
+    "grade": 5,
+    "phase": "C",
+    "subject": "Bahasa Indonesia",
+    "chapter": "Ide Pokok & Tujuan Paragraf",
+    "topic": "Menentukan Ide Pokok Bacaan",
+    "objective": "Siswa dapat menemukan kalimat utama dan ide pokok dari paragraf singkat.",
+    "summary": "Ide pokok adalah gagasan utama yang menjadi inti pembahasan sebuah paragraf. Biasanya ide pokok tercantum di kalimat pertama (deduktif) atau kalimat terakhir (induktif).",
+    "workedExample": "Paragraf tentang manfaat sarapan pagi: 'Sarapan memberi energi bagi siswa untuk belajar. Dengan sarapan, tubuh tidak mudah lelah.' Ide pokoknya: manfaat sarapan pagi bagi siswa.",
+    "steps": [
+      "Baca seluruh paragraf dengan saksama dari awal hingga akhir.",
+      "Tandai kalimat yang bersifat paling umum (bukan contoh rinci).",
+      "Ringkas inti kalimat utama dalam beberapa kata."
+    ],
+    "practiceFilter": { "level": "sd", "grade": 5, "subject": "Bahasa Indonesia" },
+    "explanationTip": "Kalimat penjelas biasanya berisi contoh, angka, atau kata penghubung seperti 'misalnya' dan 'selain itu'.",
+    "evaluationNote": "Uji pemahamanmu pada latihan Bahasa Indonesia Kelas 5–6 (TKA).",
+    "remedialActivity": "Mainkan 'Lengkapi Kalimat' untuk mengasah kepekaan makna kalimat."
+  },
+  {
+    "id": "MOD-SMP-7-ALJABAR",
+    "level": "smp",
+    "grade": 7,
+    "phase": "D",
+    "subject": "Matematika",
+    "chapter": "Persamaan Linear Satu Variabel",
+    "topic": "Menyelesaikan ax + b = c",
+    "objective": "Siswa mampu menemukan nilai variabel x menggunakan prinsip kesetaraan kedua ruas.",
+    "summary": "Persamaan linear satu variabel memiliki satu huruf (variabel) berpangkat satu. Agar nilai persamaan tetap seimbang, setiap operasi yang dilakukan di ruas kiri harus dilakukan juga di ruas kanan.",
+    "workedExample": "2x + 4 = 12 → kurangi 4 di kedua ruas → 2x = 8 → bagi 2 di kedua ruas → x = 4.",
+    "steps": [
+      "Identifikasi suku konstanta di dekat variabel.",
+      "Eliminasi konstanta dengan operasi kebalikan di kedua ruas.",
+      "Bagi kedua ruas dengan koefisien di depan x, lalu uji ulang hasilnya."
+    ],
+    "practiceFilter": { "level": "smp", "grade": 7, "subject": "Matematika" },
+    "explanationTip": "Selalu substitusi kembali nilai x ke persamaan awal untuk memastikan ruas kiri sama dengan ruas kanan.",
+    "evaluationNote": "Selesaikan 5 soal Aljabar di generator matematika atau latihan Kelas 7.",
+    "remedialActivity": "Gunakan latihan bertingkat 'Tantangan Matematika' mulai dari operasi dasar."
+  },
+  {
+    "id": "MOD-SMP-8-IPA",
+    "level": "smp",
+    "grade": 8,
+    "phase": "D",
+    "subject": "IPA",
+    "chapter": "Usaha, Energi & Gerak",
+    "topic": "Hubungan Gaya, Perpindahan, dan Usaha",
+    "objective": "Siswa dapat menghitung besar usaha menggunakan rumus W = F × s.",
+    "summary": "Dalam fisika, usaha (W) terjadi apabila sebuah gaya (F) berhasil memindahkan benda sejauh s searah gaya. Satuannya adalah Joule (J), dengan F dalam Newton (N) dan s dalam meter (m).",
+    "workedExample": "Budi mendorong meja dengan gaya 20 N hingga bergeser 3 m. Usaha yang dilakukan W = 20 × 3 = 60 Joule.",
+    "steps": [
+      "Pastikan satuan gaya dalam Newton (N) dan jarak dalam meter (m).",
+      "Periksa apakah benda benar-benar berpindah tempat.",
+      "Kalikan gaya dengan perpindahan: W = F × s."
+    ],
+    "practiceFilter": { "level": "smp", "grade": 8, "subject": "IPA" },
+    "explanationTip": "Jika dinding didorong sekuat tenaga tetapi tidak berpindah (s = 0), maka secara fisika usahanya adalah 0 J.",
+    "evaluationNote": "Kerjakan latihan IPA Kelas 8 pada bagian Latihan.",
+    "remedialActivity": "Catat rumus W = F × s pada kartu ringkasan lalu coba satu soal cerita serupa."
+  },
+  {
+    "id": "MOD-SMA-10-EKONOMI",
+    "level": "sma",
+    "grade": 10,
+    "phase": "E",
+    "subject": "Ekonomi",
+    "chapter": "Konsep Dasar Ilmu Ekonomi",
+    "topic": "Kelangkaan & Biaya Peluang",
+    "objective": "Siswa mampu mengidentifikasi biaya peluang dari keputusan ekonomi sehari-hari.",
+    "summary": "Kelangkaan terjadi karena kebutuhan manusia tidak terbatas sementara alat pemuas terbatas. Biaya peluang (opportunity cost) adalah nilai manfaat terbaik dari pilihan yang dikorbankan saat mengambil satu keputusan.",
+    "workedExample": "Dini memiliki dua tawaran kerja: Toko A gaji Rp3.000.000/bulan dan Toko B gaji Rp2.600.000/bulan. Jika Dini memilih Toko A, maka biaya peluangnya adalah Rp2.600.000/bulan (bukan jumlah semua tawaran).",
+    "steps": [
+      "Daftarkan semua alternatif pilihan yang tersedia beserta nilainya.",
+      "Tentukan pilihan utama yang diambil.",
+      "Pilih nilai tertinggi dari alternatif lain yang ditinggalkan sebagai biaya peluang."
+    ],
+    "practiceFilter": { "level": "sma", "grade": 10, "subject": "Ekonomi" },
+    "explanationTip": "Biaya peluang hanya menghitung SATU alternatif terbaik yang dikorbankan, bukan menjumlahkan seluruh opsi.",
+    "evaluationNote": "Latih pemahaman pada soal Ekonomi Kelas 10 di tab Latihan.",
+    "remedialActivity": "Buat satu contoh pilihan penggunaan uang saku akhir pekanmu sendiri dan tentukan biaya peluangnya."
+  },
+  {
+    "id": "MOD-SMK-AKL-JURNAL",
+    "level": "smk",
+    "grade": 11,
+    "phase": "F",
+    "subject": "Akuntansi & Keuangan",
+    "major": "akl",
+    "chapter": "Siklus Akuntansi Perusahaan Jasa",
+    "topic": "Pencatatan Jurnal Umum (Debit & Kredit)",
+    "objective": "Siswa SMK AKL mampu menganalisis pengaruh transaksi terhadap aset, liabilitas, dan ekuitas.",
+    "summary": "Setiap transaksi dalam akuntansi berpasangan selalu memengaruhi minimal dua akun dengan total debit sama dengan total kredit. Aset bertambah di Debit, sedangkan Pendapatan dan Modal bertambah di Kredit.",
+    "workedExample": "Membeli peralatan kantor secara tunai Rp5.000.000 → Peralatan (Aset) bertambah di Debit Rp5.000.000; Kas (Aset) berkurang di Kredit Rp5.000.000.",
+    "steps": [
+      "Tentukan akun-akun yang berubah akibat transaksi.",
+      "Klasifikasikan setiap akun (Aset, Liabilitas, Ekuitas, Pendapatan, Beban).",
+      "Catat saldo normal bertambah/berkurang dan pastikan total Debit = total Kredit."
+    ],
+    "practiceFilter": { "level": "smk", "major": "akl" },
+    "explanationTip": "Ingat rumus dasar: Aset = Liabilitas + Ekuitas. Pembayaran tunai selalu menurunkan Kas (Kredit).",
+    "evaluationNote": "Selesaikan studi kasus AKL di menu Latihan SMK.",
+    "remedialActivity": "Tinjau ulang tabel saldo normal 5 kelompok akun sebelum mengulang soal yang keliru."
+  },
+  {
+    "id": "MOD-SMK-TKJ-SUBNET",
+    "level": "smk",
+    "grade": 11,
+    "phase": "F",
+    "subject": "Jaringan Komputer",
+    "major": "tkj",
+    "chapter": "Pengalamatan IP & Subnetting",
+    "topic": "Menghitung Host Usable CIDR",
+    "objective": "Siswa SMK TKJ/TJKT dapat menghitung jumlah alamat IP yang dapat digunakan pada jaringan /24 hingga /30.",
+    "summary": "Jumlah total alamat IP pada prefiks /n adalah 2^(32−n). Karena alamat pertama adalah Network ID dan alamat terakhir adalah Broadcast ID, maka jumlah host usable = 2^(32−n) − 2.",
+    "workedExample": "Pada jaringan 192.168.10.0/26, sisa bit host = 32 − 26 = 6. Total IP = 2^6 = 64. Host usable = 64 − 2 = 62 perangkat.",
+    "steps": [
+      "Hitung sisa bit host: h = 32 − prefiks CIDR.",
+      "Hitung total alamat: 2^h.",
+      "Kurangi 2 (Network ID dan Broadcast ID) untuk memperoleh jumlah host aktif."
+    ],
+    "practiceFilter": { "level": "smk", "major": "tkj" },
+    "explanationTip": "Hafalkan kelipatan cepat: /24 = 254 host, /25 = 126 host, /26 = 62 host, /27 = 30 host, /28 = 14 host.",
+    "evaluationNote": "Kerjakan latihan kasus TKJ di menu Latihan SMK.",
+    "remedialActivity": "Latih tabel pangkat dua (2^1 sampai 2^8) agar perhitungan subnet semakin cepat."
+  }
+]

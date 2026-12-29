@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28",
+  "disclaimer": "Seluruh soal dan simulasi PPPK di LulusAja adalah materi latihan orisinal untuk pembelajaran mandiri, bukan soal bocoran atau naskah resmi BKN/KemenPANRB.",
+  "targetTotal": 300,
+  "editorialTargets": {
+    "Manajerial": 50,
+    "Sosial Kultural": 50,
+    "Wawancara": 30,
+    "Guru": 70,
+    "Teknis": 50,
+    "Kesehatan": 50
+  },
+  "regulations": [
+    {
+      "id": "kepmenpanrb-347-2024",
+      "title": "KepmenPANRB Nomor 347 Tahun 2024",
+      "scope": "Mekanisme Seleksi PPPK Secara Umum (Tenaga Teknis)",
+      "sources": ["menpan.go.id", "jdih.menpan.go.id", "bkn.go.id"],
+      "verified": true,
+      "notes": "CAT BKN 145 soal, 130 menit (165 menit disabilitas netra). Teknis 90 (benar 5, maks 450), Manajerial 25 (bobot 1–4, maks 100), Sosial Kultural 20 (bobot 1–4, maks 80), Wawancara 10 (bobot 1–4, maks 40). Total maks 670; kelulusan berdasarkan peringkat terbaik."
+    },
+    {
+      "id": "kepmenpanrb-348-2024",
+      "title": "KepmenPANRB Nomor 348 Tahun 2024",
+      "scope": "Mekanisme Seleksi PPPK Jabatan Fungsional Guru",
+      "sources": ["menpan.go.id", "kemendikdasmen.go.id", "bkn.go.id"],
+      "verified": true,
+      "notes": "Mengatur seleksi PPPK JF Guru di instansi daerah berbasis peringkat terbaik melalui CAT BKN."
+    },
+    {
+      "id": "kepmenpanrb-349-2024",
+      "title": "KepmenPANRB Nomor 349 Tahun 2024",
+      "scope": "Mekanisme Seleksi PPPK Jabatan Fungsional Kesehatan",
+      "sources": ["menpan.go.id", "kemkes.go.id", "bkn.go.id"],
+      "verified": true,
+      "notes": "Mengatur seleksi PPPK JF Kesehatan berbasis peringkat terbaik melalui CAT BKN."
+    },
+    {
+      "id": "kepmenpanrb-15-2025",
+      "title": "KepmenPANRB Nomor 15 Tahun 2025",
+      "scope": "Kriteria Pelamar Tambahan & Pengolahan Nilai Pengadaan PPPK",
+      "sources": ["menpan.go.id", "bkn.go.id", "sscasn.bkn.go.id"],
+      "verified": true,
+      "notes": "Regulasi lanjutan pengolahan nilai hasil pengadaan PPPK tahap lanjutan periode 2024/2025."
+    }
+  ],
+  "collections": [
+    { "id": "pppk-2024", "title": "Pola PPPK 2024", "year": 2024, "regulation": "KepmenPANRB 347, 348 & 349/2024", "isPredictive": false },
+    { "id": "pppk-2025", "title": "Pengayaan PPPK 2025", "year": 2025, "regulation": "KepmenPANRB 15/2025 (turunan pengolahan nilai)", "isPredictive": false },
+    { "id": "pppk-2026", "title": "Latihan Persiapan PPPK 2026", "year": 2026, "regulation": "Materi prediktif (aturan resmi 2026 disesuaikan bila terbit)", "isPredictive": true },
+    { "id": "pppk-2027", "title": "Prediksi Kompetensi PPPK 2027", "year": 2027, "regulation": "Proyeksi edukasi (belum ada regulasi resmi 2027)", "isPredictive": true }
+  ],
+  "catRules2024": {
+    "durationMinutes": 130,
+    "disabilityDurationMinutes": 165,
+    "totalQuestions": 145,
+    "maxScore": 670,
+    "rankingBased": true,
+    "sections": [
+      { "category": "Teknis", "questions": 90, "minWeight": 0, "maxWeight": 5, "maxScore": 450 },
+      { "category": "Manajerial", "questions": 25, "minWeight": 1, "maxWeight": 4, "maxScore": 100 },
+      { "category": "Sosial Kultural", "questions": 20, "minWeight": 1, "maxWeight": 4, "maxScore": 80 },
+      { "category": "Wawancara", "questions": 10, "minWeight": 1, "maxWeight": 4, "maxScore": 40 }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "guru",
+      "title": "PPPK GURU",
+      "tagline": "Persiapkan kompetensi pedagogik dan profesional sesuai bidang pendidikanmu.",
+      "icon": "/assets/logos/icon-pppk.svg",
+      "regulation": "KepmenPANRB 348/2024",
+      "occupations": [
+        { "id": "guru-kelas-sd", "label": "Guru Kelas SD", "ready": true },
+        { "id": "guru-b-indonesia", "label": "Guru Bahasa Indonesia", "ready": true },
+        { "id": "guru-matematika", "label": "Guru Matematika", "ready": true },
+        { "id": "guru-ipa", "label": "Guru IPA", "ready": true },
+        { "id": "guru-pancasila", "label": "Guru Pendidikan Pancasila", "ready": true },
+        { "id": "guru-bk", "label": "Guru Bimbingan dan Konseling", "ready": true },
+        { "id": "guru-b-inggris", "label": "Guru Bahasa Inggris", "ready": false },
+        { "id": "guru-ips", "label": "Guru IPS", "ready": false },
+        { "id": "guru-pai", "label": "Guru Pendidikan Agama Islam", "ready": false }
+      ]
+    },
+    {
+      "id": "teknis",
+      "title": "PPPK TEKNIS",
+      "tagline": "Tingkatkan kemampuan sesuai jabatan teknis dan kebutuhan pelayanan publik.",
+      "icon": "/assets/logos/icon-pppk.svg",
+      "regulation": "KepmenPANRB 347/2024",
+      "occupations": [
+        { "id": "admin-perkantoran", "label": "Administrasi Perkantoran", "ready": true },
+        { "id": "pengelola-arsip", "label": "Pengelolaan Arsip", "ready": true },
+        { "id": "pelayanan-publik", "label": "Pelayanan Publik", "ready": true },
+        { "id": "pengelola-data", "label": "Pengelolaan Data & Dokumen", "ready": true },
+        { "id": "teknologi-informasi", "label": "Teknologi Informasi & Komunikasi Publik", "ready": true },
+        { "id": "admin-pemerintahan", "label": "Administrasi Pemerintahan", "ready": true }
+      ]
+    },
+    {
+      "id": "kesehatan",
+      "title": "PPPK KESEHATAN",
+      "tagline": "Pelajari kompetensi profesional sesuai bidang pelayanan kesehatan.",
+      "icon": "/assets/logos/icon-pppk.svg",
+      "regulation": "KepmenPANRB 349/2024",
+      "occupations": [
+        { "id": "perawat", "label": "Perawat", "ready": true },
+        { "id": "bidan", "label": "Bidan", "ready": true },
+        { "id": "apoteker", "label": "Apoteker", "ready": true },
+        { "id": "kesmas", "label": "Tenaga Kesehatan Masyarakat", "ready": true },
+        { "id": "admin-kesehatan", "label": "Tenaga Administrasi Kesehatan", "ready": true }
+      ]
+    }
+  ],
+  "competencies": {
+    "Manajerial": [
+      "Integritas",
+      "Kerja Sama",
+      "Komunikasi",
+      "Orientasi pada Hasil",
+      "Pelayanan Publik",
+      "Pengembangan Diri dan Orang Lain",
+      "Mengelola Perubahan",
+      "Pengambilan Keputusan"
+    ],
+    "Sosial Kultural": [
+      "Keberagaman Masyarakat",
+      "Toleransi",
+      "Empati",
+      "Adaptasi Lingkungan",
+      "Pelayanan Tanpa Diskriminasi",
+      "Penyelesaian Konflik",
+      "Komunikasi Lintas Budaya",
+      "Perekat Bangsa",
+      "Kepekaan terhadap Perbedaan"
+    ],
+    "Wawancara": [
+      "Integritas",
+      "Moralitas",
+      "Kejujuran",
+      "Komitmen",
+      "Tanggung Jawab",
+      "Etika Pelayanan Publik",
+      "Profesionalisme",
+      "Konflik Kepentingan"
+    ]
+  }
+}

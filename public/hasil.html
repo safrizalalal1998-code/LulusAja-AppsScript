@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil &amp; Analisis Belajar — LulusAja</title>
+  <meta name="description" content="Pusat riwayat latihan, riwayat ujian, grafik analisis kemampuan, Buku Kesalahan H+1 hingga H+30, rencana belajar pribadi, dan rapor PDF A4 di LulusAja.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .h-tab { min-height: 40px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: background .15s, color .15s, border-color .15s; }
+    .h-tab:hover { border-color: var(--em); color: var(--ink); }
+    .h-tab.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    body.dark .h-tab.active { background: var(--em); border-color: var(--em); color: #fff; }
+    .h-range-btn { min-height: 34px; padding: 5px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .h-range-btn.active { background: var(--em-soft); color: var(--em); border-color: var(--em); }
+    .heat-cell { border-radius: 12px; padding: 10px 12px; border: 1px solid var(--line); min-width: 0; }
+    .heat-strong { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+    .heat-mid { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+    .heat-weak { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+    body.dark .heat-strong { background: rgba(16,185,129,.16); border-color: #059669; color: #6ee7b7; }
+    body.dark .heat-mid { background: rgba(245,158,11,.16); border-color: #d97706; color: #fcd34d; }
+    body.dark .heat-weak { background: rgba(239,68,68,.16); border-color: #dc2626; color: #fca5a5; }
+    .print-header { display: none; }
+    @page { size: A4 portrait; margin: 14mm; }
+    @media print {
+      .no-print, .la-sidebar, .la-bottom-nav, .la-topbar, .h-tab-bar, .filter-bar, dialog { display: none !important; }
+      .la-shell { display: block !important; grid-template-columns: 1fr !important; }
+      html, body { background: #fff !important; color: #111 !important; font-size: 10.5pt !important; padding: 0 !important; }
+      .print-header { display: flex !important; align-items: center; justify-content: space-between; border-bottom: 2px solid #0F2338; padding-bottom: 8px; margin-bottom: 14px; }
+      .la-card { border: 1px solid #cbd5e1 !important; box-shadow: none !important; break-inside: avoid; page-break-inside: avoid; border-radius: 8px !important; }
+      body.print-bw, body.print-bw * { color: #111 !important; background: #fff !important; border-color: #666 !important; filter: grayscale(100%); }
+      body.print-summary .print-extended { display: none !important; }
+      a { text-decoration: none !important; color: #111 !important; }
+    }
+  </style>
+</head>
+<body class="pb-24 lg:pb-10">
+  <div id="laAppShell" class="la-shell">
+    <aside id="laSidebar" class="la-sidebar no-print" aria-label="Menu Samping Utama"></aside>
+
+    <div class="min-w-0 flex flex-col">
+      <header id="laTopbar" class="la-topbar no-print"></header>
+
+      <main class="max-w-6xl w-full mx-auto px-4 md:px-6 py-5 grid gap-5">
+        <!-- Print-Only Header -->
+        <div class="print-header">
+          <div>
+            <strong style="font-size:15pt;color:#0F2338">LulusAja — Rapor Hasil Belajar</strong><br>
+            <span style="font-size:9pt;color:#4f6477">Platform Belajar Mandiri CPNS, PPPK &amp; Sekolah (Non-Resmi)</span>
+          </div>
+          <div id="printMetaDate" style="text-align:right;font-size:9pt;color:#4f6477"></div>
+        </div>
+
+        <!-- Unified Overview Shell (hidden when viewing single attempt detail) -->
+        <div id="hasilOverviewShell" class="grid gap-4">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div class="min-w-0">
+              <h1 class="text-xl md:text-2xl font-extrabold m-0">Hasil &amp; Nilai Saya</h1>
+              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Pantau progres terukur, riwayat latihan dan ujian, Buku Kesalahan H+1–H+30, serta unduh rapor PDF A4.</p>
+            </div>
+            <div class="flex flex-wrap gap-2 items-center no-print">
+              <label class="sr-only" for="progFilter">Program</label>
+              <select id="progFilter" class="la-input font-semibold text-sm" style="width:auto">
+                <option value="cpns">Program CPNS</option>
+                <option value="pppk">Program PPPK</option>
+                <option value="school">Program Sekolah</option>
+              </select>
+              <button id="openPdfModalBtn" type="button" class="la-btn la-btn-primary">Unduh Rapor PDF</button>
+            </div>
+          </div>
+
+          <!-- Time Range Filter Strip -->
+          <div class="flex flex-wrap items-center justify-between gap-2 no-print">
+            <div class="h-tab-bar flex flex-wrap gap-2" role="tablist" aria-label="Bagian Hasil dan Analisis">
+              <button type="button" role="tab" class="h-tab active" data-h-tab="ringkasan" aria-selected="true">Ringkasan</button>
+              <button type="button" role="tab" class="h-tab" data-h-tab="latihan" aria-selected="false">Riwayat Latihan</button>
+              <button type="button" role="tab" class="h-tab" data-h-tab="ujian" aria-selected="false">Riwayat Ujian</button>
+              <button type="button" role="tab" class="h-tab" data-h-tab="analisis" aria-selected="false">Analisis Kemampuan</button>
+              <button type="button" role="tab" class="h-tab" data-h-tab="kesalahan" aria-selected="false">Buku Kesalahan</button>
+              <button type="button" role="tab" class="h-tab" data-h-tab="laporan" aria-selected="false">Laporan</button>
+            </div>
+            <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter Rentang Waktu">
+              <button type="button" class="h-range-btn" data-h-range="7d">7 hari</button>
+              <button type="button" class="h-range-btn" data-h-range="30d">30 hari</button>
+              <button type="button" class="h-range-btn" data-h-range="90d">90 hari</button>
+              <button type="button" class="h-range-btn active" data-h-range="all">Semua</button>
+            </div>
+          </div>
+
+          <div id="hasilStatusMsg" hidden class="la-card p-3.5 text-sm font-semibold"></div>
+
+          <!-- TAB 1: RINGKASAN -->
+          <section data-h-panel="ringkasan" class="grid gap-4">
+            <div id="ovKpiGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3"></div>
+
+            <div id="ovInsufficientNotice" hidden class="la-card p-4 text-xs md:text-sm" style="border-color:var(--gold)"></div>
+
+            <div class="grid lg:grid-cols-3 gap-4">
+              <div class="la-card p-5 lg:col-span-2">
+                <h2 class="text-base font-extrabold m-0 mb-1">Perkembangan Skor (Skala Sebanding)</h2>
+                <p class="text-xs m-0 mb-3" style="color:var(--muted)">Hanya membandingkan percobaan dari program dan skala penilaian yang sama.</p>
+                <div id="ovTrendChart" class="w-full overflow-x-auto"></div>
+              </div>
+              <div class="la-card p-5 flex flex-col gap-3">
+                <h2 class="text-base font-extrabold m-0">Progres Target Pribadi</h2>
+                <div id="ovTargetBox" class="grid gap-3"></div>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="la-card p-5">
+                <h2 class="text-base font-extrabold m-0 mb-2">Distribusi Jawaban</h2>
+                <p class="text-xs m-0 mb-3" style="color:var(--muted)">Jawaban bernilai positif pada soal berbobot (TKP / Manajerial / Soskul / Wawancara) dipisahkan dari salah biasa.</p>
+                <div id="ovDistChart"></div>
+              </div>
+              <div class="la-card p-5">
+                <h2 class="text-base font-extrabold m-0 mb-2">Aktivitas Belajar Mingguan (WIB)</h2>
+                <p class="text-xs m-0 mb-3" style="color:var(--muted)">Jumlah soal dikerjakan dalam 7 hari terakhir.</p>
+                <div id="ovWeeklyChart"></div>
+              </div>
+            </div>
+
+            <div class="la-card p-5">
+              <h2 class="text-base font-extrabold m-0 mb-3">Rekomendasi Belajar Terarah</h2>
+              <div id="ovRecList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+            </div>
+
+            <div class="la-card p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-base font-extrabold m-0">Aktivitas Terbaru</h2>
+                <button type="button" class="la-btn la-btn-sm" data-goto-tab="ujian">Lihat Riwayat Ujian</button>
+              </div>
+              <div id="ovRecentList" class="grid gap-2"></div>
+            </div>
+          </section>
+
+          <!-- TAB 2: RIWAYAT LATIHAN -->
+          <section data-h-panel="latihan" hidden class="grid gap-4">
+            <div class="la-card p-4 filter-bar grid sm:grid-cols-2 lg:grid-cols-4 gap-2">
+              <input id="latSearch" type="search" class="la-input" placeholder="Cari judul latihan…">
+              <select id="latCategory" class="la-input">
+                <option value="all">Semua Kategori</option>
+                <option value="TWK">TWK</option>
+                <option value="TIU">TIU</option>
+                <option value="TKP">TKP</option>
+                <option value="Kompetensi Teknis">Kompetensi Teknis</option>
+                <option value="Manajerial">Manajerial</option>
+                <option value="Sosial Kultural">Sosial Kultural</option>
+                <option value="Wawancara">Wawancara</option>
+              </select>
+              <select id="latSort" class="la-input">
+                <option value="latest">Terbaru</option>
+                <option value="highest">Nilai Tertinggi</option>
+                <option value="lowest">Nilai Terendah</option>
+              </select>
+              <button id="latApplyBtn" type="button" class="la-btn la-btn-primary">Terapkan Filter</button>
+            </div>
+            <div class="la-card overflow-hidden">
+              <div class="hidden md:block overflow-x-auto">
+                <table class="w-full text-left text-sm border-collapse">
+                  <thead>
+                    <tr class="border-b text-xs uppercase" style="border-color:var(--line);color:var(--muted);background:var(--bg)">
+                      <th class="p-3">Latihan / Tanggal (WIB)</th>
+                      <th class="p-3">Soal</th>
+                      <th class="p-3">Skor</th>
+                      <th class="p-3">Durasi</th>
+                      <th class="p-3 text-right">Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="latTableBody"></tbody>
+                </table>
+              </div>
+              <div id="latMobileList" class="md:hidden grid gap-2 p-3"></div>
+            </div>
+            <div id="latPagination" class="flex items-center justify-between gap-2 text-xs font-semibold"></div>
+          </section>
+
+          <!-- TAB 3: RIWAYAT UJIAN -->
+          <section data-h-panel="ujian" hidden class="grid gap-4">
+            <div class="la-card p-4 filter-bar grid sm:grid-cols-2 lg:grid-cols-4 gap-2">
+              <input id="ujSearch" type="search" class="la-input" placeholder="Cari judul atau kode ujian…">
+              <select id="ujRange" class="la-input">
+                <option value="all">Semua Waktu</option>
+                <option value="7d">7 hari terakhir</option>
+                <option value="30d">30 hari terakhir</option>
+                <option value="month">Bulan ini</option>
+              </select>
+              <select id="ujSort" class="la-input">
+                <option value="latest">Terbaru</option>
+                <option value="highest">Nilai Tertinggi</option>
+                <option value="lowest">Nilai Terendah</option>
+                <option value="oldest">Terlama</option>
+              </select>
+              <button id="ujApplyBtn" type="button" class="la-btn la-btn-primary">Terapkan Filter</button>
+            </div>
+            <div class="la-card overflow-hidden">
+              <div class="hidden md:block overflow-x-auto">
+                <table class="w-full text-left text-sm border-collapse">
+                  <thead>
+                    <tr class="border-b text-xs uppercase" style="border-color:var(--line);color:var(--muted);background:var(--bg)">
+                      <th class="p-3">Ujian / Tanggal (WIB)</th>
+                      <th class="p-3">Program</th>
+                      <th class="p-3">Skor</th>
+                      <th class="p-3">Durasi</th>
+                      <th class="p-3 text-right">Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ujTableBody"></tbody>
+                </table>
+              </div>
+              <div id="ujMobileList" class="md:hidden grid gap-2 p-3"></div>
+            </div>
+            <div id="ujPagination" class="flex items-center justify-between gap-2 text-xs font-semibold"></div>
+          </section>
+
+          <!-- TAB 4: ANALISIS KEMAMPUAN (including Comparison Tool & Time Management) -->
+          <section data-h-panel="analisis" hidden class="grid gap-4">
+            <div id="programSpecificBox" class="la-card p-5"></div>
+
+            <div class="grid lg:grid-cols-2 gap-4">
+              <div class="la-card p-5">
+                <h2 class="text-base font-extrabold m-0 mb-2">Perbandingan Kategori</h2>
+                <div id="anBarChart"></div>
+              </div>
+              <div class="la-card p-5">
+                <h2 class="text-base font-extrabold m-0 mb-2">Radar Kompetensi</h2>
+                <div id="anRadarChart" class="flex flex-col items-center"></div>
+              </div>
+            </div>
+
+            <div class="la-card p-5">
+              <h2 class="text-base font-extrabold m-0 mb-1">Peta Penguasaan Topik</h2>
+              <p class="text-xs m-0 mb-3" style="color:var(--muted)">Hijau: Kuat (≥80%) · Kuning: Berkembang (60–79%) · Merah: Perlu Latihan (&lt;60%).</p>
+              <div id="anHeatmapGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+            </div>
+
+            <div class="la-card p-5">
+              <h2 class="text-base font-extrabold m-0 mb-2">Analisis Manajemen Waktu</h2>
+              <div id="anTimeBox"></div>
+            </div>
+
+            <!-- Score Comparison Sub-Panel (?tab=perbandingan scrolls here) -->
+            <div id="compareSection" class="la-card p-5 grid gap-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-extrabold m-0">Bandingkan Nilai (Skala Sebanding)</h2>
+                  <p class="text-xs m-0 mt-1" style="color:var(--muted)">Pilih 2–5 percobaan dari program dan skala penilaian yang sama. Skala CPNS, PPPK, dan Sekolah tidak dicampur.</p>
+                </div>
+                <button id="dlComparePdfBtn" type="button" hidden class="la-btn la-btn-sm la-btn-navy no-print">Unduh PDF Perbandingan</button>
+              </div>
+              <div id="comparePickList" class="grid sm:grid-cols-2 gap-2 max-h-64 overflow-y-auto"></div>
+              <div class="flex gap-2 flex-wrap">
+                <button id="runCompareBtn" type="button" class="la-btn la-btn-primary">Bandingkan Percobaan Terpilih</button>
+              </div>
+              <div id="compareResultBox" class="pt-1"></div>
+            </div>
+          </section>
+
+          <!-- TAB 5: BUKU KESALAHAN -->
+          <section data-h-panel="kesalahan" hidden class="grid gap-4">
+            <div class="la-card p-5 grid gap-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-extrabold m-0">Buku Kesalahan &amp; Ulasan Berkala</h2>
+                  <p class="text-xs m-0 mt-1" style="color:var(--muted)">Otomatis terdeduplikasi per soal dengan jadwal pengulangan H+1, H+3, H+7, H+14, dan H+30 (WIB).</p>
+                </div>
+                <a id="mistakeRetryAllLink" href="/latihan?mode=ulang" class="la-btn la-btn-sm la-btn-primary no-print">Ulangi Soal Belum Tepat</a>
+              </div>
+              <div id="mistakeSummaryStrip" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+              <div class="filter-bar grid sm:grid-cols-2 lg:grid-cols-4 gap-2 pt-1">
+                <input id="mstSearch" type="search" class="la-input" placeholder="Cari isi soal atau topik…">
+                <select id="mstCategory" class="la-input"><option value="all">Semua Kategori</option></select>
+                <select id="mstStatus" class="la-input">
+                  <option value="all">Semua Status</option>
+                  <option value="belum_dipelajari">Belum Dipelajari</option>
+                  <option value="perlu_diulang">Perlu Diulang</option>
+                  <option value="sudah_dipahami">Sudah Dipahami</option>
+                  <option value="dikuasai">Dikuasai</option>
+                </select>
+                <button id="mstApplyBtn" type="button" class="la-btn la-btn-navy">Filter</button>
+              </div>
+            </div>
+            <div id="mistakeListBox" class="grid gap-3"></div>
+          </section>
+
+          <!-- TAB 6: LAPORAN & RENCANA BELAJAR -->
+          <section data-h-panel="laporan" hidden class="grid gap-4">
+            <!-- Configurable 7/14/30-Day Personal Learning Plan -->
+            <div class="la-card p-5 grid gap-3">
+              <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <h2 class="text-base font-extrabold m-0">Rencana Belajar Pribadi (7 / 14 / 30 Hari)</h2>
+                  <p class="text-xs m-0 mt-1" style="color:var(--muted)">Disusun otomatis dan deterministik dari topik terlemah serta jadwal ulasan Buku Kesalahan.</p>
+                </div>
+                <div class="flex flex-wrap gap-2 items-center no-print">
+                  <select id="planDurationSel" class="la-input text-xs font-bold" style="width:auto">
+                    <option value="7">7 Hari</option>
+                    <option value="14">14 Hari</option>
+                    <option value="30">30 Hari</option>
+                  </select>
+                  <select id="planMinutesSel" class="la-input text-xs font-bold" style="width:auto">
+                    <option value="20">20 mnt/hari</option>
+                    <option value="30" selected>30 mnt/hari</option>
+                    <option value="45">45 mnt/hari</option>
+                    <option value="60">60 mnt/hari</option>
+                  </select>
+                  <button id="planGenerateBtn" type="button" class="la-btn la-btn-sm la-btn-primary">Buat / Perbarui</button>
+                  <button id="planPauseBtn" type="button" class="la-btn la-btn-sm">Jeda</button>
+                </div>
+              </div>
+              <div id="planMetaBar" class="text-xs font-semibold" style="color:var(--muted)"></div>
+              <div id="planDaysList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-96 overflow-y-auto pr-1"></div>
+            </div>
+
+            <!-- PDF Report Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:var(--em-soft);color:var(--em)">Gratis &amp; Premium</span>
+                <h3 class="text-base font-extrabold m-0">Ringkasan Nilai (1 Halaman A4)</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Identitas peserta, skor utama, rincian kategori, kekuatan/kelemahan, dan rekomendasi.</p>
+                <button type="button" class="la-btn la-btn-primary" data-dl-report="ringkasan">Pilih Ujian &amp; Unduh</button>
+              </article>
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:#fff8e6;color:#7a5400">Premium</span>
+                <h3 class="text-base font-extrabold m-0">Rapor Analisis Lengkap (3 Hal+)</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Halaman 1 Ringkasan, Halaman 2 Grafik &amp; Waktu, Halaman 3 Rencana &amp; Jadwal H+1–H+30, plus lampiran ulasan opsional.</p>
+                <button type="button" class="la-btn la-btn-navy" data-dl-report="lengkap">Unduh Analisis Lengkap</button>
+              </article>
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:#fff8e6;color:#7a5400">Premium</span>
+                <h3 class="text-base font-extrabold m-0">Laporan Perbandingan Nilai</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Bandingkan dua percobaan sebanding: selisih poin, kenaikan kategori, dan perubahan waktu.</p>
+                <button type="button" class="la-btn la-btn-navy" data-goto-compare="1">Pilih di Bandingkan Nilai</button>
+              </article>
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:#fff8e6;color:#7a5400">Premium</span>
+                <h3 class="text-base font-extrabold m-0">Rapor Belajar Mingguan</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Rekap 7 hari terakhir: hari aktif, rata-rata nilai, jumlah soal, grafik tren, dan daftar sesi.</p>
+                <button type="button" class="la-btn la-btn-navy" data-dl-report="mingguan">Unduh Rapor Mingguan</button>
+              </article>
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:#fff8e6;color:#7a5400">Premium</span>
+                <h3 class="text-base font-extrabold m-0">Rapor Belajar Bulanan</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Rekap 30 hari terakhir untuk evaluasi konsistensi menuju hari evaluasi.</p>
+                <button type="button" class="la-btn la-btn-navy" data-dl-report="bulanan">Unduh Rapor Bulanan</button>
+              </article>
+              <article class="la-card p-5 flex flex-col gap-3">
+                <span class="la-tag self-start" style="background:var(--em-soft);color:var(--em)">Gratis &amp; Premium</span>
+                <h3 class="text-base font-extrabold m-0">Rapor Belajar Sekolah</h3>
+                <p class="text-xs m-0 flex-1 leading-relaxed" style="color:var(--muted)">Laporan ramah anak &amp; orang tua untuk SD/MI, SMP/MTs, SMA/MA, SMK (bukan transkrip resmi).</p>
+                <a href="/api/reports/school-pdf?period=semua" target="_blank" rel="noopener" class="la-btn">Unduh Rapor Sekolah</a>
+              </article>
+            </div>
+
+            <div class="la-card p-5 flex flex-wrap items-center justify-between gap-3 no-print">
+              <div>
+                <h3 class="text-sm font-extrabold m-0">Contoh Format Rapor PDF (Data Demonstrasi)</h3>
+                <p class="text-xs m-0 mt-1" style="color:var(--muted)">Diberi watermark jelas sebagai contoh pratinjau tampilan rapor A4 LulusAja (bukan data peserta asli).</p>
+              </div>
+              <a href="/api/reports/sample-pdf" target="_blank" rel="noopener" class="la-btn">Unduh Contoh PDF</a>
+            </div>
+          </section>
+        </div>
+
+        <!-- Dedicated Single Attempt Detail View (/hasil?attempt=<id>) -->
+        <section id="attemptDetailView" hidden class="grid gap-4"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- PDF Download Modal -->
+  <dialog id="pdfModal" aria-labelledby="pdfModalTitle">
+    <div class="grid gap-3">
+      <div class="flex items-center justify-between">
+        <h2 id="pdfModalTitle" class="text-base font-extrabold m-0">Unduh Rapor PDF (A4)</h2>
+        <button id="pdfModalClose" type="button" class="la-btn la-btn-sm px-3" aria-label="Tutup">×</button>
+      </div>
+      <div class="grid gap-2 text-sm">
+        <label class="font-bold text-xs" for="pdfTypeSelect">Jenis Laporan</label>
+        <select id="pdfTypeSelect" class="la-input">
+          <option value="ringkasan">Ringkasan Nilai — 1 Halaman A4 (Gratis &amp; Premium)</option>
+          <option value="lengkap">Rapor Analisis Lengkap — 3 Halaman A4 (Premium)</option>
+          <option value="mingguan">Rapor Belajar Mingguan (Premium)</option>
+          <option value="bulanan">Rapor Belajar Bulanan (Premium)</option>
+        </select>
+        <label class="flex items-center gap-2 text-xs font-semibold cursor-pointer mt-1">
+          <input id="pdfIncludeReviewCheck" type="checkbox"> Sertakan lampiran ulasan soal (untuk Rapor Lengkap)
+        </label>
+        <label class="flex items-center gap-2 text-xs font-semibold cursor-pointer">
+          <input id="pdfBwCheck" type="checkbox"> Versi Hemat Tinta (Hitam Putih)
+        </label>
+      </div>
+      <div id="pdfModalStatus" hidden class="p-3 rounded-xl text-xs font-semibold"></div>
+      <div class="flex gap-2 justify-end pt-2">
+        <button id="pdfCancelBtn" type="button" class="la-btn">Batal</button>
+        <button id="pdfDownloadConfirmBtn" type="button" class="la-btn la-btn-primary">Unduh PDF Sekarang</button>
+      </div>
+    </div>
+  </dialog>
+
+  <nav id="laBottomNav" class="la-bottom-nav no-print" aria-label="Navigasi Bawah"></nav>
+
+  <script type="module" src="/assets/js/firebase-client.js"></script>
+  <script src="/assets/js/app-nav.js"></script>
+  <script defer src="/assets/js/hasil-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,524 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---- Hardened Global Primitives ----
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrapOwner() {
+      return isVerified()
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'safrizalalal1998@gmail.com';
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        isBootstrapOwner()
+        || exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isSelf(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isOwnerDoc(data) {
+      return isSignedIn() && data.ownerId is string && data.ownerId == request.auth.uid;
+    }
+
+    // ---- Validation Blueprints (no existing()/diff() inside helpers) ----
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'program', 'role', 'schemaVersion', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'photoURL', 'program', 'programCode', 'role', 'schemaVersion', 'createdAt', 'updatedAt', 'lastLoginAt'])
+        && data.uid is string && data.uid == userId && data.uid.size() >= 1 && data.uid.size() <= 128 && data.uid.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120))
+        && (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 500))
+        && data.program is string && data.program in ['', 'cpns', 'pppk', 'school']
+        && (!('programCode' in data) || (data.programCode is string && data.programCode.size() <= 32))
+        && data.role is string && data.role in ['participant', 'student', 'teacher', 'institution_manager', 'admin', 'super_admin']
+        && data.schemaVersion is int && data.schemaVersion >= 1 && data.schemaVersion <= 10
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp
+        && (!('lastLoginAt' in data) || data.lastLoginAt is timestamp);
+    }
+
+    function isValidPortalRecord(data) {
+      return data.keys().hasAll(['ownerId', 'kind', 'docId', 'program', 'payload', 'version', 'schemaVersion', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'kind', 'docId', 'program', 'payload', 'version', 'schemaVersion', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.kind is string && data.kind in ['programProfile', 'attempt', 'studyGoal', 'group', 'schedule', 'eduClass', 'eduTask', 'eduMember', 'eduScore', 'eduResult']
+        && data.docId is string && data.docId.size() >= 1 && data.docId.size() <= 180
+        && data.program is string && data.program in ['cpns', 'pppk', 'school', 'shared']
+        && data.payload is map
+        && data.version is int && data.version >= 0 && data.version <= 1000000
+        && data.schemaVersion is int && data.schemaVersion >= 1 && data.schemaVersion <= 10
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPaymentOrder(data) {
+      return data.keys().hasAll(['orderId', 'ownerId', 'email', 'program', 'packId', 'scheduleId', 'gateway', 'merchantId', 'amount', 'monthly', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['orderId', 'ownerId', 'email', 'program', 'packId', 'scheduleId', 'gateway', 'merchantId', 'amount', 'monthly', 'status', 'reference', 'verifiedBy', 'expiresAt', 'createdAt', 'updatedAt'])
+        && data.orderId is string && data.orderId.size() >= 3 && data.orderId.size() <= 64 && data.orderId.matches('^[A-Z0-9\\-]+$')
+        && isValidId(data.ownerId)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && data.packId is string && data.packId.size() >= 1 && data.packId.size() <= 64
+        && data.scheduleId is string && data.scheduleId.size() >= 1 && data.scheduleId.size() <= 128
+        && data.gateway == 'qris-static'
+        && data.merchantId == 'ID1026521503486'
+        && data.amount is int && data.amount > 0 && data.amount <= 10000000
+        && data.monthly is bool
+        && data.status is string && data.status in ['Menunggu', 'Lunas', 'Dibatalkan', 'Kedaluwarsa']
+        && (!('reference' in data) || (data.reference is string && data.reference.size() <= 64))
+        && (!('verifiedBy' in data) || (data.verifiedBy is string && data.verifiedBy.size() <= 128))
+        && (!('expiresAt' in data) || (data.expiresAt is int && data.expiresAt >= 0))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidBookmark(data) {
+      return data.keys().hasAll(['ownerId', 'program', 'questionId', 'note', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'program', 'questionId', 'note', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && isValidId(data.questionId)
+        && data.note is string && data.note.size() <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidMistakeNote(data) {
+      return data.keys().hasAll(['ownerId', 'program', 'questionId', 'category', 'note', 'resolved', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'program', 'questionId', 'category', 'note', 'resolved', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && isValidId(data.questionId)
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 32
+        && data.note is string && data.note.size() <= 1000
+        && data.resolved is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidDailyProgress(data) {
+      return data.keys().hasAll(['ownerId', 'dayKey', 'answers', 'score', 'completed', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'dayKey', 'answers', 'score', 'completed', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.dayKey is string && data.dayKey.size() == 10 && data.dayKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && data.answers is list && data.answers.size() <= 10
+        && (data.answers.size() == 0 || data.answers[0] is int)
+        && data.score is int && data.score >= 0 && data.score <= 50
+        && data.completed is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudyPlan(data) {
+      return data.keys().hasAll(['ownerId', 'program', 'weeklyTarget', 'focusTopics', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'program', 'weeklyTarget', 'focusTopics', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && data.weeklyTarget is int && data.weeklyTarget >= 1 && data.weeklyTarget <= 20
+        && data.focusTopics is list && data.focusTopics.size() <= 10
+        && (data.focusTopics.size() == 0 || data.focusTopics[0] is string)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAuditLog(data) {
+      return data.keys().hasAll(['actorUid', 'action', 'targetId', 'outcome', 'meta', 'createdAt'])
+        && data.keys().hasOnly(['actorUid', 'action', 'targetId', 'outcome', 'meta', 'createdAt'])
+        && isValidId(data.actorUid)
+        && data.action is string && data.action.size() >= 1 && data.action.size() <= 80
+        && data.targetId is string && data.targetId.size() <= 128
+        && data.outcome is string && data.outcome in ['ok', 'denied', 'error']
+        && data.meta is string && data.meta.size() <= 500
+        && data.createdAt is timestamp;
+    }
+
+    function isValidEntitlement(data) {
+      return data.keys().hasAll(['ownerId', 'program', 'plan', 'legacyMax', 'expiresAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'program', 'plan', 'legacyMax', 'sourceOrderId', 'expiresAt', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.program == 'cpns'
+        && data.plan is string && data.plan in ['Gratis', 'Premium', 'Max']
+        && data.legacyMax is bool
+        && (!('sourceOrderId' in data) || (data.sourceOrderId is string && data.sourceOrderId.size() <= 64))
+        && data.expiresAt is int && data.expiresAt >= 0
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidQuestionKey(data) {
+      return data.keys().hasAll(['questionId', 'program', 'category', 'weights', 'explanation', 'updatedAt'])
+        && data.keys().hasOnly(['questionId', 'program', 'category', 'weights', 'explanation', 'updatedAt'])
+        && isValidId(data.questionId)
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 32
+        && data.weights is list && data.weights.size() == 5 && data.weights[0] is int
+        && data.explanation is string && data.explanation.size() <= 2000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAppSetting(data) {
+      return data.keys().hasAll(['key', 'value', 'updatedAt'])
+        && data.keys().hasOnly(['key', 'value', 'updatedAt'])
+        && isValidId(data.key)
+        && data.value is map
+        && data.updatedAt is timestamp;
+    }
+
+    // ---- Collection Rules ----
+    // 1. User profiles (PII strictly isolated to owner/admin; role cannot be self-escalated)
+    // Allows initial profile creation on email/password signup before email verification completes,
+    // while strictly locking role to participant/student and requiring verified email for all protected data.
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isSelf(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId)
+        && isSelf(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().role in ['participant', 'student']
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (!('lastLoginAt' in incoming()) || incoming().lastLoginAt == request.time);
+      allow update: if isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (!('lastLoginAt' in incoming()) || incoming().lastLoginAt == request.time)
+        && (
+          isAdmin()
+          || (
+            isSelf(userId)
+            && incoming().role == existing().role
+            && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'program', 'programCode', 'lastLoginAt', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // 2. Trusted Admin Registry (read self/admin only; no client writes)
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && (isSelf(adminId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update, delete: if false;
+    }
+
+    // 3. Persistent Portal Records (strictly owner-scoped)
+    match /portalRecords/{recordId} {
+      allow get: if isValidId(recordId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(recordId)
+        && isSignedIn()
+        && isValidPortalRecord(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(recordId)
+        && isSignedIn()
+        && isValidPortalRecord(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().kind == existing().kind
+        && incoming().docId == existing().docId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin()
+          || (
+            isOwnerDoc(existing())
+            && incoming().version == existing().version + 1
+            && incoming().diff(existing()).affectedKeys().hasOnly(['program', 'payload', 'version', 'schemaVersion', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(recordId) && isAdmin();
+    }
+
+    // 4. Static QRIS Payment Orders (Rp150.000 server-priced pending create; admin-only verification; terminal lock on Lunas)
+    match /paymentOrders/{orderId} {
+      allow get: if isValidId(orderId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(orderId)
+        && isVerified()
+        && isValidPaymentOrder(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().orderId == orderId
+        && incoming().program == 'cpns'
+        && incoming().packId == 'nv01'
+        && incoming().amount == 150000
+        && incoming().monthly == true
+        && incoming().status == 'Menunggu'
+        && !('reference' in incoming())
+        && !('verifiedBy' in incoming())
+        && !('expiresAt' in incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(orderId)
+        && isAdmin()
+        && isValidPaymentOrder(incoming())
+        && incoming().orderId == existing().orderId
+        && incoming().ownerId == existing().ownerId
+        && incoming().amount == existing().amount
+        && incoming().packId == existing().packId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && existing().status == 'Menunggu'
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'reference', 'verifiedBy', 'expiresAt', 'updatedAt']);
+      allow delete: if false;
+    }
+
+    // 5. Authoritative Subscription Entitlements (owner read-only; admin-only writes)
+    match /entitlements/{userId} {
+      allow get: if isValidId(userId) && (isSelf(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isValidId(userId)
+        && isAdmin()
+        && isValidEntitlement(incoming())
+        && incoming().ownerId == userId
+        && incoming().updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    // 6. Restricted Answer Keys (never exposed to non-admin clients)
+    match /questionKeys/{questionId} {
+      allow get: if isValidId(questionId) && isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isValidId(questionId)
+        && isAdmin()
+        && isValidQuestionKey(incoming())
+        && incoming().questionId == questionId
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(questionId) && isAdmin();
+    }
+
+    // 7. Bookmarks (owner-scoped)
+    match /bookmarks/{bookmarkId} {
+      allow get: if isValidId(bookmarkId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(bookmarkId)
+        && isSignedIn()
+        && isValidBookmark(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(bookmarkId)
+        && isSignedIn()
+        && isValidBookmark(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().questionId == existing().questionId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (isAdmin() || (isOwnerDoc(existing()) && incoming().diff(existing()).affectedKeys().hasOnly(['note', 'updatedAt'])));
+      allow delete: if isValidId(bookmarkId) && (isOwnerDoc(existing()) || isAdmin());
+    }
+
+    // 8. Mistake Notebook (owner-scoped)
+    match /mistakeNotes/{noteId} {
+      allow get: if isValidId(noteId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(noteId)
+        && isSignedIn()
+        && isValidMistakeNote(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(noteId)
+        && isSignedIn()
+        && isValidMistakeNote(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().questionId == existing().questionId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (isAdmin() || (isOwnerDoc(existing()) && incoming().diff(existing()).affectedKeys().hasOnly(['note', 'resolved', 'updatedAt'])));
+      allow delete: if isValidId(noteId) && (isOwnerDoc(existing()) || isAdmin());
+    }
+
+    // 9. Daily Progress (owner-scoped)
+    match /dailyProgress/{progressId} {
+      allow get: if isValidId(progressId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(progressId)
+        && isSignedIn()
+        && isValidDailyProgress(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(progressId)
+        && isSignedIn()
+        && isValidDailyProgress(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().dayKey == existing().dayKey
+        && incoming().updatedAt == request.time
+        && (isAdmin() || (isOwnerDoc(existing()) && !existing().completed && incoming().diff(existing()).affectedKeys().hasOnly(['answers', 'score', 'completed', 'updatedAt'])));
+      allow delete: if false;
+    }
+
+    // 10. Study Plan (owner-scoped)
+    match /studyPlans/{userId} {
+      allow get: if isValidId(userId) && (isSelf(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId)
+        && isSelf(userId)
+        && isValidStudyPlan(incoming())
+        && incoming().ownerId == userId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isSignedIn()
+        && isValidStudyPlan(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().updatedAt == request.time
+        && (isAdmin() || (isSelf(userId) && incoming().diff(existing()).affectedKeys().hasOnly(['program', 'weeklyTarget', 'focusTopics', 'updatedAt'])));
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // 11. Immutable Audit Logs (admin read & create-only; no update/delete)
+    match /auditLogs/{logId} {
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId)
+        && isAdmin()
+        && isValidAuditLog(incoming())
+        && incoming().actorUid == request.auth.uid
+        && incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+
+    // 12. Public App Settings (read-only metadata; admin-only writes)
+    match /appSettings/{settingId} {
+      allow get: if isValidId(settingId);
+      allow list: if false;
+      allow create, update: if isValidId(settingId)
+        && isAdmin()
+        && isValidAppSetting(incoming())
+        && incoming().key == settingId
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(settingId) && isAdmin();
+    }
+
+    // 13. Connectivity probe for startup testConnection()
+    match /test/{docId} {
+      allow get: if docId == 'connection';
+      allow list, create, update, delete: if false;
+    }
+
+    // 14. Account deletion requests (owner creates/reads own; admin manages; no client delete)
+    match /accountDeletionRequests/{requestId} {
+      allow get: if isValidId(requestId) && (isSelf(requestId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(requestId)
+        && isVerified()
+        && isSelf(requestId)
+        && incoming().keys().hasAll(['ownerId', 'email', 'status', 'reason', 'requestedAt'])
+        && incoming().keys().hasOnly(['ownerId', 'email', 'status', 'reason', 'requestedAt'])
+        && incoming().ownerId == request.auth.uid
+        && incoming().email is string && incoming().email.size() <= 254
+        && incoming().status == 'pending'
+        && incoming().reason is string && incoming().reason.size() <= 500
+        && incoming().requestedAt == request.time;
+      allow update: if isValidId(requestId)
+        && isAdmin()
+        && incoming().ownerId == existing().ownerId
+        && incoming().requestedAt == existing().requestedAt
+        && incoming().status in ['pending', 'processing', 'completed', 'cancelled'];
+      allow delete: if false;
+    }
+
+    // 15. Public CMS Site Content (public get for 'site'; admin-only writes)
+    match /cmsContent/{docId} {
+      allow get: if isValidId(docId) && (docId == 'site' || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isValidId(docId)
+        && isAdmin()
+        && incoming().updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    // 16. Discount Vouchers (admin read/write only)
+    match /vouchers/{code} {
+      allow get, list: if isAdmin();
+      allow create, update: if isValidId(code)
+        && isAdmin()
+        && incoming().code == code
+        && incoming().program == 'cpns'
+        && incoming().packId == 'nv01'
+        && incoming().discountAmount is int
+        && incoming().discountAmount > 0
+        && incoming().discountAmount < 150000
+        && incoming().maxUses is int
+        && incoming().maxUses >= 1
+        && incoming().usedCount is int
+        && incoming().usedCount >= 0
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(code) && isAdmin();
+    }
+
+    // 17. Spaced-Review Queue (H+1 / H+3 / H+7; strictly owner-scoped)
+    match /reviewQueue/{itemId} {
+      allow get: if isValidId(itemId) && (isOwnerDoc(existing()) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
+      allow create: if isValidId(itemId)
+        && isSignedIn()
+        && incoming().ownerId == request.auth.uid
+        && incoming().program in ['cpns', 'pppk', 'school']
+        && incoming().questionId is string && incoming().questionId.size() >= 1 && incoming().questionId.size() <= 96
+        && incoming().status in ['due', 'scheduled', 'mastered']
+        && incoming().stage is int && incoming().stage >= 0 && incoming().stage <= 3
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(itemId)
+        && isSignedIn()
+        && incoming().ownerId == existing().ownerId
+        && incoming().program == existing().program
+        && incoming().questionId == existing().questionId
+        && incoming().status in ['due', 'scheduled', 'mastered']
+        && incoming().stage is int && incoming().stage >= 0 && incoming().stage <= 3
+        && incoming().updatedAt == request.time
+        && (isOwnerDoc(existing()) || isAdmin());
+      allow delete: if isValidId(itemId) && (isOwnerDoc(existing()) || isAdmin());
+    }
+
+    // 18. Custom Question Bank Items (editorial workflow; admin-only full access to prevent key leak)
+    match /questionItems/{qId} {
+      allow get, list: if isAdmin();
+      allow create, update: if isValidId(qId)
+        && isAdmin()
+        && incoming().program in ['cpns', 'pppk', 'school']
+        && incoming().status in ['draft', 'in_review', 'published', 'archived']
+        && incoming().text is string && incoming().text.size() >= 15 && incoming().text.size() <= 2000
+        && incoming().options is list && incoming().options.size() >= 4 && incoming().options.size() <= 5
+        && incoming().weights is list && incoming().weights.size() == incoming().options.size()
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(qId) && isAdmin();
+    }
+
+    // 19. Payment Reference Locks (prevents duplicate QRIS reference reuse; admin-only)
+    match /paymentRefs/{refKey} {
+      allow get, list: if isAdmin();
+      allow create: if isValidId(refKey)
+        && isAdmin()
+        && incoming().orderId is string
+        && incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}
