@@ -4,12 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pusat Latihan Soal — LulusAja</title>
-  <meta name="description" content="Pusat latihan soal interaktif CPNS, PPPK, dan Sekolah: 12 mode latihan, pembahasan bertingkat, buku kesalahan, soal favorit, catatan pribadi, dan ringkasan sesi tunggal.">
+  <meta name="description" content="Pusat latihan soal interaktif CPNS, PPPK, dan Sekolah: 16 mode latihan, pembahasan bertingkat, penyimpanan otomatis, buku kesalahan, soal favorit, dan ringkasan sesi tunggal.">
   <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/cat3-theme.css">
 </head>
 <body class="pb-24 lg:pb-10">
   <div id="laAppShell" class="la-shell">
@@ -17,63 +18,84 @@
     <div class="min-w-0 flex flex-col">
       <header id="laTopbar" class="la-topbar"></header>
       <main class="max-w-6xl w-full mx-auto px-4 md:px-6 py-5 grid gap-4">
-        <div id="latAlert" hidden class="la-card p-3 text-xs font-semibold"></div>
+        <div id="latAlert" hidden class="la-card p-3 text-xs font-semibold" role="status"></div>
 
-        <!-- Practice Center Hub & Builder -->
-        <section id="latConfigCard" class="la-card p-5 grid gap-4">
+        <!-- Unfinished Practice Resume Banner -->
+        <section id="latResumeBanner" hidden class="cat-resume-card" aria-label="Sesi latihan belum selesai"></section>
+
+        <!-- Practice Center Hub (Simplified, beginner-friendly) -->
+        <section id="latConfigCard" class="la-card p-5 md:p-6 grid gap-5">
           <div class="flex flex-wrap items-start justify-between gap-3">
-            <div>
-              <h1 class="text-xl md:text-2xl font-extrabold m-0">Pusat Latihan Interaktif</h1>
-              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Satu sesi latihan dicatat sebagai satu riwayat utuh — lengkap dengan umpan balik langsung dan ulasan soal keliru.</p>
+            <div class="min-w-0">
+              <h1 class="text-xl md:text-2xl font-extrabold m-0">Latihan Interaktif</h1>
+              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Pilih fokus materi lalu mulai berlatih. Pembahasan muncul langsung setelah kamu menekan Periksa.</p>
             </div>
-            <select id="latProgSwitch" class="la-btn la-btn-sm" aria-label="Pilih Program">
-              <option value="cpns">CPNS</option>
-              <option value="pppk">PPPK</option>
-              <option value="school">Sekolah</option>
-            </select>
+            <div class="flex items-center gap-2 shrink-0">
+              <select id="latProgSwitch" class="la-btn la-btn-sm" aria-label="Pilih Program">
+                <option value="cpns">CPNS</option>
+                <option value="pppk">PPPK</option>
+                <option value="school">Sekolah</option>
+              </select>
+            </div>
           </div>
 
-          <div id="latModesGrid" class="flex flex-wrap gap-1.5"></div>
-
-          <form id="latStartForm" class="grid grid-cols-2 md:grid-cols-6 gap-2.5 pt-2 border-t" style="border-color:var(--line)">
-            <label class="grid gap-1 text-xs font-bold">Kategori
-              <select id="latCategory" class="la-input text-xs"><option value="">Semua</option></select>
-            </label>
-            <label class="grid gap-1 text-xs font-bold">Topik (opsional)
-              <input id="latTopic" type="text" class="la-input text-xs" placeholder="Misal: Numerik">
-            </label>
-            <label class="grid gap-1 text-xs font-bold">Kesulitan
-              <select id="latDifficulty" class="la-input text-xs">
-                <option value="">Semua</option>
-                <option value="mudah">Mudah</option>
-                <option value="sedang">Sedang</option>
-                <option value="sulit">Sulit</option>
-              </select>
-            </label>
-            <label class="grid gap-1 text-xs font-bold">Jumlah Soal
-              <select id="latCount" class="la-input text-xs">
-                <option value="4">4 soal</option>
-                <option value="5">5 soal</option>
-                <option value="10" selected>10 soal</option>
-                <option value="20">20 soal (Premium)</option>
-              </select>
-            </label>
-            <label class="grid gap-1 text-xs font-bold">Timer (opsional)
-              <select id="latTimerMin" class="la-input text-xs">
-                <option value="">Tanpa timer</option>
-                <option value="5">5 menit</option>
-                <option value="10">10 menit</option>
-                <option value="15">15 menit</option>
-                <option value="30">30 menit</option>
-              </select>
-            </label>
-            <div class="col-span-2 md:col-span-1 flex items-end">
-              <button type="submit" class="la-btn la-btn-primary w-full text-sm">Mulai Sesi</button>
+          <form id="latStartForm" class="grid gap-4">
+            <div class="grid gap-2">
+              <span class="text-xs font-extrabold" style="color:var(--muted)">1. Pilih Fokus Materi</span>
+              <div id="latCategoryPills" class="flex flex-wrap gap-2" role="radiogroup" aria-label="Pilih fokus materi"></div>
+              <select id="latCategory" class="la-input text-xs" hidden aria-hidden="true"><option value="">Semua</option></select>
             </div>
+
+            <div class="flex flex-wrap items-end justify-between gap-3 pt-2 border-t" style="border-color:var(--line)">
+              <div class="grid gap-1.5">
+                <label class="text-xs font-extrabold" style="color:var(--muted)" for="latCount">2. Jumlah Soal</label>
+                <div class="flex flex-wrap items-center gap-2">
+                  <select id="latCount" class="la-input text-sm font-bold w-auto min-w-[150px]">
+                    <option value="5">5 soal (cepat)</option>
+                    <option value="10" selected>10 soal</option>
+                    <option value="20">20 soal · Premium</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="la-btn la-btn-primary px-6 text-sm w-full sm:w-auto">Mulai Latihan</button>
+            </div>
+
+            <details class="pt-2 border-t text-xs" style="border-color:var(--line)">
+              <summary class="cursor-pointer font-bold select-none" style="color:var(--muted)">Pengaturan tambahan (opsional)</summary>
+              <div class="grid sm:grid-cols-3 gap-3 pt-3">
+                <label class="grid gap-1 text-xs font-bold">Topik spesifik
+                  <input id="latTopic" type="text" class="la-input text-xs" placeholder="Misal: Silogisme, Deret">
+                </label>
+                <label class="grid gap-1 text-xs font-bold">Tingkat kesulitan
+                  <select id="latDifficulty" class="la-input text-xs">
+                    <option value="">Semua tingkat</option>
+                    <option value="mudah">Mudah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="sulit">Sulit</option>
+                  </select>
+                </label>
+                <label class="grid gap-1 text-xs font-bold">Batas waktu
+                  <select id="latTimerMin" class="la-input text-xs">
+                    <option value="">Tanpa timer</option>
+                    <option value="5">5 menit</option>
+                    <option value="10">10 menit</option>
+                    <option value="15">15 menit</option>
+                    <option value="30">30 menit</option>
+                  </select>
+                </label>
+              </div>
+              <div id="latModesGrid" class="hidden" aria-hidden="true"></div>
+            </details>
           </form>
+
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3 border-t text-xs font-bold" style="border-color:var(--line)">
+            <button type="button" id="latShortcutWrong" class="bg-transparent border-0 p-0 cursor-pointer underline-offset-4 hover:underline" style="color:var(--em)">Ulangi Soal Salah</button>
+            <button type="button" id="latShortcutFav" class="bg-transparent border-0 p-0 cursor-pointer underline-offset-4 hover:underline" style="color:var(--em)">Soal Tersimpan</button>
+            <a id="latShortcutExam" href="/ujian" class="no-underline underline-offset-4 hover:underline" style="color:var(--muted)">Mau simulasi berwaktu? Buka Try Out →</a>
+          </div>
         </section>
 
-        <!-- Active Single-Session Runner -->
+        <!-- Active Distraction-Free CAT 3.0 Runner -->
         <section id="latStage" hidden class="grid gap-4"></section>
 
         <!-- Final Single-Session Summary -->
@@ -83,6 +105,27 @@
   </div>
 
   <nav id="laBottomNav" class="la-bottom-nav" aria-label="Navigasi Bawah"></nav>
+
+  <!-- Mobile Palette Bottom Sheet -->
+  <dialog id="latPaletteSheet" class="cat-sheet" aria-label="Navigasi Nomor Soal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px">
+      <strong style="font-size:15px">Navigasi Nomor Soal</strong>
+      <button type="button" id="latSheetClose" class="cat-btn cat-btn-sm">Tutup</button>
+    </div>
+    <div id="latSheetBody" style="display:grid;gap:10px"></div>
+  </dialog>
+
+  <!-- Restart / Abandon Confirmation Dialog -->
+  <dialog id="latRestartDlg" aria-labelledby="latRestartTitle">
+    <div class="grid gap-3">
+      <h2 id="latRestartTitle" class="text-lg font-extrabold m-0">Mulai ulang latihan?</h2>
+      <p class="text-sm m-0" style="color:var(--muted)">Sesi latihan yang belum selesai ini akan ditutup tanpa menghapus riwayat sesi yang sudah pernah selesai.</p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" id="latRestartCancel" class="la-btn la-btn-sm">Batal</button>
+        <button type="button" id="latRestartConfirm" class="la-btn la-btn-sm la-btn-primary">Ya, Mulai Ulang</button>
+      </div>
+    </div>
+  </dialog>
 
   <dialog id="latReportDialog" aria-labelledby="latReportTitle">
     <form id="latReportForm" class="grid gap-3">
@@ -106,8 +149,24 @@
     </form>
   </dialog>
 
-  <script type="module" src="/assets/js/firebase-client.js"></script>
-  <script defer src="/assets/js/app-nav.js"></script>
+  <!-- Free 10-Question Limit Upgrade Dialog (Pricing 2.0) -->
+  <dialog id="latFreeLimitDlg" aria-labelledby="latFreeLimitTitle">
+    <div class="grid gap-3 max-w-md">
+      <div class="text-xs font-extrabold uppercase tracking-wider" style="color:var(--em)">Batas Paket Gratis Tercapai</div>
+      <h2 id="latFreeLimitTitle" class="text-lg font-extrabold m-0">Lanjutkan Perjalanan Belajarmu</h2>
+      <p id="latFreeLimitMsg" class="text-sm m-0 leading-relaxed" style="color:var(--muted)">Kamu sudah menyelesaikan 10 soal gratis. Lanjutkan perjalanan belajarmu dengan Premium untuk membuka lebih banyak latihan.</p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <button type="button" id="latFreeLimitUpgrade" class="la-btn la-btn-sm la-btn-primary">Lihat Keuntungan Premium</button>
+        <button type="button" id="latFreeLimitRepeat" class="la-btn la-btn-sm">Ulangi Latihan Gratis</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/assets/js/firebase-client.js?v=20261230d"></script>
+  <script defer src="/assets/js/qris-modal.js?v=20261230d"></script>
+  <script defer src="/assets/js/cat-storage.js"></script>
+  <script defer src="/assets/js/cat-ui.js"></script>
+  <script defer src="/assets/js/app-nav.js?v=20261230d"></script>
   <script defer src="/assets/js/latihan-app.js"></script>
 </body>
 </html>

@@ -4,27 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ruang Ujian &amp; Simulasi CAT — LulusAja</title>
-  <meta name="description" content="Ruang ujian fokus LulusAja: simulasi CAT, tryout mandiri, mini tryout, tes diagnostik, timer server, autosave, dan pemulihan saat muat ulang.">
+  <meta name="description" content="Ruang ujian fokus LulusAja: simulasi CAT, tryout mandiri, mini tryout, tes diagnostik, timer server, autosave, tinjauan akhir, dan pemulihan saat muat ulang.">
   <link rel="icon" type="image/svg+xml" href="/assets/logos/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/cat3-theme.css">
 </head>
 <body class="pb-24 lg:pb-10">
   <div id="laAppShell" class="la-shell">
     <aside id="laSidebar" class="la-sidebar" aria-label="Menu Samping Utama"></aside>
     <div class="min-w-0 flex flex-col">
       <header id="laTopbar" class="la-topbar"></header>
-      <main class="max-w-6xl w-full min-w-0 mx-auto px-4 md:px-6 py-5 flex flex-col gap-4 box-border">
-        <div id="ujAlert" hidden class="la-card p-3 text-xs font-semibold"></div>
+      <main class="max-w-7xl w-full min-w-0 mx-auto px-4 md:px-6 py-5 flex flex-col gap-4 box-border">
+        <div id="ujAlert" hidden class="la-card p-3 text-xs font-semibold" role="status"></div>
 
-        <!-- Lobby View -->
-        <section id="ujLobby" class="grid gap-4 min-w-0 w-full max-w-full">
-          <div class="la-card p-4 md:p-5 flex flex-wrap items-center justify-between gap-3 min-w-0 max-w-full">
+        <!-- Lobby View (Clean & Focused) -->
+        <section id="ujLobby" class="grid gap-5 min-w-0 w-full max-w-full">
+          <div class="la-card p-5 flex flex-wrap items-center justify-between gap-3 min-w-0 max-w-full">
             <div class="min-w-0 flex-1">
-              <h1 class="text-xl md:text-2xl font-extrabold m-0">Ruang Ujian</h1>
-              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Navigasi otomatis disembunyikan selama ujian agar kamu tetap fokus. Jawaban tersimpan otomatis di server.</p>
+              <h1 class="text-xl md:text-2xl font-extrabold m-0">Try Out &amp; Ujian</h1>
+              <p class="text-xs md:text-sm m-0 mt-1" style="color:var(--muted)">Kerjakan Mini Try Out gratis setiap hari, atau buka simulasi CAT penuh dengan akun Premium.</p>
             </div>
             <select id="ujProgSwitch" class="la-btn la-btn-sm shrink-0" aria-label="Pilih Program">
               <option value="cpns">CPNS</option>
@@ -33,16 +34,20 @@
             </select>
           </div>
 
-          <div id="ujTabs" class="flex gap-1.5 overflow-x-auto pb-1 min-w-0 w-full max-w-full"></div>
-          <div id="ujReadiness" hidden class="la-card p-4 md:p-5 grid gap-3 min-w-0 max-w-full"></div>
-          <div id="ujActiveBanner" hidden class="la-card p-4 grid gap-2 min-w-0 max-w-full" style="border-color:var(--gold)"></div>
-          <div id="ujPackagesSection" hidden class="grid gap-3 min-w-0 w-full max-w-full"></div>
-          <div id="ujCatalog" class="grid md:grid-cols-2 lg:grid-cols-3 gap-3 min-w-0 w-full max-w-full"></div>
+          <div id="ujTabs" class="flex gap-2 overflow-x-auto pb-1 min-w-0 w-full max-w-full"></div>
+          <div id="ujActiveBanner" hidden class="cat-resume-card min-w-0 max-w-full" aria-label="Ujian masih berlangsung"></div>
+          <div id="ujFeaturedFree" class="min-w-0 w-full max-w-full"></div>
+          <div id="ujCatalog" class="grid md:grid-cols-2 lg:grid-cols-3 gap-3.5 min-w-0 w-full max-w-full"></div>
           <div id="ujExtraSection" class="grid gap-3 min-w-0 w-full max-w-full"></div>
+          <div id="ujReadiness" hidden class="la-card p-4 md:p-5 grid gap-3 min-w-0 max-w-full"></div>
+          <div id="ujPackagesSection" hidden class="grid gap-3 min-w-0 w-full max-w-full"></div>
         </section>
 
-        <!-- Active Focused Exam View -->
-        <section id="ujRunner" hidden class="grid lg:grid-cols-4 gap-4"></section>
+        <!-- Active Focused Exam View (CAT 04: 72% / 28% desktop layout) -->
+        <section id="ujRunner" hidden class="grid gap-4 w-full min-w-0"></section>
+
+        <!-- Pre-Submit Review Screen ("Tinjau Jawabanmu") -->
+        <section id="ujReview" hidden class="grid gap-4 w-full max-w-3xl mx-auto"></section>
 
         <!-- Post-Exam Verified Summary View -->
         <section id="ujSummary" hidden class="grid gap-4"></section>
@@ -51,6 +56,18 @@
   </div>
 
   <nav id="laBottomNav" class="la-bottom-nav" aria-label="Navigasi Bawah"></nav>
+
+  <!-- Mobile Palette Bottom Sheet (CAT 04) -->
+  <dialog id="ujPaletteSheet" class="cat-sheet" aria-label="Navigasi Nomor Soal Ujian">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px">
+      <strong style="font-size:15px">Navigasi Nomor Soal</strong>
+      <button type="button" id="ujSheetClose" class="cat-btn cat-btn-sm">Tutup</button>
+    </div>
+    <div id="ujSheetBody" style="display:grid;gap:10px"></div>
+    <div style="padding-top:12px">
+      <button type="button" id="ujSheetReviewBtn" class="cat-btn cat-btn-primary w-full">Tinjau Jawaban</button>
+    </div>
+  </dialog>
 
   <!-- Pre-exam confirmation dialog -->
   <dialog id="ujPreDlg" aria-labelledby="preTitle">
@@ -64,20 +81,35 @@
     </div>
   </dialog>
 
-  <!-- Submit confirmation dialog -->
+  <!-- Final Submit confirmation dialog (CAT 04 exact Indonesian copy) -->
   <dialog id="ujSubmitDlg" aria-labelledby="subTitle">
     <div class="grid gap-3">
-      <h2 id="subTitle" class="text-lg font-extrabold m-0">Kumpulkan Jawaban Ujian?</h2>
-      <p id="subBody" class="text-sm m-0" style="color:var(--muted)"></p>
+      <h2 id="subTitle" class="text-lg font-extrabold m-0">Yakin ingin mengumpulkan ujian?</h2>
+      <p id="subBody" class="text-sm m-0" style="color:var(--muted)">Setelah dikumpulkan, jawaban tidak dapat diubah kembali.</p>
       <div class="flex justify-end gap-2 pt-2">
-        <button type="button" id="subCancel" class="la-btn la-btn-sm">Kembali ke Soal</button>
+        <button type="button" id="subCancel" class="la-btn la-btn-sm">Kembali ke Ujian</button>
         <button type="button" id="subConfirm" class="la-btn la-btn-sm la-btn-primary">Ya, Kumpulkan</button>
       </div>
     </div>
   </dialog>
 
-  <script type="module" src="/assets/js/firebase-client.js"></script>
-  <script defer src="/assets/js/app-nav.js"></script>
+  <dialog id="ujFreeLimitDlg" aria-labelledby="ujFreeLimitTitle">
+    <div class="grid gap-3 max-w-md">
+      <div class="text-xs font-extrabold uppercase tracking-wider" style="color:var(--em)">Batas Paket Gratis Tercapai</div>
+      <h2 id="ujFreeLimitTitle" class="text-lg font-extrabold m-0">Lanjutkan Perjalanan Belajarmu</h2>
+      <p id="ujFreeLimitMsg" class="text-sm m-0 leading-relaxed" style="color:var(--muted)">Kamu sudah menyelesaikan 10 soal gratis. Lanjutkan perjalanan belajarmu dengan Premium untuk membuka lebih banyak latihan.</p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <button type="button" id="ujFreeLimitUpgrade" class="la-btn la-btn-sm la-btn-primary">Lihat Keuntungan Premium</button>
+        <button type="button" id="ujFreeLimitClose" class="la-btn la-btn-sm">Ulangi Latihan Gratis</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/assets/js/firebase-client.js?v=20261230d"></script>
+  <script defer src="/assets/js/qris-modal.js?v=20261230d"></script>
+  <script defer src="/assets/js/cat-storage.js"></script>
+  <script defer src="/assets/js/cat-ui.js"></script>
+  <script defer src="/assets/js/app-nav.js?v=20261230d"></script>
   <script defer src="/assets/js/ujian-app.js"></script>
 </body>
 </html>

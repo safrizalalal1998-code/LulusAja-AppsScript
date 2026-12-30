@@ -41,7 +41,7 @@
     );
   }
 
-  function renderContent() {
+  async function renderContent() {
     const box = $('akBody');
     const fbUser = window.LulusAjaFirebase && window.LulusAjaFirebase.getCurrentUser ? window.LulusAjaFirebase.getCurrentUser() : null;
 
@@ -79,27 +79,57 @@
           `</article></div>`;
         return;
       }
+      let livePp = null;
+      try {
+        const cfgRes = await fetch('/api/config/public', { cache: 'no-store' }).then((r) => r.json());
+        if (cfgRes && cfgRes.ok && cfgRes.config && cfgRes.config.programPricing) livePp = cfgRes.config.programPricing;
+      } catch (_) {}
+      const PRICING_MAP = {
+        cpns: { label: 'CPNS', priceNum: 50000, price: 'Rp50.000', daily: 'Setara sekitar Rp1.667 per hari (30 hari)', cta: 'Aktifkan Premium CPNS', items: ['Seluruh bank soal CPNS yang tersedia', 'Latihan TWK, TIU dan TKP', 'Simulasi CAT lengkap & pembahasan langkah demi langkah', 'Rotasi soal otomatis, latihan adaptif & buku kesalahan', 'Grafik nilai, rencana belajar & laporan PDF'] },
+        pppk: { label: 'PPPK', priceNum: 50000, price: 'Rp50.000', daily: 'Setara sekitar Rp1.667 per hari (30 hari)', cta: 'Aktifkan Premium PPPK', items: ['Bank soal PPPK yang tersedia', 'Kompetensi teknis, manajerial, sosial kultural & wawancara', 'Simulasi ujian PPPK & pembahasan lengkap', 'Rotasi soal otomatis, latihan adaptif & buku kesalahan', 'Rencana belajar personal & laporan PDF'] },
+        school: { label: 'Sekolah', priceNum: 100000, price: 'Rp100.000', daily: 'Setara sekitar Rp3.333 per hari (30 hari)', cta: 'Aktifkan Premium Sekolah', items: ['Materi sesuai jenjang SD/MI, SMP/MTs, SMA/MA & SMK', 'Mata pelajaran tersedia, latihan harian & kuis interaktif', 'Latihan matematika otomatis, soal bergambar & permainan edukatif', 'Persiapan ulangan & TKA sesuai jenjang', 'Rapor perkembangan orang tua & unduh PDF'] },
+      };
+      if (livePp) {
+        ['cpns', 'pppk', 'school'].forEach((k) => {
+          if (!livePp[k]) return;
+          PRICING_MAP[k].priceNum = Number(livePp[k].price || 0);
+          PRICING_MAP[k].price = livePp[k].priceLabel || PRICING_MAP[k].price;
+          PRICING_MAP[k].daily = livePp[k].dailyText || PRICING_MAP[k].daily;
+          PRICING_MAP[k].cta = livePp[k].ctaLabel || PRICING_MAP[k].cta;
+        });
+      }
+      const pr = PRICING_MAP[state.program] || PRICING_MAP.cpns;
+      const isFreeNow = pr.priceNum === 0;
+      const fmtLine = (k) => PRICING_MAP[k].priceNum === 0 ? 'Gratis' : `${PRICING_MAP[k].price}/bulan`;
       const waConfirm = encodeURIComponent(
-        `Halo Admin LulusAja, saya ingin konfirmasi pembayaran Premium (${state.program.toUpperCase()}).\n` +
+        `Halo Admin LulusAja, saya ingin konfirmasi pembayaran Premium ${pr.label} (${pr.price}/bulan).\n` +
         `Nama: ${(fbUser && fbUser.displayName) || '(isi nama)'}\n` +
         `Email: ${(fbUser && fbUser.email) || '(isi email)'}\n` +
         `QRIS: DANA Bisnis a.n. safrizal (NMID ID1026521503486)`
       );
+      const qrisSection = isFreeNow
+        ? `<section class="p-5 rounded-2xl border grid gap-2 text-sm" style="border-color:var(--em);background:#ecfdf5;color:#065f46">` +
+          `<h3 class="text-base font-extrabold m-0">Program ${esc(pr.label)} Sedang Digratiskan Sementara (Rp0)</h3>` +
+          `<p class="text-xs m-0 leading-relaxed">Kamu tidak perlu melakukan pembayaran QRIS saat ini. Langsung buka ruang belajar untuk mulai berlatih.</p>` +
+          `<a href="/dashboard?program=${esc(state.program)}" class="la-btn la-btn-sm la-btn-primary w-fit mt-1">Mulai Belajar Sekarang</a></section>`
+        : `<section class="p-5 rounded-2xl border grid md:grid-cols-[240px_1fr] gap-5 items-center" style="border-color:var(--em);background:var(--card)">` +
+          `<div class="mx-auto w-full max-w-[240px] p-2 rounded-xl border bg-white" style="border-color:#cbd5e1"><img src="/assets/aistudio/IMG-20261222-WA0019_1__7e8c4974.jpg" alt="QRIS DANA Bisnis a.n. safrizal NMID ID1026521503486" class="w-full h-auto block rounded-lg"></div>` +
+          `<div class="grid gap-2.5 text-sm">` +
+          `<span class="la-tag w-fit" style="background:#fef3c7;color:#92400e">QRIS DANA BISNIS RESMI</span>` +
+          `<h3 class="text-base md:text-lg font-extrabold m-0">Scan &amp; Bayar Langsung ke DANA a.n. safrizal</h3>` +
+          `<div class="text-xs grid gap-1" style="color:var(--muted)"><div>Merchant: <strong style="color:var(--ink)">safrizal (DANA Bisnis)</strong></div><div>NMID: <strong style="color:var(--ink)">ID1026521503486</strong></div><div>Nominal ${esc(pr.label)} Premium: <strong style="color:#047857">${esc(pr.price)} / bulan</strong></div></div>` +
+          `<p class="text-xs m-0 leading-relaxed" style="color:var(--muted)">Dana masuk langsung ke QRIS DANA Bisnis pemilik. Setelah transfer, kirim bukti pembayaran melalui WhatsApp agar status pesanan diverifikasi dari <strong>Menunggu</strong> menjadi <strong>Lunas</strong>.</p>` +
+          `<div class="flex flex-wrap gap-2 pt-1"><a href="https://wa.me/6281265028078?text=${waConfirm}" target="_blank" rel="noopener noreferrer" class="la-btn la-btn-sm la-btn-primary">Konfirmasi via WhatsApp</a><a href="/assets/aistudio/IMG-20261222-WA0019_1__7e8c4974.jpg" download="QRIS-DANA-LulusAja-safrizal.jpg" target="_blank" rel="noopener noreferrer" class="la-btn la-btn-sm">Unduh Gambar QRIS</a></div>` +
+          `</div></section>`;
       box.innerHTML =
         `<div class="grid gap-4"><h2 class="text-lg font-extrabold m-0">Paket dan Langganan</h2>` +
         `<div class="grid md:grid-cols-2 gap-3 items-stretch">` +
-        `<article class="p-5 rounded-2xl border flex flex-col gap-2.5" style="border-color:var(--line)"><span class="la-tag w-fit h-fit" style="background:var(--bg);color:var(--muted)">GRATIS</span><div class="text-2xl font-extrabold">Rp0 <span class="text-xs font-medium">/ tanpa batas</span></div><ul class="text-xs leading-relaxed pl-4 m-0 list-disc space-y-1" style="color:var(--muted)"><li>Maksimal 10 soal unik CPNS</li><li>Dashboard dasar &amp; materi belajar</li><li>Riwayat latihan &amp; Ringkasan PDF 1 halaman A4</li></ul></article>` +
-        `<article class="p-5 rounded-2xl border-2 flex flex-col gap-2.5" style="border-color:var(--em);background:var(--em-soft)"><span class="la-tag w-fit h-fit" style="background:var(--em);color:#fff">PREMIUM</span><div class="text-xs line-through" style="color:var(--muted)">Reguler Rp180.000 · Hemat Rp30.000 (~Rp5.000/hari)</div><div class="text-2xl font-extrabold" style="color:#065f46">Rp150.000 <span class="text-xs font-medium">/ bulan</span></div><ul class="text-xs leading-relaxed pl-4 m-0 list-disc space-y-1" style="color:#065f46"><li>Simulasi SKD lengkap 110 soal (100 menit)</li><li>Seluruh bank soal TWK, TIU, TKP &amp; pembahasan</li><li>Tes diagnostik 15 soal, kuis harian &amp; tantangan 3 menit</li><li>Analisis mendalam, Buku Kesalahan &amp; Rencana 7 Hari</li><li>Rapor Analisis Lengkap, Mingguan &amp; Bulanan PDF A4</li><li>Perpanjangan manual tanpa debit otomatis</li></ul><button type="button" data-la-open-qris="${esc(state.program)}" class="la-btn la-btn-sm la-btn-primary w-full mt-auto">Aktifkan / Perpanjang via QRIS DANA</button></article>` +
+        `<article class="p-5 rounded-2xl border flex flex-col gap-2.5" style="border-color:var(--line)"><span class="la-tag w-fit h-fit" style="background:var(--bg);color:var(--muted)">GRATIS</span><div class="text-2xl font-extrabold">Rp0 <span class="text-xs font-medium">/ tanpa batas</span></div><ul class="text-xs leading-relaxed pl-4 m-0 list-disc space-y-1" style="color:var(--muted)"><li>Maksimal 10 soal unik lintas seluruh program</li><li>Pembahasan soal &amp; penilaian otomatis</li><li>Progres belajar &amp; riwayat latihan dasar</li><li>Akses HP dan laptop</li></ul></article>` +
+        `<article class="p-5 rounded-2xl border-2 flex flex-col gap-2.5" style="border-color:#d4a028;background:linear-gradient(145deg,#fffbeb 0%,#fef3c7 55%,#fde68a 100%);color:#451a03"><span class="la-tag w-fit h-fit" style="background:linear-gradient(135deg,#d4a028,#b45309);color:#fff">★ PREMIUM · ${esc(pr.label.toUpperCase())}</span><div class="text-2xl font-extrabold" style="color:#451a03">${esc(pr.price)} <span class="text-xs font-medium" style="color:#78350f">${isFreeNow ? '/ promo sementara' : '/ bulan'}</span></div><div class="text-xs font-bold" style="color:#92400e">${esc(pr.daily)}</div><ul class="text-xs leading-relaxed pl-4 m-0 list-disc space-y-1" style="color:#5c3d00">${pr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><button type="button" data-la-open-qris="${esc(state.program)}" class="la-btn la-btn-sm la-btn-gold w-full mt-auto">${esc(pr.cta)}</button></article>` +
         `</div>` +
-        `<section class="p-5 rounded-2xl border grid md:grid-cols-[240px_1fr] gap-5 items-center" style="border-color:var(--em);background:var(--card)">` +
-        `<div class="mx-auto w-full max-w-[240px] p-2 rounded-xl border bg-white" style="border-color:#cbd5e1"><img src="/assets/aistudio/IMG-20261222-WA0019_1__7e8c4974.jpg" alt="QRIS DANA Bisnis a.n. safrizal NMID ID1026521503486" class="w-full h-auto block rounded-lg"></div>` +
-        `<div class="grid gap-2.5 text-sm">` +
-        `<span class="la-tag w-fit" style="background:#fef3c7;color:#92400e">QRIS DANA BISNIS RESMI</span>` +
-        `<h3 class="text-base md:text-lg font-extrabold m-0">Scan &amp; Bayar Langsung ke DANA a.n. safrizal</h3>` +
-        `<div class="text-xs grid gap-1" style="color:var(--muted)"><div>Merchant: <strong style="color:var(--ink)">safrizal (DANA Bisnis)</strong></div><div>NMID: <strong style="color:var(--ink)">ID1026521503486</strong></div><div>Nominal CPNS Premium: <strong style="color:#047857">Rp150.000 / bulan</strong></div></div>` +
-        `<p class="text-xs m-0 leading-relaxed" style="color:var(--muted)">Dana masuk langsung ke QRIS DANA Bisnis pemilik. Setelah transfer, kirim bukti pembayaran melalui WhatsApp agar status pesanan diverifikasi dari <strong>Menunggu</strong> menjadi <strong>Lunas</strong>.</p>` +
-        `<div class="flex flex-wrap gap-2 pt-1"><a href="https://wa.me/6281265028078?text=${waConfirm}" target="_blank" rel="noopener noreferrer" class="la-btn la-btn-sm la-btn-primary">Konfirmasi via WhatsApp</a><a href="/assets/aistudio/IMG-20261222-WA0019_1__7e8c4974.jpg" download="QRIS-DANA-LulusAja-safrizal.jpg" target="_blank" rel="noopener noreferrer" class="la-btn la-btn-sm">Unduh Gambar QRIS</a></div>` +
-        `</div></section></div>`;
+        `<p class="text-xs m-0" style="color:var(--muted)">Langganan berlaku terpisah per program: <strong>CPNS ${esc(fmtLine('cpns'))}</strong> · <strong>PPPK ${esc(fmtLine('pppk'))}</strong> · <strong>Sekolah ${esc(fmtLine('school'))}</strong>. Mengganti program tidak memindahkan akses Premium.</p>` +
+        qrisSection +
+        `</div>`;
       return;
     }
 

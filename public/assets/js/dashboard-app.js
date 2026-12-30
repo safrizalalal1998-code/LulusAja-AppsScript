@@ -100,10 +100,52 @@
     // A. Greeting
     $('dashProgIcon').src = (data.programMeta && data.programMeta.icon) || '/assets/logos/icon-cpns.svg';
     $('dashGreetTitle').textContent = `Halo, ${g.displayName || 'Peserta'}!`;
-    $('dashPlanBadge').textContent = g.planLabel || 'Gratis';
+    const planBadge = $('dashPlanBadge');
+    const isOwnerPremTop = Boolean(data.isOwnerPremium || (g.planLabel && g.planLabel.includes('Pemilik')));
+    planBadge.textContent = isOwnerPremTop
+      ? '★ Premium Pemilik — Aktif'
+      : (g.isPremium ? `★ ${g.planLabel || 'Premium'}` : (g.planLabel || 'Gratis'));
     if (g.isPremium) {
-      $('dashPlanBadge').style.background = '#fef3c7';
-      $('dashPlanBadge').style.color = '#92400e';
+      planBadge.style.background = 'linear-gradient(135deg,#fef3c7,#fde68a)';
+      planBadge.style.color = '#78350f';
+      planBadge.style.border = '1px solid #d4a028';
+      planBadge.style.fontWeight = '800';
+    } else {
+      planBadge.style.background = 'var(--em-soft)';
+      planBadge.style.color = 'var(--em)';
+      planBadge.style.border = '0';
+    }
+    const authBanner = $('dashAuthBanner');
+    if (authBanner && data.ownerVerificationNeeded && !data.isOwner) {
+      authBanner.hidden = false;
+      authBanner.style.borderColor = '#d4a028';
+      authBanner.style.background = '#fffbeb';
+      authBanner.innerHTML =
+        `<div class="min-w-0">` +
+        `<h2 class="text-sm md:text-base font-extrabold m-0" style="color:#78350f">Akun Pemilik Terdeteksi — Aktifkan Mode Admin &amp; Premium</h2>` +
+        `<p class="text-xs md:text-sm m-0 mt-1" style="color:#92400e">Masuk sekali dengan Google (otomatis terverifikasi) atau verifikasi email agar Mode Admin &amp; status <strong>Premium Pemilik — Aktif</strong> langsung aktif di semua halaman.</p>` +
+        `</div>` +
+        `<div class="flex gap-2 flex-wrap">` +
+        `<button type="button" id="dashGoogleOwnerBtn" class="la-btn la-btn-sm la-btn-primary">Masuk Google (Aktifkan)</button>` +
+        `<a href="/admin" class="la-btn la-btn-sm">Buka /admin</a>` +
+        `</div>`;
+      const dgb = $('dashGoogleOwnerBtn');
+      if (dgb) {
+        dgb.onclick = async () => {
+          dgb.disabled = true;
+          dgb.textContent = 'Menghubungkan…';
+          try {
+            if (window.LulusAjaFirebase && window.LulusAjaFirebase.signInWithGoogle) {
+              await window.LulusAjaFirebase.signInWithGoogle({ rememberMe: true });
+              window.location.reload();
+            } else {
+              window.location.href = '/admin';
+            }
+          } catch (_) {
+            window.location.href = '/admin';
+          }
+        };
+      }
     }
     if (g.premiumUntil) {
       $('dashExpBadge').hidden = false;
@@ -160,30 +202,121 @@
     const premDesc = $('dashPremDesc');
     const ctaBox = $('dashPremCtaBox');
     if (g.isPremium) {
+      const isOwnerAdmin = Boolean(data.isOwner || data.isAdmin);
+      const isOwnerPrem = Boolean(data.isOwnerPremium || (g.planLabel && g.planLabel.includes('Pemilik')));
       if (topUpBtn) topUpBtn.hidden = true;
       if (ownerNote) {
         ownerNote.hidden = false;
-        ownerNote.textContent = g.planLabel || 'Premium Aktif';
+        ownerNote.textContent = isOwnerPrem ? 'Premium Pemilik — Aktif' : (g.planLabel || 'Premium Aktif');
       }
-      if (premTitle) premTitle.textContent = g.planLabel && g.planLabel.includes('Pemilik') ? 'Premium Pemilik — Aktif' : 'Akun Premium Kamu Aktif';
-      if (premDesc) premDesc.textContent = 'Seluruh fasilitas simulasi SKD 110 soal, pembahasan lengkap, buku kesalahan, grafik skor, dan rapor PDF A4 sudah terbuka untukmu.';
+      if (premTitle) premTitle.textContent = isOwnerPrem ? 'Premium Pemilik — Aktif' : 'Akun Premium Kamu Aktif';
+      if (premDesc) premDesc.textContent = isOwnerPrem
+        ? 'Kamu sedang di Mode Peserta dengan akses Premium penuh otomatis untuk CPNS, PPPK, dan Sekolah — tanpa pembayaran. Pindah ke Mode Admin kapan saja untuk mengelola seluruh pengaturan aplikasi.'
+        : 'Seluruh fasilitas simulasi SKD 110 soal, pembahasan lengkap, buku kesalahan, grafik skor, dan rapor PDF A4 sudah terbuka untukmu.';
       if (ctaBox) {
+        ctaBox.style.borderColor = '#d4a028';
+        ctaBox.style.background = 'linear-gradient(145deg,#fffbeb 0%,#fef3c7 100%)';
         ctaBox.innerHTML =
-          `<div class="text-sm font-extrabold" style="color:#065f46">${esc(g.planLabel || 'Premium Aktif')}</div>` +
-          `<div class="text-xs" style="color:#4f6477">${g.premiumUntil ? `Masa aktif s.d. ${new Date(g.premiumUntil).toLocaleDateString('id-ID')}` : 'Akses penuh terbuka tanpa batas pembayaran.'}</div>` +
-          `<a href="/ujian?program=${esc(prog)}" class="la-btn la-btn-primary w-full">Mulai Simulasi Penuh</a>` +
-          `<a href="/hasil?program=${esc(prog)}" class="la-btn w-full">Lihat Hasil &amp; Rapor PDF</a>`;
+          `<div class="text-sm font-extrabold" style="color:#78350f">★ ${esc(isOwnerPrem ? 'Premium Pemilik — Aktif' : (g.planLabel || 'Premium Aktif'))}</div>` +
+          `<div class="text-xs" style="color:#92400e">${g.premiumUntil ? `Masa aktif s.d. ${new Date(g.premiumUntil).toLocaleDateString('id-ID')}` : 'Akses penuh terverifikasi tanpa batas pembayaran.'}</div>` +
+          `<a href="/ujian?program=${esc(prog)}" class="la-btn la-btn-gold w-full">Mulai Simulasi Penuh</a>` +
+          `<a href="/hasil?program=${esc(prog)}" class="la-btn w-full">Lihat Hasil &amp; Rapor PDF</a>` +
+          (isOwnerAdmin ? `<a href="/admin" class="la-btn la-btn-navy w-full">Buka Mode Admin</a>` : '');
       }
     } else {
+      const pp = data.programPricing || {
+        label: prog === 'pppk' ? 'PPPK' : (prog === 'school' ? 'Sekolah' : 'CPNS'),
+        priceLabel: prog === 'school' ? 'Rp100.000' : 'Rp50.000',
+        dailyText: prog === 'school' ? 'Setara sekitar Rp3.333 per hari (30 hari)' : 'Setara sekitar Rp1.667 per hari (30 hari)',
+        ctaLabel: prog === 'pppk' ? 'Aktifkan Premium PPPK' : (prog === 'school' ? 'Aktifkan Premium Sekolah' : 'Aktifkan Premium CPNS'),
+      };
+      const freeInfo = data.freeAllowance || { used: 0, limit: 10, remaining: 10 };
+      if (premDesc) {
+        premDesc.textContent = `Paket Gratis mencakup maksimal ${freeInfo.limit} soal unik lintas seluruh program (${freeInfo.used}/${freeInfo.limit} terpakai). Aktifkan ${pp.label} Premium (${pp.priceLabel}/bulan) untuk membuka seluruh latihan, rotasi soal otomatis, latihan adaptif, dan rapor PDF tanpa debit otomatis.`;
+      }
+      const pTag = $('dashPremTag');
+      const pPrice = $('dashPremPrice');
+      const pDaily = $('dashPremDaily');
+      if (pTag) pTag.textContent = `AKSES LENGKAP · ${pp.label.toUpperCase()}`;
+      if (pPrice) pPrice.textContent = pp.priceLabel;
+      if (pDaily) pDaily.textContent = `${pp.dailyText} · Perpanjangan manual`;
       if (topUpBtn) {
         topUpBtn.hidden = false;
         topUpBtn.onclick = () => window.LulusAjaQRIS && window.LulusAjaQRIS.open({ program: prog });
       }
       if (premBtn) {
-        premBtn.textContent = prog === 'cpns'
-          ? 'Aktifkan Premium · Scan QRIS DANA'
-          : `Lihat Premium ${prog.toUpperCase()} · QRIS DANA`;
+        premBtn.textContent = pp.ctaLabel;
         premBtn.onclick = () => window.LulusAjaQRIS && window.LulusAjaQRIS.open({ program: prog });
+      }
+    }
+
+    // A1. Active Unfinished Exams (highest priority — CAT 01 & CAT 05)
+    const activeExBox = $('secActiveExams');
+    const activeExams = Array.isArray(data.activeExams) ? data.activeExams : [];
+    if (activeExBox) {
+      if (activeExams.length > 0) {
+        activeExBox.hidden = false;
+        const fmtSec = (sec) => {
+          const s = Math.max(0, Math.round(Number(sec) || 0));
+          const p = (n) => String(n).padStart(2, '0');
+          return `${p(Math.floor(s / 3600))}:${p(Math.floor((s % 3600) / 60))}:${p(s % 60)}`;
+        };
+        activeExBox.innerHTML =
+          `<div style="display:grid;gap:8px;width:100%">` +
+          `<div style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--cat-amber)">Ujian masih berlangsung (${activeExams.length})</div>` +
+          activeExams.map((ex) =>
+            `<div class="flex flex-wrap items-center justify-between gap-2">` +
+            `<div><strong class="text-sm">${esc(ex.title)}</strong>` +
+            `<div class="text-xs" style="color:var(--cat-muted)">${ex.answeredCount}/${ex.totalQuestions} terjawab${ex.remainingSec !== null ? ` · Sisa waktu <strong style="font-variant-numeric:tabular-nums">${fmtSec(ex.remainingSec)}</strong>` : ''}</div></div>` +
+            `<a href="${esc(ex.href)}" class="cat-btn cat-btn-sm cat-btn-primary">Kembali ke Ujian</a></div>`
+          ).join('') +
+          `</div>`;
+      } else {
+        activeExBox.hidden = true;
+      }
+    }
+
+    // B0. Active Unfinished Practice Sessions (CAT 01 & CAT 05)
+    const activePrBox = $('secActivePractices');
+    const activePractices = Array.isArray(data.activePractices) ? data.activePractices : [];
+    if (activePrBox) {
+      if (activePractices.length > 0) {
+        activePrBox.hidden = false;
+        activePrBox.innerHTML =
+          `<div class="text-xs font-extrabold uppercase tracking-wider" style="color:var(--cat-accent)">Lanjutkan sesi sebelumnya?</div>` +
+          activePractices.slice(0, 2).map((prItem) =>
+            `<div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl border" style="border-color:var(--line)">` +
+            `<div class="min-w-0"><div class="text-sm font-extrabold">${esc(prItem.title)}</div>` +
+            `<div class="text-xs" style="color:var(--muted)">Soal ${(prItem.currentIndex || 0) + 1}/${prItem.totalQuestions} · ${prItem.answeredCount} terjawab</div></div>` +
+            `<div class="flex flex-wrap gap-2">` +
+            `<a href="${esc(prItem.href)}" class="cat-btn cat-btn-sm cat-btn-primary">Lanjutkan Latihan</a>` +
+            `<button type="button" class="cat-btn cat-btn-sm" data-dash-abandon="${esc(prItem.id)}">Mulai Ulang</button>` +
+            `</div></div>`
+          ).join('');
+        activePrBox.querySelectorAll('[data-dash-abandon]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const dlg = $('dashAbandonDlg');
+            const targetId = btn.dataset.dashAbandon;
+            if (!dlg || !targetId) return;
+            const ok = $('dashAbandonConfirm');
+            const cancel = $('dashAbandonCancel');
+            const nOk = ok.cloneNode(true);
+            const nCancel = cancel.cloneNode(true);
+            ok.replaceWith(nOk);
+            cancel.replaceWith(nCancel);
+            nCancel.addEventListener('click', () => dlg.close());
+            nOk.addEventListener('click', async () => {
+              dlg.close();
+              try {
+                await shell().apiFetch(`/api/workspace/sessions/${encodeURIComponent(targetId)}/abandon`, { method: 'POST', body: '{}' });
+                loadDashboard();
+              } catch (_) {}
+            });
+            dlg.showModal();
+          });
+        });
+      } else {
+        activePrBox.hidden = true;
       }
     }
 
@@ -316,6 +449,83 @@
     }
   }
 
+  const BP_CATS = {
+    cpns: ['TWK', 'TIU', 'TKP'],
+    pppk: ['Kompetensi Teknis', 'Manajerial', 'Sosial Kultural', 'Wawancara'],
+    school: ['Matematika', 'Bahasa Indonesia', 'IPAS', 'Bahasa Inggris'],
+  };
+
+  async function loadBankProgress() {
+    const progSel = $('bpFilterProg');
+    const catSel = $('bpFilterCat');
+    const topicIn = $('bpFilterTopic');
+    const diffSel = $('bpFilterDiff');
+    const grid = $('bpStatsGrid');
+    const sumLine = $('bpSummaryLine');
+    const hint = $('bpAdaptiveHint');
+    if (!progSel || !grid) return;
+
+    const p = progSel.value || activeProgram;
+    const cat = (catSel && catSel.value) || '';
+    const topic = (topicIn && topicIn.value.trim()) || '';
+    const diff = (diffSel && diffSel.value) || '';
+    const qs = new URLSearchParams({ program: p });
+    if (cat) qs.set('category', cat);
+    if (topic) qs.set('topic', topic);
+    if (diff) qs.set('difficulty', diff);
+
+    const newBtn = $('bpStartNewBtn');
+    const revBtn = $('bpStartReviewBtn');
+    if (newBtn) newBtn.href = `/latihan?program=${encodeURIComponent(p)}&mode=soal_baru${cat ? '&category=' + encodeURIComponent(cat) : ''}`;
+    if (revBtn) revBtn.href = `/latihan?program=${encodeURIComponent(p)}&mode=ulasan_terjadwal`;
+
+    try {
+      const res = await shell().apiFetch(`/api/workspace/bank-progress?${qs.toString()}`);
+      if (!res || !res.ok) return;
+      const available = Number(res.totalAvailable) || 0;
+      const seen = Number(res.attemptedCount != null ? res.attemptedCount : res.seenCount) || 0;
+      const unseen = Number(res.unseenCount) || 0;
+      const mastered = Number(res.masteredCount) || 0;
+      const dueReview = Number(res.reviewDueCount) || 0;
+      const pct = Number(res.progressPct) || 0;
+      if (sumLine) {
+        sumLine.textContent = `${seen}/${available} soal dikerjakan (${pct}%) · ${unseen} belum pernah · ${dueReview} perlu ulasan`;
+      }
+      const cards = [
+        { label: 'Total Tersedia', val: available, color: 'var(--ink)' },
+        { label: 'Belum Dikerjakan', val: unseen, color: '#2563EB' },
+        { label: 'Sudah Pernah', val: seen, color: 'var(--navy)' },
+        { label: 'Dikuasai', val: mastered, color: 'var(--em)' },
+        { label: 'Perlu Ulasan', val: dueReview, color: '#b45309' },
+      ];
+      grid.innerHTML = cards
+        .map(
+          (c) =>
+            `<div class="p-3 rounded-xl border" style="border-color:var(--line);background:var(--bg)">` +
+            `<div class="text-xl font-extrabold" style="color:${c.color};font-variant-numeric:tabular-nums">${c.val}</div>` +
+            `<div class="text-[11px] font-semibold mt-0.5" style="color:var(--muted)">${esc(c.label)}</div></div>`
+        )
+        .join('');
+      if (hint) {
+        if (res.adaptive && res.adaptive.label) {
+          hint.textContent = `Level adaptif saat ini: ${res.adaptive.label} (${res.adaptive.sampleSize || 0} soal non-bobot). Interval ulasan: H+1, H+3, H+7, H+14, H+30.`;
+        } else {
+          hint.textContent = 'Interval ulasan terjadwal: H+1, H+3, H+7, H+14, dan H+30.';
+        }
+      }
+    } catch (_) {
+      if (sumLine) sumLine.textContent = 'Progres bank soal akan muncul setelah terhubung.';
+    }
+  }
+
+  function syncBpCategories(prog) {
+    const catSel = $('bpFilterCat');
+    if (!catSel) return;
+    const prev = catSel.value;
+    const list = BP_CATS[prog] || [];
+    catSel.innerHTML = '<option value="">Semua Kategori</option>' + list.map((c) => `<option value="${esc(c)}"${c === prev ? ' selected' : ''}>${esc(c)}</option>`).join('');
+  }
+
   async function loadDashboard() {
     const sh = shell();
     await sh.mount({ activeRoute: 'dashboard', program: activeProgram, title: 'Dashboard' });
@@ -327,6 +537,12 @@
     try {
       const data = await sh.apiFetch(`/api/workspace/dashboard?program=${encodeURIComponent(activeProgram)}`);
       renderDashboard(data);
+      const bpProg = $('bpFilterProg');
+      if (bpProg) {
+        bpProg.value = activeProgram;
+        syncBpCategories(activeProgram);
+      }
+      loadBankProgress();
     } catch (err) {
       $('contTitle').textContent = 'Gagal memuat ringkasan';
       $('contMeta').textContent = err.message;
@@ -365,6 +581,18 @@
       } catch (_) {
         $('laOnboardDlg').close();
       }
+    });
+
+    $('bpFilterProg')?.addEventListener('change', (ev) => {
+      syncBpCategories(ev.target.value);
+      loadBankProgress();
+    });
+    $('bpFilterCat')?.addEventListener('change', () => loadBankProgress());
+    $('bpFilterDiff')?.addEventListener('change', () => loadBankProgress());
+    let bpTimer = null;
+    $('bpFilterTopic')?.addEventListener('input', () => {
+      clearTimeout(bpTimer);
+      bpTimer = setTimeout(loadBankProgress, 240);
     });
 
     loadDashboard();

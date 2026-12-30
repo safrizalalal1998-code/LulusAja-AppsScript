@@ -31,9 +31,9 @@ function makeTempDir(prefix) {
 test('Phase 08.1 — centralized navigation config has exact 5 mobile destinations and 3 desktop groups', () => {
   const guest = buildNavigation({ authenticated: false, role: 'guest', program: 'cpns', isPremium: false, activeRoute: 'dashboard' });
   assert.equal(guest.mobileBottom.length, 5);
-  assert.deepEqual(guest.mobileBottom.map((x) => x.label), ['Beranda', 'Belajar', 'Latihan', 'Ujian', 'Hasil']);
+  assert.deepEqual(guest.mobileBottom.map((x) => x.label), ['Beranda', 'Materi', 'Latihan', 'Try Out', 'Hasil']);
   assert.deepEqual(guest.desktopGroups.map((g) => g.label), ['MENU UTAMA', 'PERKEMBANGAN', 'AKUN']);
-  assert.deepEqual(guest.desktopGroups[0].items.map((x) => x.label), ['Dashboard', 'Materi Belajar', 'Latihan Soal', 'Ruang Ujian', 'Hasil dan Analisis']);
+  assert.deepEqual(guest.desktopGroups[0].items.map((x) => x.label), ['Dashboard', 'Materi Belajar', 'Latihan Soal', 'Try Out & Ujian', 'Hasil dan Analisis']);
   assert.deepEqual(guest.desktopGroups[1].items.map((x) => x.label), ['Rencana Belajar', 'Soal Tersimpan', 'Buku Kesalahan', 'Pencapaian']);
   assert.equal(guest.isAdmin, false);
 

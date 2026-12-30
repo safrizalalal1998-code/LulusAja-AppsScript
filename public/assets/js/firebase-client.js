@@ -253,8 +253,49 @@ async function syncServerSession(user) {
     logDiagnostic(err.code || `http-${res.status}`, 'session');
     throw err;
   }
-  const data = await res.json();
-  currentSession = data.user || null;
+  let data = await res.json();
+  if (
+    data &&
+    data.ok &&
+    (data.ownerClaimEligible || (data.user && data.user.ownerClaimEligible)) &&
+    user.emailVerified
+  ) {
+    try {
+      const claimRes = await fetch('/api/admin/claim-owner', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`,
+          'X-Requested-With': 'LulusAja-Web',
+        },
+        body: JSON.stringify({}),
+      });
+      if (claimRes.ok) {
+        const refreshRes = await fetch('/api/auth/session', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`,
+            'X-Requested-With': 'LulusAja-Web',
+          },
+          body: JSON.stringify({}),
+        });
+        if (refreshRes.ok) {
+          data = await refreshRes.json();
+        }
+      }
+    } catch (_) {
+      // Keep verified session intact if claim-owner cannot complete right now.
+    }
+  }
+  const merged = data.user ? Object.assign({}, data.user) : null;
+  if (merged) {
+    if (merged.isPremium === undefined) merged.isPremium = Boolean(data.isPremium);
+    if (merged.isOwnerPremium === undefined) merged.isOwnerPremium = Boolean(data.isOwnerPremium);
+    if (merged.ownerClaimEligible === undefined) merged.ownerClaimEligible = Boolean(data.ownerClaimEligible);
+    if (merged.ownerVerificationNeeded === undefined) merged.ownerVerificationNeeded = Boolean(data.ownerVerificationNeeded);
+  }
+  currentSession = merged;
   return currentSession;
 }
 
@@ -360,9 +401,6 @@ async function registerWithEmail({
   }
   const cleanProg =
     program === 'cpns' || program === 'pppk' || program === 'school' ? program : '';
-  if (!cleanProg) {
-    throw new Error('Silakan pilih program belajar terlebih dahulu.');
-  }
   const pwdErr = validatePassphraseClient(password);
   if (pwdErr) throw new Error(pwdErr);
   if (confirmPassword !== undefined && password !== confirmPassword) {
@@ -384,23 +422,27 @@ async function registerWithEmail({
     try {
       await cred.user.getIdToken(true);
     } catch (_) {}
-    try {
-      sessionStorage.setItem('la_reg_program', cleanProg);
-      localStorage.setItem('la_prog', cleanProg);
-    } catch (_) {}
+    if (cleanProg) {
+      try {
+        sessionStorage.setItem('la_reg_program', cleanProg);
+        localStorage.setItem('la_prog', cleanProg);
+      } catch (_) {}
+    }
     await upsertUserProfile(cred.user, cleanName, {
       program: cleanProg,
       programCode: cleanProg === 'cpns' ? '' : String(programCode || ''),
       touchLogin: true,
     });
     if (profileRecoveryNeeded) {
-      // Fallback: ensure profile & selected program are persisted through backend API.
+      // Fallback: ensure profile (& optional selected program) are persisted through backend API.
       try {
         await apiCall('/api/profile', 'POST', { displayName: cleanName });
-        await apiCall('/api/profile/program', 'POST', {
-          program: cleanProg,
-          programCode: cleanProg === 'cpns' ? '' : String(programCode || ''),
-        });
+        if (cleanProg) {
+          await apiCall('/api/profile/program', 'POST', {
+            program: cleanProg,
+            programCode: cleanProg === 'cpns' ? '' : String(programCode || ''),
+          });
+        }
         profileRecoveryNeeded = false;
       } catch (_) {}
     }

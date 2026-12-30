@@ -30,7 +30,8 @@ function buildAuditReport() {
   const gas = createGasRuntime();
   const cpnsEmbedded = qb.getEmbeddedBank(gas, { withOverlays: true });
   const cpnsBatches = qb.loadBatchQuestions({ includeReviewCandidates: true });
-  const cpnsAll = [...cpnsEmbedded, ...cpnsBatches];
+  const cpnsExpansion = qb.loadExpansionQuestions();
+  const cpnsAll = [...cpnsEmbedded, ...cpnsBatches, ...cpnsExpansion];
   const pppkAll = pb.defaultStore.loadBank();
   const schoolAll = sb.defaultSchoolStore.loadBank();
 
@@ -72,6 +73,7 @@ function buildAuditReport() {
       cpnsBatchPhase09Review: cpnsBatches.filter((q) => String(q.source || '').includes('p09')).length,
       cpnsBatchPhase093Review: cpnsBatches.filter((q) => /^P09-/i.test(String(q.id || ''))).length,
       cpnsBatchPhase094Review: cpnsBatches.filter((q) => /^P094-/i.test(String(q.id || ''))).length,
+      cpnsExpansion2025: cpnsExpansion.length,
       pppkAuthoredTotal: pppkAll.length,
       schoolEditorialTotal: schoolAll.length,
       generatedMathDomainsSeparate: Array.isArray(smg.MATH_DOMAINS) ? smg.MATH_DOMAINS.length : 0,
@@ -155,7 +157,7 @@ function runCli(argv = process.argv.slice(2)) {
   } else {
     console.log(`=== LulusAja Question Bank Audit (${report.status}) ===`);
     console.log(`Total unique authored: ${report.totals.uniqueAuthoredQuestions}`);
-    console.log(`  CPNS: ${report.totals.cpnsTotal} (legacy: ${report.totals.cpnsEmbeddedLegacy}, p06: ${report.totals.cpnsBatchPhase06}, p09 review: ${report.totals.cpnsBatchPhase09Review})`);
+    console.log(`  CPNS: ${report.totals.cpnsTotal} (legacy: ${report.totals.cpnsEmbeddedLegacy}, p06: ${report.totals.cpnsBatchPhase06}, p09 review: ${report.totals.cpnsBatchPhase09Review}, ekspansi 2024/2025: ${report.totals.cpnsExpansion2025})`);
     console.log(`  PPPK: ${report.totals.pppkAuthoredTotal}`);
     console.log(`  School editorial: ${report.totals.schoolEditorialTotal} (+ ${report.totals.generatedMathDomainsSeparate} math generator domains, NOT counted as authored)`);
     console.log(`CPNS Categories: ${JSON.stringify(report.cpns.byCategory)}`);

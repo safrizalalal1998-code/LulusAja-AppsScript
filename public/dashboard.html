@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/cat3-theme.css">
 </head>
 <body class="pb-24 lg:pb-10">
   <div id="laAppShell" class="la-shell">
@@ -56,6 +57,12 @@
             <a id="dashQuickStart" href="/latihan?program=cpns" class="la-btn la-btn-sm la-btn-primary">Mulai Belajar</a>
           </div>
         </section>
+
+        <!-- A1. ACTIVE UNFINISHED EXAMS (highest priority — CAT 01 & CAT 05) -->
+        <section id="secActiveExams" hidden class="cat-resume-card" aria-label="Ujian Masih Berlangsung"></section>
+
+        <!-- B0. CONTINUE PREVIOUS PRACTICE (CAT 01 & CAT 05) -->
+        <section id="secActivePractices" hidden class="la-card p-4 md:p-5 grid gap-3" style="border-color:var(--cat-accent)" aria-label="Lanjutkan Latihan Sebelumnya"></section>
 
         <!-- A2. BEGINNER-FRIENDLY 3-STEP GUIDE ("Mulai dari Sini") -->
         <section id="secQuickGuide" class="la-card p-5" aria-label="Panduan Mulai Belajar">
@@ -118,14 +125,11 @@
             </div>
             <div id="dashPremCtaBox" class="lg:col-span-2 p-4 md:p-5 rounded-2xl grid gap-3" style="background:#ffffff;color:#0F2338">
               <div>
-                <div class="flex items-center gap-2 flex-wrap">
-                  <span class="text-xs line-through" style="color:#64748b">Reguler Rp180.000</span>
-                  <span class="la-tag" style="background:#dcfce7;color:#166534">HEMAT Rp30.000</span>
-                </div>
-                <div class="text-3xl font-extrabold mt-1">Rp150.000 <span class="text-xs font-semibold" style="color:#4f6477">/ bulan</span></div>
-                <div class="text-xs mt-0.5" style="color:#4f6477">Setara sekitar <strong>Rp5.000/hari</strong> · Perpanjangan manual</div>
+                <div class="text-[11px] font-extrabold uppercase tracking-wider" style="color:#047857" id="dashPremTag">AKSES LENGKAP · CPNS</div>
+                <div class="text-3xl font-extrabold mt-1"><span id="dashPremPrice">Rp50.000</span> <span class="text-xs font-semibold" style="color:#4f6477">/ bulan</span></div>
+                <div id="dashPremDaily" class="text-xs mt-0.5" style="color:#4f6477">Setara sekitar <strong>Rp1.667 per hari</strong> (30 hari) · Perpanjangan manual</div>
               </div>
-              <button type="button" id="dashOpenQrisBtn" class="la-btn la-btn-lime w-full" style="min-height:46px;font-weight:800">Aktifkan Premium · Scan QRIS DANA</button>
+              <button type="button" id="dashOpenQrisBtn" class="la-btn la-btn-lime w-full" style="min-height:46px;font-weight:800">Aktifkan Premium CPNS</button>
               <a id="dashSeeSubLink" href="/akun?tab=langganan&amp;program=cpns" class="text-xs font-bold text-center no-underline" style="color:#047857">Lihat perbandingan Gratis vs Premium →</a>
               <div class="text-[11px] text-center leading-snug" style="color:#64748b">Pembayaran langsung ke QRIS DANA Bisnis a.n. <strong>safrizal</strong> (NMID ID1026521503486)</div>
             </div>
@@ -242,6 +246,50 @@
           </section>
         </div>
 
+        <!-- E2. PROGRES BANK SOAL (expandable, aggregate stats only) -->
+        <section id="secBankProgress" class="la-card p-5" aria-label="Progres Bank Soal">
+          <details id="bpDetails">
+            <summary class="flex flex-wrap items-center justify-between gap-2 cursor-pointer list-none">
+              <div>
+                <h2 class="text-base font-extrabold m-0">Progres Bank Soal</h2>
+                <p id="bpSummaryLine" class="text-xs m-0 mt-0.5" style="color:var(--muted)">Lihat cakupan soal baru, dikuasai, dan perlu ulasan terjadwal.</p>
+              </div>
+              <span class="la-btn la-btn-sm">Buka Rincian</span>
+            </summary>
+            <div class="grid gap-3 mt-4 pt-3 border-t" style="border-color:var(--line)">
+              <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                <label class="grid gap-1 text-[11px] font-bold" style="color:var(--muted)">Program
+                  <select id="bpFilterProg" class="la-input text-xs">
+                    <option value="cpns">CPNS</option>
+                    <option value="pppk">PPPK</option>
+                    <option value="school">Sekolah</option>
+                  </select>
+                </label>
+                <label class="grid gap-1 text-[11px] font-bold" style="color:var(--muted)">Kategori
+                  <select id="bpFilterCat" class="la-input text-xs"><option value="">Semua</option></select>
+                </label>
+                <label class="grid gap-1 text-[11px] font-bold" style="color:var(--muted)">Topik
+                  <input id="bpFilterTopic" type="text" class="la-input text-xs" placeholder="Semua topik">
+                </label>
+                <label class="grid gap-1 text-[11px] font-bold" style="color:var(--muted)">Kesulitan
+                  <select id="bpFilterDiff" class="la-input text-xs">
+                    <option value="">Semua</option>
+                    <option value="mudah">Mudah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="sulit">Sulit</option>
+                  </select>
+                </label>
+              </div>
+              <div id="bpStatsGrid" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-center"></div>
+              <div id="bpAdaptiveHint" class="text-xs" style="color:var(--muted)"></div>
+              <div class="flex flex-wrap gap-2">
+                <a id="bpStartNewBtn" href="/latihan?program=cpns&amp;mode=soal_baru" class="la-btn la-btn-sm la-btn-primary">Lanjutkan dengan Soal Baru</a>
+                <a id="bpStartReviewBtn" href="/latihan?program=cpns&amp;mode=ulasan_terjadwal" class="la-btn la-btn-sm">Ulasan Terjadwal</a>
+              </div>
+            </div>
+          </details>
+        </section>
+
         <!-- F. PERSONALIZED RECOMMENDATIONS (DETERMINISTIC) & G. UPCOMING -->
         <div class="grid lg:grid-cols-2 gap-4">
           <section class="la-card p-5" style="background:var(--navy);color:#fff;border-color:var(--navy)" aria-label="Rekomendasi Personal">
@@ -302,9 +350,20 @@
     </form>
   </dialog>
 
-  <script type="module" src="/assets/js/firebase-client.js"></script>
-  <script defer src="/assets/js/qris-modal.js"></script>
-  <script defer src="/assets/js/app-nav.js"></script>
-  <script defer src="/assets/js/dashboard-app.js"></script>
+  <dialog id="dashAbandonDlg" aria-labelledby="dashAbandonTitle">
+    <div class="grid gap-3">
+      <h2 id="dashAbandonTitle" class="text-lg font-extrabold m-0">Mulai ulang latihan?</h2>
+      <p class="text-sm m-0" style="color:var(--muted)">Sesi latihan yang belum selesai akan ditutup tanpa menghapus riwayat hasil yang sudah pernah selesai.</p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" id="dashAbandonCancel" class="la-btn la-btn-sm">Batal</button>
+        <button type="button" id="dashAbandonConfirm" class="la-btn la-btn-sm la-btn-primary">Ya, Mulai Ulang</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/assets/js/firebase-client.js?v=20261230d"></script>
+  <script defer src="/assets/js/qris-modal.js?v=20261230d"></script>
+  <script defer src="/assets/js/app-nav.js?v=20261230d"></script>
+  <script defer src="/assets/js/dashboard-app.js?v=20261230d"></script>
 </body>
 </html>

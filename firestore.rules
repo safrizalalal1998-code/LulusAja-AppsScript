@@ -81,7 +81,7 @@ service cloud.firestore {
 
     function isValidPaymentOrder(data) {
       return data.keys().hasAll(['orderId', 'ownerId', 'email', 'program', 'packId', 'scheduleId', 'gateway', 'merchantId', 'amount', 'monthly', 'status', 'createdAt', 'updatedAt'])
-        && data.keys().hasOnly(['orderId', 'ownerId', 'email', 'program', 'packId', 'scheduleId', 'gateway', 'merchantId', 'amount', 'monthly', 'status', 'reference', 'verifiedBy', 'expiresAt', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['orderId', 'ownerId', 'email', 'program', 'packId', 'scheduleId', 'gateway', 'merchantId', 'amount', 'currency', 'pricingVersion', 'priceSnapshot', 'monthly', 'status', 'reference', 'proofNote', 'verifiedBy', 'expiresAt', 'createdAt', 'updatedAt'])
         && data.orderId is string && data.orderId.size() >= 3 && data.orderId.size() <= 64 && data.orderId.matches('^[A-Z0-9\\-]+$')
         && isValidId(data.ownerId)
         && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
@@ -91,9 +91,13 @@ service cloud.firestore {
         && data.gateway == 'qris-static'
         && data.merchantId == 'ID1026521503486'
         && data.amount is int && data.amount > 0 && data.amount <= 10000000
+        && (!('currency' in data) || (data.currency is string && data.currency == 'IDR'))
+        && (!('pricingVersion' in data) || (data.pricingVersion is string && data.pricingVersion.size() <= 16))
+        && (!('priceSnapshot' in data) || (data.priceSnapshot is map))
         && data.monthly is bool
         && data.status is string && data.status in ['Menunggu', 'Lunas', 'Dibatalkan', 'Kedaluwarsa']
         && (!('reference' in data) || (data.reference is string && data.reference.size() <= 64))
+        && (!('proofNote' in data) || (data.proofNote is string && data.proofNote.size() <= 160))
         && (!('verifiedBy' in data) || (data.verifiedBy is string && data.verifiedBy.size() <= 128))
         && (!('expiresAt' in data) || (data.expiresAt is int && data.expiresAt >= 0))
         && data.createdAt is timestamp
@@ -159,14 +163,15 @@ service cloud.firestore {
     }
 
     function isValidEntitlement(data) {
-      return data.keys().hasAll(['ownerId', 'program', 'plan', 'legacyMax', 'expiresAt', 'updatedAt'])
-        && data.keys().hasOnly(['ownerId', 'program', 'plan', 'legacyMax', 'sourceOrderId', 'expiresAt', 'updatedAt'])
+      return data.keys().hasAll(['ownerId', 'program', 'plan', 'legacyMax', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'program', 'plan', 'legacyMax', 'sourceOrderId', 'expiresAt', 'programs', 'updatedAt'])
         && isValidId(data.ownerId)
-        && data.program == 'cpns'
-        && data.plan is string && data.plan in ['Gratis', 'Premium', 'Max']
+        && data.program is string && data.program in ['cpns', 'pppk', 'school']
+        && data.plan is string && data.plan in ['Free', 'Gratis', 'Premium', 'Max']
         && data.legacyMax is bool
         && (!('sourceOrderId' in data) || (data.sourceOrderId is string && data.sourceOrderId.size() <= 64))
-        && data.expiresAt is int && data.expiresAt >= 0
+        && (!('expiresAt' in data) || data.expiresAt == null || (data.expiresAt is int && data.expiresAt >= 0))
+        && (!('programs' in data) || data.programs is map)
         && data.updatedAt is timestamp;
     }
 
@@ -227,6 +232,30 @@ service cloud.firestore {
       allow create, update, delete: if false;
     }
 
+    // 2b. Private One-Time Owner Binding (verified bootstrap owner create/read only; immutable)
+    function isValidOwnerBinding(data) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'active', 'boundAt'])
+        && data.keys().hasOnly(['uid', 'email', 'role', 'active', 'boundAt'])
+        && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && data.email.lower() == 'safrizalalal1998@gmail.com'
+        && data.role == 'super_admin'
+        && data.active == true
+        && data.boundAt is timestamp;
+    }
+
+    match /ownerBinding/{docId} {
+      allow get: if isValidId(docId) && docId == 'primary' && isVerified() && (isBootstrapOwner() || isAdmin());
+      allow list: if false;
+      allow create: if isValidId(docId)
+        && docId == 'primary'
+        && isBootstrapOwner()
+        && isValidOwnerBinding(incoming())
+        && incoming().uid == request.auth.uid
+        && incoming().boundAt == request.time;
+      allow update, delete: if false;
+    }
+
     // 3. Persistent Portal Records (strictly owner-scoped)
     match /portalRecords/{recordId} {
       allow get: if isValidId(recordId) && (isOwnerDoc(existing()) || isAdmin());
@@ -256,7 +285,7 @@ service cloud.firestore {
       allow delete: if isValidId(recordId) && isAdmin();
     }
 
-    // 4. Static QRIS Payment Orders (Rp150.000 server-priced pending create; admin-only verification; terminal lock on Lunas)
+    // 4. Static QRIS Payment Orders (Pricing 2.0 server-priced pending create; owner can submit proofNote only; admin-only verification)
     match /paymentOrders/{orderId} {
       allow get: if isValidId(orderId) && (isOwnerDoc(existing()) || isAdmin());
       allow list: if isAdmin() || (isSignedIn() && existing().ownerId == request.auth.uid);
@@ -265,18 +294,20 @@ service cloud.firestore {
         && isValidPaymentOrder(incoming())
         && incoming().ownerId == request.auth.uid
         && incoming().orderId == orderId
-        && incoming().program == 'cpns'
-        && incoming().packId == 'nv01'
-        && incoming().amount == 150000
+        && (
+          (incoming().program == 'cpns' && incoming().packId == 'nv01' && incoming().amount == 50000)
+          || (incoming().program == 'pppk' && incoming().packId == 'pppk_prem' && incoming().amount == 50000)
+          || (incoming().program == 'school' && incoming().packId == 'school_prem' && incoming().amount == 100000)
+        )
         && incoming().monthly == true
         && incoming().status == 'Menunggu'
         && !('reference' in incoming())
+        && !('proofNote' in incoming())
         && !('verifiedBy' in incoming())
         && !('expiresAt' in incoming())
         && incoming().createdAt == request.time
         && incoming().updatedAt == request.time;
       allow update: if isValidId(orderId)
-        && isAdmin()
         && isValidPaymentOrder(incoming())
         && incoming().orderId == existing().orderId
         && incoming().ownerId == existing().ownerId
@@ -285,7 +316,18 @@ service cloud.firestore {
         && incoming().createdAt == existing().createdAt
         && incoming().updatedAt == request.time
         && existing().status == 'Menunggu'
-        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'reference', 'verifiedBy', 'expiresAt', 'updatedAt']);
+        && (
+          (
+            isAdmin()
+            && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'reference', 'verifiedBy', 'expiresAt', 'updatedAt'])
+          )
+          || (
+            isVerified()
+            && isOwnerDoc(existing())
+            && incoming().status == 'Menunggu'
+            && incoming().diff(existing()).affectedKeys().hasOnly(['proofNote', 'updatedAt'])
+          )
+        );
       allow delete: if false;
     }
 

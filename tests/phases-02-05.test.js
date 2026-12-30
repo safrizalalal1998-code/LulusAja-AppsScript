@@ -227,7 +227,8 @@ test('Phase 03: / serves unified multi-program hero, 3 program cards, 3 steps, f
     assert.ok(html.includes('03 — MULAI BELAJAR'));
     assert.ok(html.includes('https://www.menpan.go.id/'));
     assert.ok(html.includes('https://www.kemendikdasmen.go.id/'));
-    assert.ok(html.includes('Rp150.000'));
+    assert.ok(html.includes('Rp50.000'));
+    assert.ok(!html.includes('Rp150.000'));
     assert.ok(!html.includes('Rp200.000'));
   });
 });

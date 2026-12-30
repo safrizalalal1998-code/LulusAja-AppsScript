@@ -322,7 +322,7 @@
     dialogEl.setAttribute('aria-labelledby', 'laAuthTitle');
     const preProg = getPreselectedProgram();
     contentEl.innerHTML =
-      headerHtml('Buat Akun LulusAja', 'Mulai perjalanan belajarmu dan raih hasil terbaik.') +
+      headerHtml('Buat Akun Gratis', 'Cukup nama, email, dan kata sandi — langsung masuk belajar.') +
       '<form id="laRegForm" class="la-auth-form" novalidate>' +
       '<div class="la-field"><label for="laRegName">Nama Lengkap</label>' +
       '<input id="laRegName" name="fullName" type="text" autocomplete="name" maxlength="80" required placeholder="Contoh: Budi Santoso">' +
@@ -330,26 +330,15 @@
       '<div class="la-field"><label for="laRegEmail">Alamat Email</label>' +
       '<input id="laRegEmail" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="nama@email.com">' +
       '<span id="laRegEmailErr" class="la-field-err" hidden></span></div>' +
-      '<div class="la-field"><label for="laRegProgram">Pilihan Program Belajar</label>' +
-      '<select id="laRegProgram" name="program" required>' +
-      '<option value=""' + (!preProg ? ' selected' : '') + '>Pilih program belajar</option>' +
-      '<option value="cpns"' + (preProg === 'cpns' ? ' selected' : '') + '>CPNS (SKD TWK, TIU, TKP)</option>' +
-      '<option value="pppk"' + (preProg === 'pppk' ? ' selected' : '') + '>PPPK (Guru, Teknis, Kesehatan)</option>' +
-      '<option value="school"' + (preProg === 'school' ? ' selected' : '') + '>Sekolah (SD, SMP, SMA/SMK)</option>' +
-      '</select>' +
-      '<span id="laRegProgErr" class="la-field-err" hidden></span></div>' +
       '<div class="la-field"><label for="laRegPwd">Kata Sandi</label>' +
       '<div class="la-pwd-wrap"><input id="laRegPwd" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="Minimal 8 karakter">' +
       '<button type="button" class="la-pwd-toggle" data-la-toggle-pwd="laRegPwd" aria-pressed="false">Lihat</button></div>' +
       '<div class="la-pwd-meter" id="laRegMeter"><div class="la-pwd-bar"><div class="la-pwd-bar-fill"></div></div><span class="la-pwd-text"></span></div>' +
       '<span id="laRegPwdErr" class="la-field-err" hidden></span></div>' +
-      '<div class="la-field"><label for="laRegPwd2">Ulang Kata Sandi</label>' +
-      '<div class="la-pwd-wrap"><input id="laRegPwd2" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="Ulangi kata sandi">' +
-      '<button type="button" class="la-pwd-toggle" data-la-toggle-pwd="laRegPwd2" aria-pressed="false">Lihat</button></div>' +
-      '<span id="laRegPwd2Err" class="la-field-err" hidden></span></div>' +
       '<label class="la-check-row"><input id="laRegTerms" type="checkbox" required>' +
       '<span>Saya menyetujui <button type="button" class="la-inline-link" id="laTermsBtn">Syarat &amp; Ketentuan</button> serta <button type="button" class="la-inline-link" id="laPrivacyBtn">Kebijakan Privasi</button> LulusAja.</span></label>' +
       '<div id="laPolicyBox" class="la-policy-box" hidden></div>' +
+      '<div id="laRegHelpBox" class="la-policy-box" hidden style="margin-bottom:10px;"></div>' +
       '<button type="submit" class="la-auth-btn-primary" id="laRegSubmit">Buat Akun Gratis</button>' +
       '</form>' +
       '<div class="la-auth-divider"><span>atau</span></div>' +
@@ -362,9 +351,7 @@
 
     const nameEl = contentEl.querySelector('#laRegName');
     const emailEl = contentEl.querySelector('#laRegEmail');
-    const progEl = contentEl.querySelector('#laRegProgram');
     const pwdEl = contentEl.querySelector('#laRegPwd');
-    const pwd2El = contentEl.querySelector('#laRegPwd2');
     const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
     const checkName = () => {
@@ -378,32 +365,16 @@
       setFieldError('laRegEmail', 'laRegEmailErr', ok ? '' : 'Silakan masukkan alamat email yang valid.');
       return ok;
     };
-    const checkProg = () => {
-      const v = progEl.value;
-      const ok = v === 'cpns' || v === 'pppk' || v === 'school';
-      setFieldError('laRegProgram', 'laRegProgErr', ok ? '' : 'Silakan pilih program belajar terlebih dahulu.');
-      return ok;
-    };
     const checkPwd = () => {
       const ok = pwdEl.value.length >= MIN_PASS;
       setFieldError('laRegPwd', 'laRegPwdErr', ok ? '' : 'Password minimal 8 karakter.');
       return ok;
     };
-    const checkPwd2 = () => {
-      const ok = pwd2El.value.length > 0 && pwd2El.value === pwdEl.value;
-      setFieldError('laRegPwd2', 'laRegPwd2Err', ok ? '' : 'Ulangi kata sandi belum sama.');
-      return ok;
-    };
 
     nameEl.addEventListener('blur', checkName);
     emailEl.addEventListener('blur', checkEmail);
-    progEl.addEventListener('change', checkProg);
     pwdEl.addEventListener('input', () => {
       if (pwdEl.value.length > 0) checkPwd();
-      if (pwd2El.value.length > 0) checkPwd2();
-    });
-    pwd2El.addEventListener('input', () => {
-      if (pwd2El.value.length > 0) checkPwd2();
     });
 
     const policyBox = contentEl.querySelector('#laPolicyBox');
@@ -421,17 +392,13 @@
       if (busy) return;
       const fullName = nameEl.value;
       const email = emailEl.value;
-      const program = progEl.value;
       const password = pwdEl.value;
-      const confirmPassword = pwd2El.value;
       const acceptedTerms = contentEl.querySelector('#laRegTerms').checked;
 
       const vName = checkName();
       const vEmail = checkEmail();
-      const vProg = checkProg();
       const vPwd = checkPwd();
-      const vPwd2 = checkPwd2();
-      if (!vName || !vEmail || !vProg || !vPwd || !vPwd2) {
+      if (!vName || !vEmail || !vPwd) {
         setAlert('Mohon periksa kembali data pendaftaran yang ditandai.');
         const firstInvalid = contentEl.querySelector('.la-input-invalid');
         if (firstInvalid) firstInvalid.focus();
@@ -444,28 +411,48 @@
       }
 
       const btn = contentEl.querySelector('#laRegSubmit');
+      const regHelpBox = contentEl.querySelector('#laRegHelpBox');
       busy = true;
       btn.disabled = true;
       btn.textContent = 'Membuat akun…';
       setAlert('');
+      if (regHelpBox) regHelpBox.hidden = true;
       try {
         await window.LulusAjaFirebase.registerWithEmail({
           fullName,
           email,
-          program,
+          program: preProg || '',
           password,
-          confirmPassword,
           acceptedTerms,
         });
         updateNavbar();
-        if (program === 'cpns') {
-          closeDialog();
-          window.location.href = '/dashboard?program=cpns';
-        } else {
-          renderOnboarding(program, { welcome: true });
-        }
+        renderOnboarding(preProg || '', { welcome: true });
       } catch (err) {
-        setAlert(err.message || 'Pendaftaran belum berhasil.');
+        const code = (err && err.code) || '';
+        setAlert(
+          code === 'auth/email-already-in-use'
+            ? 'Email ini sudah terdaftar di LulusAja. Anda tidak perlu mendaftar ulang.'
+            : (err.message || 'Pendaftaran belum berhasil.')
+        );
+        if (regHelpBox && code === 'auth/email-already-in-use') {
+          const typedEmail = emailEl.value.trim();
+          regHelpBox.hidden = false;
+          regHelpBox.innerHTML =
+            '<strong>Pilih cara masuk tercepat:</strong><br>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">' +
+            '<button type="button" class="la-inline-link" id="laRegToLoginBtn">Masuk dengan Email Ini</button>' +
+            '<span>·</span>' +
+            '<button type="button" class="la-inline-link" id="laRegToGoogleBtn">Masuk dengan Google</button>' +
+            '<span>·</span>' +
+            '<button type="button" class="la-inline-link" id="laRegToResetBtn">Atur Ulang Kata Sandi</button>' +
+            '</div>';
+          const toLogin = regHelpBox.querySelector('#laRegToLoginBtn');
+          if (toLogin) toLogin.addEventListener('click', () => renderLogin(typedEmail));
+          const toGoogle = regHelpBox.querySelector('#laRegToGoogleBtn');
+          if (toGoogle) toGoogle.addEventListener('click', handleGoogleSignIn);
+          const toReset = regHelpBox.querySelector('#laRegToResetBtn');
+          if (toReset) toReset.addEventListener('click', () => renderForgot(typedEmail));
+        }
         btn.disabled = false;
         btn.textContent = 'Buat Akun Gratis';
       } finally {
@@ -552,16 +539,17 @@
     });
   }
 
-  function renderLogin() {
+  function renderLogin(prefillEmail = '') {
     activeView = 'login';
     clearCooldown();
     openDialog();
     dialogEl.setAttribute('aria-labelledby', 'laAuthTitle');
+    const safeEmail = typeof prefillEmail === 'string' ? prefillEmail.trim() : '';
     contentEl.innerHTML =
       headerHtml('Selamat Datang Kembali!', 'Lanjutkan perjalanan belajarmu bersama LulusAja.') +
       '<form id="laLoginForm" class="la-auth-form" novalidate>' +
       '<div class="la-field"><label for="laLoginEmail">Alamat Email</label>' +
-      '<input id="laLoginEmail" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="nama@email.com">' +
+      '<input id="laLoginEmail" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="nama@email.com" value="' + esc(safeEmail) + '">' +
       '<span id="laLoginEmailErr" class="la-field-err" hidden></span></div>' +
       '<div class="la-field"><label for="laLoginPwd">Kata Sandi</label>' +
       '<div class="la-pwd-wrap"><input id="laLoginPwd" name="password" type="password" autocomplete="current-password" required placeholder="Masukkan kata sandi">' +
@@ -571,6 +559,7 @@
       '<label class="la-check-row"><input id="laLoginRemember" type="checkbox" checked><span>Ingat Saya</span></label>' +
       '<button type="button" class="la-inline-link" data-la-nav="forgot">Lupa Kata Sandi?</button>' +
       '</div>' +
+      '<div id="laLoginHelpBox" class="la-policy-box" hidden style="margin-bottom:10px;"></div>' +
       '<button type="submit" class="la-auth-btn-primary" id="laLoginSubmit">Masuk</button>' +
       '</form>' +
       '<div class="la-auth-divider"><span>atau</span></div>' +
@@ -583,6 +572,7 @@
     const emailEl = contentEl.querySelector('#laLoginEmail');
     const pwdEl = contentEl.querySelector('#laLoginPwd');
     const rememberEl = contentEl.querySelector('#laLoginRemember');
+    const helpBox = contentEl.querySelector('#laLoginHelpBox');
     const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
     emailEl.addEventListener('blur', () => {
@@ -610,11 +600,24 @@
       btn.disabled = true;
       btn.textContent = 'Memeriksa akun…';
       setAlert('');
+      if (helpBox) helpBox.hidden = true;
       try {
         await window.LulusAjaFirebase.signInWithEmail({ email, password, rememberMe });
         await postAuthRoute();
       } catch (err) {
         setAlert(err.message || 'Email atau kata sandi belum sesuai.');
+        const code = (err && err.code) || '';
+        if (helpBox && (!code || code === 'auth/invalid-credential' || code === 'auth/wrong-password' || code === 'auth/user-not-found')) {
+          helpBox.hidden = false;
+          helpBox.innerHTML =
+            '<strong>Butuh bantuan masuk?</strong><br>' +
+            'Jika akun ini sebelumnya dibuat lewat <strong>Google</strong>, klik <em>Masuk dengan Google</em> di bawah (lalu Anda dapat menautkan kata sandi di <em>Profil Saya → Keamanan Akun</em>), atau ' +
+            '<button type="button" class="la-inline-link" id="laHelpResetBtn">kirim tautan atur ulang kata sandi</button>.';
+          const helpResetBtn = helpBox.querySelector('#laHelpResetBtn');
+          if (helpResetBtn) {
+            helpResetBtn.addEventListener('click', () => renderForgot(emailEl.value.trim()));
+          }
+        }
         btn.disabled = false;
         btn.textContent = 'Masuk';
       } finally {
@@ -627,9 +630,10 @@
     focusDialogHeading();
   }
 
-  function renderForgot() {
+  function renderForgot(prefillEmail = '') {
     activeView = 'forgot';
     openDialog();
+    const safeEmail = typeof prefillEmail === 'string' ? prefillEmail.trim() : '';
     contentEl.innerHTML =
       headerHtml(
         'Lupa Kata Sandi?',
@@ -637,7 +641,7 @@
       ) +
       '<form id="laForgotForm" class="la-auth-form" novalidate>' +
       '<div class="la-field"><label for="laForgotEmail">Alamat Email</label>' +
-      '<input id="laForgotEmail" type="email" autocomplete="email" maxlength="254" required placeholder="nama@email.com"></div>' +
+      '<input id="laForgotEmail" type="email" autocomplete="email" maxlength="254" required placeholder="nama@email.com" value="' + esc(safeEmail) + '"></div>' +
       '<button type="submit" class="la-auth-btn-primary" id="laForgotSubmit">Kirim Tautan Pemulihan</button>' +
       '</form>' +
       '<p class="la-auth-foot"><button type="button" class="la-inline-link" data-la-nav="login">Kembali ke Masuk</button></p>';
@@ -781,7 +785,7 @@
         ? '<div class="la-owner-banner" style="margin-top:14px"><strong>Premium Pemilik — Aktif</strong>Seluruh fitur CPNS, PPPK, dan Sekolah terbuka otomatis tanpa pembayaran.</div>'
         : '<div class="la-ob-upgrade-bar">' +
           '<strong>Mau langsung buka akses penuh semua fitur?</strong>' +
-          '<p>CPNS Premium Rp150.000/bulan (reguler Rp180.000 · hemat Rp30.000). Bayar langsung lewat QRIS DANA Bisnis a.n. safrizal.</p>' +
+          '<p>CPNS Rp50.000/bulan · PPPK Rp50.000/bulan · Sekolah Rp100.000/bulan. Bayar langsung lewat QRIS DANA Bisnis a.n. safrizal.</p>' +
           '<button type="button" class="la-ob-upgrade-btn" id="laObOpenQrisBtn">Lihat Fasilitas Premium &amp; Bayar QRIS DANA</button>' +
           '</div>') +
       '<div id="laObDetail" class="la-ob-detail" hidden></div>';
@@ -962,10 +966,22 @@
       '<div><dt>Status Langganan</dt><dd>' + esc(subDisplay) + '</dd></div>' +
       '<div><dt>Masa Aktif</dt><dd>' + esc(expiryDisplay) + '</dd></div>' +
       '<div><dt>Tanggal Daftar</dt><dd>' + esc(formatDateId(prof.createdAt || (user && user.metadata && user.metadata.creationTime))) + '</dd></div>' +
+      (user && user.uid
+        ? '<div><dt>UID Akun</dt><dd style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;"><code style="font-size:11.5px;word-break:break-all;">' + esc(user.uid) + '</code><button type="button" class="la-inline-link" id="laCopyUidBtn">Salin UID</button></dd></div>'
+        : '') +
       '</dl>' +
       '<div class="la-auth-actions">' +
-      '<a class="la-auth-btn-primary la-link-btn" href="/dashboard">Masuk ke Dashboard Belajar</a>' +
-      (isOwner || sess.isAdmin ? '<button type="button" class="la-auth-btn-gold" id="laAdminEntry">Buka Panel Super Admin</button>' : '') +
+      '<a class="la-auth-btn-primary la-link-btn" href="/dashboard?mode=peserta">' + (isOwnerPrem ? 'Mode Peserta (Premium Aktif)' : 'Masuk ke Dashboard Belajar') + '</a>' +
+      (isOwner || sess.isAdmin ? '<button type="button" class="la-auth-btn-gold" id="laAdminEntry">Buka Mode Admin (Semua Pengaturan)</button>' : '') +
+      (!isOwner && sess.ownerClaimEligible ? '<button type="button" class="la-auth-btn-gold" id="laClaimOwnerProfBtn">Aktifkan Mode Admin &amp; Premium Pemilik</button>' : '') +
+      (!isOwner && (sess.ownerVerificationNeeded || (data && data.ownerVerificationNeeded))
+        ? '<div class="la-policy-box" style="margin-bottom:8px;border-color:#d4a028;background:#fffbeb;color:#78350f;">' +
+          '<strong>Aktifkan Mode Admin &amp; Premium Pemilik</strong><br>' +
+          'Email pemilik terdeteksi namun belum terverifikasi. Masuk sekali dengan <strong>Google</strong> (otomatis terverifikasi) atau verifikasi email agar Mode Admin &amp; Premium Pemilik langsung aktif.' +
+          '<div class="la-auth-actions" style="margin:10px 0 0;">' +
+          '<button type="button" class="la-auth-btn-gold" id="laGoogleVerifyOwnerProfBtn">Masuk dengan Google (Aktifkan Otomatis)</button>' +
+          '</div></div>'
+        : '') +
       (isOwner ? '<button type="button" class="la-auth-btn-outline" id="laPreviewToggle">' + (previewParticipant ? 'Keluar Mode Pratinjau Peserta' : 'Mode Pratinjau Peserta') + '</button>' : '') +
       '<button type="button" class="la-auth-btn-outline" id="laChangeProgBtn">Ubah Program Belajar</button>' +
       '</div>' +
@@ -1015,10 +1031,57 @@
       '<div class="la-prof-foot"><button type="button" class="la-inline-link la-danger-link" id="laLogoutBtn">Keluar dari Akun</button></div>';
 
     contentEl.querySelector('#laChangeProgBtn').addEventListener('click', renderOnboarding);
+    const copyUidBtn = contentEl.querySelector('#laCopyUidBtn');
+    if (copyUidBtn && user && user.uid) {
+      copyUidBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(user.uid);
+          copyUidBtn.textContent = 'Tersalin!';
+          setTimeout(() => { copyUidBtn.textContent = 'Salin UID'; }, 1800);
+        } catch (_) {
+          copyUidBtn.textContent = user.uid;
+        }
+      });
+    }
     const adminBtn = contentEl.querySelector('#laAdminEntry');
     if (adminBtn) {
       adminBtn.addEventListener('click', () => {
+        try { localStorage.setItem('la_view_mode', 'admin'); } catch (_) {}
         window.location.href = '/admin';
+      });
+    }
+    const claimProfBtn = contentEl.querySelector('#laClaimOwnerProfBtn');
+    if (claimProfBtn) {
+      claimProfBtn.addEventListener('click', async () => {
+        claimProfBtn.disabled = true;
+        claimProfBtn.textContent = 'Mengaktifkan…';
+        try {
+          await fb.apiCall('/api/admin/claim-owner', 'POST', {});
+          await fb.getUserProfile();
+          updateNavbar();
+          renderProfile();
+        } catch (err) {
+          setAlert(err.message || 'Gagal mengaktifkan akses pemilik.');
+          claimProfBtn.disabled = false;
+          claimProfBtn.textContent = 'Aktifkan Mode Admin & Premium Pemilik';
+        }
+      });
+    }
+    const gVerProfBtn = contentEl.querySelector('#laGoogleVerifyOwnerProfBtn');
+    if (gVerProfBtn) {
+      gVerProfBtn.addEventListener('click', async () => {
+        gVerProfBtn.disabled = true;
+        gVerProfBtn.textContent = 'Menghubungkan Google…';
+        try {
+          await fb.signInWithGoogle({ rememberMe: true });
+          await fb.getUserProfile();
+          updateNavbar();
+          renderProfile();
+        } catch (err) {
+          setAlert(err.message || 'Login Google belum berhasil.');
+          gVerProfBtn.disabled = false;
+          gVerProfBtn.textContent = 'Masuk dengan Google (Aktifkan Otomatis)';
+        }
       });
     }
     const prevBtn = contentEl.querySelector('#laPreviewToggle');
@@ -1260,10 +1323,17 @@
           '<span>' + esc(user.email || sess.email || '') + '</span>' +
           '<span class="la-badge ' + badgeClass + '">' + esc(badgeText) + '</span>' +
           '</div>' +
-          '<a class="la-nav-menu-item" role="menuitem" href="/dashboard">Dashboard</a>' +
+          '<a class="la-nav-menu-item" role="menuitem" href="/dashboard?mode=peserta">' + (isOwnerPrem ? 'Mode Peserta (Premium)' : 'Dashboard') + '</a>' +
           '<button type="button" class="la-nav-menu-item" role="menuitem" id="laNavProfileBtn">Profil Saya</button>' +
           '<a class="la-nav-menu-item" role="menuitem" href="/akun?tab=pengaturan">Pengaturan</a>' +
-          (isAdmin ? '<a class="la-nav-menu-item" role="menuitem" href="/admin">Panel Super Admin</a>' : '') +
+          (isAdmin ? '<a class="la-nav-menu-item" role="menuitem" href="/admin">Mode Admin (Super Admin)</a>' : '') +
+          (!isAdmin && sess.ownerClaimEligible ? '<button type="button" class="la-nav-menu-item" role="menuitem" id="laNavClaimOwnerBtn" style="color:#92400e;font-weight:800;">Aktifkan Mode Admin</button>' : '') +
+          (!isAdmin && !sess.ownerClaimEligible && sess.ownerVerificationNeeded
+            ? '<div style="margin:4px 8px;padding:8px 10px;border-radius:10px;background:#fffbeb;border:1px solid #f59e0b;color:#78350f;font-size:11.5px;line-height:1.4;">' +
+              '<strong>Pemilik terdeteksi!</strong><br>Masuk dengan Google agar Mode Admin &amp; Premium Pemilik langsung aktif.' +
+              '<button type="button" id="laNavGoogleOwnerBtn" style="margin-top:6px;width:100%;padding:6px 8px;border-radius:8px;border:0;background:#d97706;color:#fff;font-weight:800;font-size:11.5px;cursor:pointer;">Masuk Google (Aktifkan Otomatis)</button>' +
+              '</div>'
+            : '') +
           '<button type="button" class="la-nav-menu-item danger" role="menuitem" id="laNavLogoutBtn">Keluar</button>' +
           '</div>' +
           '</div>';
@@ -1285,6 +1355,38 @@
           closeMenu();
           renderProfile();
         });
+        const navClaimBtn = navActions.querySelector('#laNavClaimOwnerBtn');
+        if (navClaimBtn) {
+          navClaimBtn.addEventListener('click', async () => {
+            navClaimBtn.disabled = true;
+            navClaimBtn.textContent = 'Mengaktifkan…';
+            try {
+              await fb.apiCall('/api/admin/claim-owner', 'POST', {});
+              await fb.getUserProfile();
+              closeMenu();
+              updateNavbar();
+            } catch (_) {
+              closeMenu();
+              window.location.href = '/admin';
+            }
+          });
+        }
+        const navGoogleOwnerBtn = navActions.querySelector('#laNavGoogleOwnerBtn');
+        if (navGoogleOwnerBtn) {
+          navGoogleOwnerBtn.addEventListener('click', async () => {
+            navGoogleOwnerBtn.disabled = true;
+            navGoogleOwnerBtn.textContent = 'Menghubungkan…';
+            try {
+              await fb.signInWithGoogle({ rememberMe: true });
+              await fb.getUserProfile();
+              closeMenu();
+              updateNavbar();
+            } catch (_) {
+              closeMenu();
+              window.location.href = '/admin';
+            }
+          });
+        }
         navActions.querySelector('#laNavLogoutBtn').addEventListener('click', async () => {
           closeMenu();
           await fb.logOut();

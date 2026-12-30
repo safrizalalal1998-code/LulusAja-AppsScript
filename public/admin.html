@@ -26,6 +26,11 @@
     table { border-collapse: collapse; width: 100%; }
     th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 13px; text-align: left; }
     th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    .adm-mode-switch { display: inline-flex; align-items: center; padding: 3px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg); gap: 2px; }
+    .adm-mode-pill { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 800; text-decoration: none; color: var(--muted); white-space: nowrap; transition: background .15s, color .15s; }
+    .adm-mode-pill.active { background: #102942; color: #fff; }
+    body.dark .adm-mode-pill.active { background: #087f63; }
+    .adm-mode-pill:not(.active):hover { background: #ecfdf5; color: #047857; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -59,7 +64,7 @@
         <button class="adm-nav-btn" data-adm-tab="system">Sistem &amp; Audit</button>
       </nav>
       <div class="mt-auto pt-4 border-t grid gap-2" style="border-color:var(--line)">
-        <a href="/dashboard" class="adm-btn text-center no-underline">Dashboard Belajar</a>
+        <a href="/dashboard?mode=peserta" data-adm-mode="participant" class="adm-btn adm-btn-primary text-center no-underline">Mode Peserta (Premium)</a>
         <button id="admLogout" type="button" class="adm-btn adm-btn-danger">Keluar</button>
       </div>
     </aside>
@@ -74,6 +79,10 @@
           </div>
         </div>
         <div class="flex items-center gap-2">
+          <nav class="adm-mode-switch" aria-label="Pilih mode tampilan">
+            <a href="/dashboard?mode=peserta" data-adm-mode="participant" class="adm-mode-pill">Peserta</a>
+            <span class="adm-mode-pill active" aria-current="true">Admin</span>
+          </nav>
           <button id="admThemeBtn" type="button" class="adm-btn px-3 min-h-[38px]" aria-label="Ganti tema">Tema</button>
           <span id="admOwnerBadge" class="hidden sm:inline-flex items-center px-3 py-1 rounded-full text-xs font-bold" style="background:#fef3c7;color:#7a5400">Super Admin</span>
         </div>
@@ -109,7 +118,7 @@
     </form>
   </dialog>
 
-  <script type="module" src="/assets/js/firebase-client.js"></script>
-  <script defer src="/assets/js/admin-app.js"></script>
+  <script type="module" src="/assets/js/firebase-client.js?v=20261230d"></script>
+  <script defer src="/assets/js/admin-app.js?v=20261230d"></script>
 </body>
 </html>

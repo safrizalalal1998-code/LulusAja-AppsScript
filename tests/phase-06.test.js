@@ -256,7 +256,7 @@ test('HTTP endpoints: /latihan, collections, session free cap, post-submit grade
 
     const colRes = await fetch(base + '/api/questions/collections').then((r) => r.json());
     assert.equal(colRes.ok, true);
-    assert.equal(colRes.totalCpns, 206);
+    assert.equal(colRes.totalCpns, 756); // 206 legacy+p06 + 550 CPNS 2024/2025 expansion
     assert.equal(colRes.targetTotalCpns, 440);
 
     const sesRes = await fetch(base + '/api/questions/session?collection=cpns-2026&count=25').then((r) => r.json());

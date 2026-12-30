@@ -154,20 +154,27 @@ test('RBAC prevents unverified spoofing and never auto-promotes first user', () 
   assert.equal(adminRec.role, 'admin');
 });
 
-test('Pricing rules enforce CPNS 2-plan Rp150.000, retire Max, preserve legacy receipts', () => {
+test('Pricing 2.0 enforces CPNS 50k, PPPK 50k, School 100k, retires Max, preserves legacy receipts', () => {
   const pub = getPublicConfig();
   assert.equal(pub.merchant.nmid, MERCHANT.nmid);
+  assert.equal(pub.pricingVersion, '2.0');
+  assert.equal(pub.freeLimit, 10);
   assert.equal(pub.cpnsPricing.free.price, 0);
   assert.equal(pub.cpnsPricing.free.uniqueQuestionLimit, 10);
-  assert.equal(pub.cpnsPricing.premium.price, 150000);
-  assert.equal(pub.cpnsPricing.premium.regularPlanPrice, 180000);
+  assert.equal(pub.cpnsPricing.premium.price, 50000);
+  assert.equal(pub.programPricing.cpns.price, 50000);
+  assert.equal(pub.programPricing.pppk.price, 50000);
+  assert.equal(pub.programPricing.school.price, 100000);
   assert.equal(pub.cpnsPricing.maxRetiredForNewOrders, true);
 
-  assert.equal(computeOrderPrice('cpns', 'nv01').amount, 150000);
+  assert.equal(computeOrderPrice('cpns', 'nv01').amount, 50000);
+  assert.equal(computeOrderPrice('pppk', 'pppk_prem').amount, 50000);
+  assert.equal(computeOrderPrice('school', 'school_prem').amount, 100000);
   assert.equal(computeOrderPrice('cpns', 'max01').allowed, false);
   assert.equal(computeOrderPrice('pppk', 'nv01').allowed, false);
 
   // Legacy receipts preserved
+  assert.equal(isAcceptedOrderAmount('nv01', 50000, true), true);
   assert.equal(isAcceptedOrderAmount('nv01', 150000, true), true);
   assert.equal(isAcceptedOrderAmount('nv01', 100000, true), true);
   assert.equal(isAcceptedOrderAmount('nv01', 15000, false), true);
@@ -319,7 +326,9 @@ test('Express API enforces auth, owner RBAC, restricted CORS, retired Max block,
     const cfgRes = await fetch(`${baseUrl}/api/config/public`);
     assert.equal(cfgRes.status, 200);
     const cfgBody = await cfgRes.json();
-    assert.equal(cfgBody.config.cpnsPricing.premium.price, 150000);
+    assert.equal(cfgBody.config.cpnsPricing.premium.price, 50000);
+    assert.equal(cfgBody.config.programPricing.pppk.price, 50000);
+    assert.equal(cfgBody.config.programPricing.school.price, 100000);
     assert.equal(cfgBody.auth.firebaseEnabled, true);
 
     const healthRes = await fetch(`${baseUrl}/health`);

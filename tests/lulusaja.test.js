@@ -281,11 +281,14 @@ test('Express RPC endpoint enforces allowlist, headers, validation, static SVG a
     assert.ok(homeHtml.includes('/assets/logos/favicon.svg'));
     assert.ok(homeHtml.includes('/assets/logos/lulusaja-logo.svg'));
     assert.ok(homeHtml.includes('/assets/logos/lulusaja-logo-dark.svg'));
-    assert.ok(homeHtml.includes('Rp150.000'));
-    assert.ok(homeHtml.includes('Rp180.000'));
-    assert.ok(homeHtml.includes('HEMAT Rp30.000'));
+    assert.ok(homeHtml.includes('Rp50.000'));
+    assert.ok(homeHtml.includes('Rp100.000'));
+    assert.ok(homeHtml.includes('Pilih Paket Belajarmu'));
     assert.ok(homeHtml.includes('Coba Gratis Sekarang'));
-    assert.ok(homeHtml.includes('Buka Semua Fitur Premium'));
+    assert.ok(homeHtml.includes('Aktifkan Premium CPNS'));
+    assert.equal(homeHtml.includes('Rp150.000'), false);
+    assert.equal(homeHtml.includes('Rp180.000'), false);
+    assert.equal(homeHtml.includes('HEMAT Rp30.000'), false);
     assert.equal(homeHtml.includes('Rp19.000'), false);
     assert.equal(homeHtml.includes('Rp200.000'), false);
     assert.equal(homeHtml.includes('Ranking peserta'), false);

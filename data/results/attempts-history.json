@@ -1,5 +1,2501 @@
 [
   {
+    "id": "ATT-1798637092658-f738",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 55,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T13:24:52.658Z",
+    "submittedAt": "2026-12-30T13:24:52.658Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798637019700-b6fc",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 54,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T13:23:39.700Z",
+    "submittedAt": "2026-12-30T13:23:39.700Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798636923988-eb5b",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 53,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T13:22:03.988Z",
+    "submittedAt": "2026-12-30T13:22:03.988Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798636899926-6911",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 52,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T13:21:39.926Z",
+    "submittedAt": "2026-12-30T13:21:39.926Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798635477680-1dc9",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 51,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:57:57.680Z",
+    "submittedAt": "2026-12-30T12:57:57.680Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798635216990-8c1f",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 50,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:53:36.990Z",
+    "submittedAt": "2026-12-30T12:53:36.990Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798634165400-6264",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 49,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:36:05.400Z",
+    "submittedAt": "2026-12-30T12:36:05.400Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798634086634-337c",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 48,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:34:46.634Z",
+    "submittedAt": "2026-12-30T12:34:46.634Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798633974542-27ef",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 47,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:32:54.542Z",
+    "submittedAt": "2026-12-30T12:32:54.542Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798633848349-b295",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 46,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:30:48.349Z",
+    "submittedAt": "2026-12-30T12:30:48.349Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798633769376-b478",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 45,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:29:29.376Z",
+    "submittedAt": "2026-12-30T12:29:29.376Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798632479795-49ef",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 44,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T12:07:59.795Z",
+    "submittedAt": "2026-12-30T12:07:59.795Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798631635877-5712",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 43,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T11:53:55.877Z",
+    "submittedAt": "2026-12-30T11:53:55.877Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798630947736-ba6d",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 42,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T11:42:27.736Z",
+    "submittedAt": "2026-12-30T11:42:27.736Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798625056040-a2c8",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 41,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T10:04:16.040Z",
+    "submittedAt": "2026-12-30T10:04:16.040Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798623767509-df69",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 40,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:42:47.509Z",
+    "submittedAt": "2026-12-30T09:42:47.509Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798623711267-cfe7",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 39,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:41:51.267Z",
+    "submittedAt": "2026-12-30T09:41:51.267Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798623597206-778b",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 38,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:39:57.206Z",
+    "submittedAt": "2026-12-30T09:39:57.206Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798623519035-6696",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 37,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:38:39.035Z",
+    "submittedAt": "2026-12-30T09:38:39.035Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798623503329-8433",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 36,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:38:23.329Z",
+    "submittedAt": "2026-12-30T09:38:23.329Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798622026571-19d7",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 35,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T09:13:46.571Z",
+    "submittedAt": "2026-12-30T09:13:46.571Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798620773724-6370",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 34,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-30",
+    "createdAt": "2026-12-30T08:52:53.724Z",
+    "submittedAt": "2026-12-30T08:52:53.724Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798544857023-8148",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 33,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-29",
+    "createdAt": "2026-12-29T11:47:37.023Z",
+    "submittedAt": "2026-12-29T11:47:37.023Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798544842633-8166",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 32,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-29",
+    "createdAt": "2026-12-29T11:47:22.633Z",
+    "submittedAt": "2026-12-29T11:47:22.633Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798544702852-6aad",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 31,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-29",
+    "createdAt": "2026-12-29T11:45:02.852Z",
+    "submittedAt": "2026-12-29T11:45:02.852Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
+    "id": "ATT-1798544687994-eba8",
+    "idempotencyKey": "",
+    "ownerUid": "u-pppk-1",
+    "displayName": "Rina Guru",
+    "program": "pppk",
+    "track": "guru",
+    "occupation": "guru-kelas-sd",
+    "schoolLevel": "",
+    "schoolGrade": "",
+    "subject": "",
+    "chapter": "",
+    "collection": "",
+    "examType": "latihan",
+    "mode": "latihan",
+    "title": "Latihan PPPK · GURU",
+    "attemptNumber": 30,
+    "scoringConfigVersion": "pppk-cat-2024-ref-v1",
+    "scoringScaleKey": "pppk:latihan:4",
+    "dayKey": "2026-12-29",
+    "createdAt": "2026-12-29T11:44:47.994Z",
+    "submittedAt": "2026-12-29T11:44:47.994Z",
+    "durationSec": null,
+    "answeredCount": 1,
+    "correctCount": 0,
+    "highestChoiceCount": 0,
+    "unansweredCount": 0,
+    "totalScore": 2,
+    "maxPossible": 4,
+    "percentage": 50,
+    "finished": true,
+    "isPublicSample": false,
+    "categories": [
+      {
+        "category": "Manajerial",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "passingRef": null,
+        "isWeighted": true,
+        "highestChoiceCount": 0,
+        "partialWeightedCount": 1,
+        "unanswered": 0,
+        "avgSec": null
+      }
+    ],
+    "subtopics": [
+      {
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "answered": 1,
+        "correct": 0,
+        "score": 2,
+        "maxScore": 4,
+        "pct": 50,
+        "mastery": "lemah"
+      }
+    ],
+    "timing": {
+      "hasTimingData": false,
+      "totalDurationSec": null,
+      "avgSecPerQuestion": null,
+      "longestSec": null,
+      "fastestSec": null,
+      "unansweredCount": 0,
+      "byCategory": [],
+      "note": "Data waktu belum tersedia"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Manajerial · Integritas (50%)"
+    ],
+    "recommendation": "Prioritaskan sesi berikutnya pada kompetensi Manajerial · Integritas, baca rasional opsi terbaik, lalu ulangi soal dengan skor belum maksimal.",
+    "questionVersionRefs": [
+      {
+        "id": "PPPK-MAN-001",
+        "v": 1
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "PPPK-MAN-001",
+        "version": 1,
+        "category": "Manajerial",
+        "subcategory": "Integritas",
+        "selectedIndex": 1,
+        "score": 2,
+        "maxScore": 4,
+        "isCorrect": false,
+        "unanswered": false,
+        "timeSpentSec": null
+      }
+    ]
+  },
+  {
     "id": "ATT-1798542371135-eb94",
     "idempotencyKey": "",
     "ownerUid": "u-pppk-1",

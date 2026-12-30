@@ -1,17 +1,41 @@
 'use strict';
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const nodeCrypto = require('crypto');
 const express = require('express');
 const { createGasRuntime } = require('./gas-runtime');
-const { getPublicConfig, computeOrderPrice, MERCHANT } = require('./lib/pricing');
+const {
+  getPublicConfig,
+  computeOrderPrice,
+  buildProgramPricing,
+  validatePricingOverrideInput,
+  MERCHANT,
+  PROGRAM_PRICING,
+  hasProgramEntitlement,
+  formatIdr,
+} = require('./lib/pricing');
+const {
+  countActiveSubscribersFromEntitlements,
+  createSiteStatsStore,
+  createPricingStore,
+  createPresenceTracker,
+} = require('./lib/site-stats');
+const { applyHomeRedesign } = require('./lib/home-redesign');
 const {
   createFirebaseAuthVerifier,
   extractBearerToken,
   resolveRole,
   buildOwnerSubscription,
 } = require('./lib/firebase-auth');
+const {
+  getConfiguredOwnerEmail,
+  getConfiguredOwnerUid,
+  createOwnerBindingStore,
+  getEffectiveOwnerEnv,
+  isEligibleOwnerCandidate,
+} = require('./lib/owner-binding');
 const {
   FirestoreRestRepository,
   MemoryTestRepository,
@@ -318,7 +342,7 @@ const STYLE_TAIL_PATCH = `auto;max-width:440px;width:calc(100% - 32px);padding:0
 </style>`;
 
 // Client-side shim mapping google.script.run, url, and history to Express RPC endpoints.
-const GAS_CLIENT_SHIM = `<script type="module" src="/assets/js/firebase-client.js"></script>
+const GAS_CLIENT_SHIM = `<script type="module" src="/assets/js/firebase-client.js?v=20261230c"></script>
 <script>
 (function () {
   if (typeof window.google === 'undefined') window.google = {};
@@ -508,8 +532,16 @@ function enhanceGratisHtml(html) {
     'Latihan Gratis – LulusAja (CPNS, PPPK, SD, SMP dan SMA)',
     'Coba latihan gratis tanpa akun untuk CPNS, PPPK, dan Sekolah di LulusAja lengkap dengan pembahasan, cetak hasil, dan unduh PDF A4.'
   );
+  if (!out.includes('/assets/css/cat3-theme.css') && /<\/head>/i.test(out)) {
+    out = out.replace(/<\/head>/i, '<link rel="stylesheet" href="/assets/css/cat3-theme.css">\n</head>');
+  }
   if (!out.includes('/assets/js/gratis-enhance.js') && /<\/body>/i.test(out)) {
-    out = out.replace(/<\/body>/i, '<script defer src="/assets/js/gratis-enhance.js"></script>\n</body>');
+    out = out.replace(
+      /<\/body>/i,
+      '<script defer src="/assets/js/cat-storage.js"></script>\n' +
+        '<script defer src="/assets/js/cat-ui.js"></script>\n' +
+        '<script defer src="/assets/js/gratis-enhance.js"></script>\n</body>'
+    );
   }
   return out;
 }
@@ -587,7 +619,7 @@ function enhanceIndexHtml(html) {
     `</div></div></section>`;
   out = out.replace(/<section class="exam-info">/i, programAndStepsSection + '\n<section class="exam-info">');
 
-  const pricingReplacement = `<section class="section pricing-section" id="paket"><div class="container"><div class="section-heading"><span class="eyebrow">PAKET BELAJAR CPNS</span><h2>Dua Paket Jelas, <span class="accent">Tanpa Biaya Tersembunyi</span></h2><p>Mulai gratis dengan 10 soal unik atau buka seluruh fitur CPNS dengan satu paket Premium. Perpanjangan manual tanpa tagihan otomatis.</p></div><div class="la-pricing-grid"><article class="la-plan-free"><span class="la-plan-tag">GRATIS</span><h3>Gratis</h3><p class="la-plan-sub">Kenali alur belajar, skor, dan pembahasan sebelum meningkatkan akses.</p><div class="la-price-row"><span class="la-price-main">Rp0</span><span class="la-price-unit">/ tanpa batas waktu</span></div><ul class="la-check"><li>Maksimal 10 soal unik CPNS (termasuk 3 soal pratinjau)</li><li>Simulasi CAT dasar 10 menit (TWK, TIU, TKP)</li><li>Pembahasan dan hasil penilaian otomatis</li><li>Latihan ulang soal yang sama kapan saja</li></ul><div class="la-cta-wrap"><a href="/?preview=gratis&amp;program=cpns" class="la-cta-free">Coba Gratis Sekarang</a></div></article><article class="la-plan-prem"><span class="la-plan-tag">AKSES LENGKAP</span><h3>Premium</h3><p class="la-plan-sub">Semua fitur CPNS dalam satu paket bulanan. Seluruh materi Premium dan Max sebelumnya sudah digabung di sini.</p><div class="la-strike-row"><span class="la-strike">Rencana reguler Rp180.000</span><span class="la-save">HEMAT Rp30.000</span></div><div class="la-price-row"><span class="la-price-main">Rp150.000</span><span class="la-price-unit">/ bulan</span></div><p class="la-daily">Setara sekitar Rp5.000 per hari (30 hari)</p><ul class="la-check"><li>Seluruh manfaat paket Gratis</li><li>Tes diagnostik kemampuan 15 soal</li><li>Simulasi SKD lengkap 110 soal (100 menit)</li><li>Latihan terarah TWK, TIU, dan TKP</li><li>Kuis numerik harian (5 soal per hari)</li><li>40 soal TIU khusus &amp; penalaran tingkat lanjut</li><li>Tantangan kecepatan 3 menit</li><li>Buku kesalahan &amp; analisis kelemahan</li><li>Grafik perkembangan skor</li><li>Rencana belajar personal 7 hari</li></ul><details class="la-sample"><summary>Lihat contoh pembahasan &amp; analisis</summary><p><strong>TWK · Kesetaraan:</strong> Menyediakan jalur luring dengan kriteria penilaian sama memastikan warga yang kesulitan akses aplikasi tetap memiliki kesempatan setara—bukan sekadar menambah waktu pengiriman.</p><p><strong>Analisis otomatis:</strong> Skor dikelompokkan per kategori (TWK, TIU, TKP) dan soal yang keliru masuk otomatis ke buku kesalahan serta prioritas rencana 7 hari.</p></details><div class="la-cta-wrap"><button type="button" class="la-cta-prem" data-la-open-qris="cpns" style="width:100%;cursor:pointer">Buka Semua Fitur Premium · QRIS DANA</button></div></article></div><div class="la-prog-strip"><a class="la-prog-pill" href="/dashboard?program=cpns"><img src="/assets/logos/icon-cpns.svg" alt="CPNS">Program CPNS</a><a class="la-prog-pill" href="/dashboard?program=pppk"><img src="/assets/logos/icon-pppk.svg" alt="PPPK">Program PPPK</a><a class="la-prog-pill" href="/dashboard?program=school"><img src="/assets/logos/icon-sekolah.svg" alt="Sekolah">Program Sekolah</a></div><p class="pricing-note">Pembayaran langsung via QRIS DANA Bisnis (a.n. safrizal · NMID ID1026521503486) · Aktivasi 1 bulan kalender setelah konfirmasi manual pemilik · Tanpa debit otomatis.</p></div></section>`;
+  const pricingReplacement = `<section class="section pricing-section" id="paket"><div class="container"><div class="section-heading"><span class="eyebrow">PRICING 2.0</span><h2>Pilih Paket <span class="accent">Belajarmu</span></h2><p>Mulai gratis dengan 10 soal unik lintas program atau aktifkan Premium sesuai program pilihanmu. Perpanjangan manual tanpa tagihan otomatis.</p></div><div class="la-pricing-grid"><article class="la-plan-free"><span class="la-plan-tag">GRATIS</span><h3>Gratis</h3><p class="la-plan-sub">Kenali alur belajar, skor, dan pembahasan sebelum meningkatkan akses.</p><div class="la-price-row"><span class="la-price-main">Rp0</span><span class="la-price-unit">/ tanpa batas waktu</span></div><ul class="la-check"><li>Maksimal 10 soal unik</li><li>Pembahasan soal &amp; penilaian otomatis</li><li>Progres belajar &amp; riwayat latihan dasar</li><li>Akses HP dan laptop</li></ul><div class="la-cta-wrap"><a href="/?preview=gratis&amp;program=cpns" class="la-cta-free">Coba Gratis Sekarang</a></div></article><article class="la-plan-prem"><span class="la-plan-tag">AKSES LENGKAP</span><h3>Premium</h3><p class="la-plan-sub">CPNS Rp50.000/bulan · PPPK Rp50.000/bulan · Sekolah Rp100.000/bulan. Tanpa debit otomatis.</p><div class="la-price-row"><span class="la-price-main">Rp50.000</span><span class="la-price-unit">/ bulan (CPNS &amp; PPPK)</span></div><p class="la-daily">Setara sekitar Rp1.667 per hari (30 hari) · Sekolah Rp100.000 / bulan (Rp3.333/hari)</p><ul class="la-check"><li>Seluruh bank soal sesuai program</li><li>Simulasi CAT lengkap &amp; pembahasan</li><li>Rotasi soal otomatis &amp; latihan adaptif</li><li>Buku kesalahan &amp; laporan PDF</li></ul><div class="la-cta-wrap"><button type="button" class="la-cta-prem" data-la-open-qris="cpns" style="width:100%;cursor:pointer">Aktifkan Premium CPNS</button></div></article></div><div class="la-prog-strip"><a class="la-prog-pill" href="/dashboard?program=cpns"><img src="/assets/logos/icon-cpns.svg" alt="CPNS">Program CPNS</a><a class="la-prog-pill" href="/dashboard?program=pppk"><img src="/assets/logos/icon-pppk.svg" alt="PPPK">Program PPPK</a><a class="la-prog-pill" href="/dashboard?program=school"><img src="/assets/logos/icon-sekolah.svg" alt="Sekolah">Program Sekolah</a></div><p class="pricing-note">Pembayaran langsung via QRIS DANA Bisnis (a.n. safrizal · NMID ID1026521503486) · Aktivasi 1 bulan kalender setelah konfirmasi manual pemilik · Tanpa debit otomatis.</p></div></section>`;
   out = out.replace(/<section[^>]*id=["']paket["'][\s\S]*?<\/section>/i, pricingReplacement);
 
   // Phase 03: Unified Footer with working policy modals and official government references
@@ -603,9 +635,10 @@ function enhanceIndexHtml(html) {
   if (!out.includes('/assets/js/auth-ui.js') && /<\/head>/i.test(out)) {
     out = out.replace(
       /<\/head>/i,
-      '<script type="module" src="/assets/js/firebase-client.js"></script>\n<script defer src="/assets/js/qris-modal.js"></script>\n<script defer src="/assets/js/auth-ui.js"></script>\n<script defer src="/assets/js/site-ui.js"></script>\n</head>'
+      '<script type="module" src="/assets/js/firebase-client.js?v=20261230c"></script>\n<script defer src="/assets/js/qris-modal.js?v=20261230c"></script>\n<script defer src="/assets/js/auth-ui.js?v=20261230c"></script>\n<script defer src="/assets/js/site-ui.js?v=20261230c"></script>\n</head>'
     );
   }
+  out = applyHomeRedesign(out, { merchantWhatsapp: MERCHANT.whatsapp });
   return out;
 }
 
@@ -655,11 +688,29 @@ function createApp(options = {}) {
   const gas = options.gas || createGasRuntime();
   const firebaseCfg =
     options.firebaseConfig !== undefined ? options.firebaseConfig : loadFirebaseAppletConfig();
-  const projectId =
-    (options.projectId || env.FIREBASE_PROJECT_ID || (firebaseCfg && firebaseCfg.projectId) || '').trim();
-  const databaseId =
-    (options.databaseId || env.FIREBASE_DATABASE_ID || (firebaseCfg && firebaseCfg.firestoreDatabaseId) || '(default)').trim();
-  const emulatorHost = (options.emulatorHost || env.FIRESTORE_EMULATOR_HOST || '').trim();
+  const cfgProjectId = firebaseCfg && firebaseCfg.projectId ? String(firebaseCfg.projectId).trim() : '';
+  const cfgDatabaseId = firebaseCfg && firebaseCfg.firestoreDatabaseId ? String(firebaseCfg.firestoreDatabaseId).trim() : '(default)';
+  const rawEnvProjectId = String(env.FIREBASE_PROJECT_ID || '').trim();
+  const isValidProjectId = (v) => /^[a-z][a-z0-9-]{4,29}$/.test(v);
+  const envProjectOk = rawEnvProjectId && isValidProjectId(rawEnvProjectId);
+  const projectId = (options.projectId || (envProjectOk ? rawEnvProjectId : cfgProjectId) || rawEnvProjectId || '').trim();
+  const rawEnvDbId = String(env.FIREBASE_DATABASE_ID || '').trim();
+  const isValidDbId = (v) => v === '(default)' || /^[a-z][a-z0-9-]{3,62}$/.test(v);
+  const envDbOk = rawEnvDbId && isValidDbId(rawEnvDbId);
+  const databaseId = (options.databaseId || (envDbOk ? rawEnvDbId : cfgDatabaseId) || '(default)').trim();
+  const rawEmulatorHost = String(env.FIRESTORE_EMULATOR_HOST || '').trim();
+  const isValidEmulatorHost = (v) => /^(?:https?:\/\/)?[a-zA-Z0-9._-]+:\d{1,5}\/?$/.test(v);
+  const emulatorHost = (options.emulatorHost || (isValidEmulatorHost(rawEmulatorHost) ? rawEmulatorHost : '') || '').trim();
+
+  if (rawEnvProjectId && !envProjectOk && cfgProjectId) {
+    console.warn('[config] Ignoring invalid FIREBASE_PROJECT_ID override; using firebase-applet-config.json.');
+  }
+  if (rawEnvDbId && !envDbOk && cfgDatabaseId) {
+    console.warn('[config] Ignoring invalid FIREBASE_DATABASE_ID override; using firebase-applet-config.json.');
+  }
+  if (rawEmulatorHost && !isValidEmulatorHost(rawEmulatorHost)) {
+    console.warn('[config] Ignoring invalid FIRESTORE_EMULATOR_HOST override; using Cloud Firestore REST.');
+  }
 
   const authVerifier =
     options.authVerifier || (projectId ? createFirebaseAuthVerifier({ projectId }) : null);
@@ -719,19 +770,75 @@ function createApp(options = {}) {
   }
 
   const app = express();
+  const runtimeDir = options.runtimeDir
+    || (env.NODE_ENV === 'test'
+      ? path.join(os.tmpdir(), `lulusaja-test-runtime-${process.pid}`)
+      : path.join(__dirname, 'data', 'runtime'));
+  const siteStatsStore = options.siteStatsStore || createSiteStatsStore({ runtimeDir });
+  const pricingStore = options.pricingStore || createPricingStore({ runtimeDir });
+  const ownerBindingStore = options.ownerBindingStore || createOwnerBindingStore({ runtimeDir });
+  const presenceTracker = options.presenceTracker || createPresenceTracker({ ttlMs: 90000 });
+  const visitLimiter = createRateLimiter({
+    windowMs: 60 * 1000,
+    max: Number(options.visitRateLimitMax) || 30,
+  });
+  const heartbeatLimiter = createRateLimiter({
+    windowMs: 60 * 1000,
+    max: Number(options.heartbeatRateLimitMax) || 60,
+  });
+  let lastPublicStatsSyncMs = 0;
+  let lastPricingSyncMs = 0;
+
+  async function syncPricingFromFirestore(force = false) {
+    if (!repository || options.pricingStore) return;
+    const now = Date.now();
+    if (!force && now - lastPricingSyncMs < 60 * 1000) return;
+    lastPricingSyncMs = now;
+    try {
+      const doc = await repository.get('appSettings', 'pricing_override');
+      if (doc && doc.data && doc.data.value && typeof doc.data.value === 'object') {
+        const remoteTs = Date.parse(doc.data.updatedAt || doc.updateTime || '') || 0;
+        const localState = pricingStore.getState();
+        const localTs = Date.parse(localState.updatedAt || '') || 0;
+        if (remoteTs > localTs && doc.data.value.overrides) {
+          pricingStore.saveOverrides(doc.data.value.overrides, {
+            updatedBy: doc.data.value.updatedBy || 'firestore-sync',
+          });
+        }
+      }
+    } catch (_) {
+      // Non-blocking fallback to local runtime pricing store.
+    }
+  }
+
+  async function syncPublicSubscriberCountFromFirestore(force = false) {
+    if (!repository || options.siteStatsStore) return;
+    const now = Date.now();
+    if (!force && now - lastPublicStatsSyncMs < 60 * 1000) return;
+    lastPublicStatsSyncMs = now;
+    try {
+      const doc = await repository.get('appSettings', 'public_stats');
+      if (doc && doc.data && doc.data.value && Number.isFinite(Number(doc.data.value.activeSubscribers))) {
+        siteStatsStore.setActiveSubscribers(Number(doc.data.value.activeSubscribers));
+      }
+    } catch (_) {
+      // Non-blocking fallback to local runtime site stats.
+    }
+  }
+
   const pppkStore = options.pppkStore || defaultPppkStore;
   const schoolStore = options.schoolStore || defaultSchoolStore;
   const resultsStore = options.resultsStore || defaultResultsStore;
   const workspaceService = options.workspaceService || createWorkspaceService({
     resultsStore,
-    getCpnsBank: () => loadStructuredBank(gas),
+    getCpnsBank: () => loadStructuredBank(gas, { includeExpansion: true }),
     pppkStore,
     schoolStore,
   });
   const analyticsService = options.analyticsService || createAnalyticsService({
     resultsStore,
     workspaceService,
-    getCpnsBank: () => loadStructuredBank(gas),
+    getCpnsBank: () => loadStructuredBank(gas, { includeExpansion: true }),
     pppkStore,
     schoolStore,
   });
@@ -791,6 +898,32 @@ function createApp(options = {}) {
       throw err;
     }
     const verified = await authVerifier.verifyIdToken(token);
+    const configuredOwnerEmail = getConfiguredOwnerEmail(env);
+    const envOwnerUid = getConfiguredOwnerUid(env);
+
+    // Sync immutable Firestore ownerBinding/primary only for verified owner email when env UID is unset.
+    if (
+      !envOwnerUid
+      && !ownerBindingStore.getBinding()
+      && repository
+      && verified.emailVerified
+      && verified.email === configuredOwnerEmail
+    ) {
+      try {
+        const bDoc = await repository.get('ownerBinding', 'primary', { idToken: token });
+        if (bDoc && bDoc.data && bDoc.data.uid && bDoc.data.email) {
+          ownerBindingStore.bindOwner({
+            uid: bDoc.data.uid,
+            email: bDoc.data.email,
+            source: 'firestore',
+            boundAt: typeof bDoc.data.boundAt === 'string' ? bDoc.data.boundAt : null,
+          });
+        }
+      } catch (_) {
+        // Non-fatal: binding simply does not exist yet or cannot be read.
+      }
+    }
+
     let adminRecords = {};
     if (repository && verified.uid && verified.emailVerified) {
       try {
@@ -802,8 +935,18 @@ function createApp(options = {}) {
         // Non-admins receive 403/404 when reading admins/{uid}; treat safely as non-admin.
       }
     }
-    const roleInfo = resolveRole(verified, env, adminRecords);
-    return { token, user: Object.assign({}, verified, roleInfo) };
+    const activeBinding = ownerBindingStore.getBinding();
+    const effectiveEnv = getEffectiveOwnerEnv(env, activeBinding);
+    const roleInfo = resolveRole(verified, effectiveEnv, adminRecords);
+    const ownerEligibility = isEligibleOwnerCandidate(verified, env, activeBinding);
+    return {
+      token,
+      user: Object.assign({}, verified, roleInfo, {
+        ownerClaimEligible: ownerEligibility.ownerClaimEligible,
+        ownerVerificationNeeded: ownerEligibility.ownerVerificationNeeded,
+        ownerBindingSource: ownerEligibility.bindingSource,
+      }),
+    };
   }
 
   async function recordFirestoreAudit(authCtx, action, targetId, outcome, meta = '') {
@@ -845,16 +988,72 @@ function createApp(options = {}) {
     res.json(firebaseCfg);
   });
 
-  app.get('/api/config/public', (_req, res) => {
-    res.setHeader('Cache-Control', 'public, max-age=300');
+  app.get('/api/config/public', async (_req, res) => {
+    await syncPricingFromFirestore();
+    const pState = pricingStore.getState();
+    res.setHeader('Cache-Control', 'no-store');
     res.json({
       ok: true,
-      config: getPublicConfig(),
+      config: getPublicConfig(pState.overrides, { updatedAt: pState.updatedAt }),
       auth: {
         firebaseEnabled: Boolean(firebaseCfg && projectId),
         legacyOauthEnabled: Boolean(gas.context.laOauth_()),
       },
     });
+  });
+
+  // Public real aggregate website visitor, online presence & active subscriber statistics (zero PII, zero fabricated numbers)
+  app.get('/api/public/stats', async (_req, res) => {
+    await syncPublicSubscriberCountFromFirestore();
+    const stats = Object.assign({}, siteStatsStore.getStats(), {
+      onlineCount: presenceTracker.getOnlineCount(),
+    });
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ ok: true, stats });
+  });
+
+  app.post('/api/public/visit', rejectCrossSiteMutation, async (req, res) => {
+    const clientIp = req.ip || 'unknown';
+    if (!visitLimiter(clientIp + ':public-visit')) {
+      const stats = Object.assign({}, siteStatsStore.getStats(), {
+        onlineCount: presenceTracker.getOnlineCount(),
+      });
+      return res.json({ ok: true, counted: false, reason: 'rate_limited', stats });
+    }
+    const visitorId = String((req.body && req.body.visitorId) || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+    const userAgent = req.headers['user-agent'] || '';
+    const result = siteStatsStore.recordVisit({ ip: clientIp, userAgent, visitorId });
+    const presence = presenceTracker.touch(visitorId, { userAgent });
+    const stats = Object.assign({}, result.stats, { onlineCount: presence.onlineCount });
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ ok: true, counted: result.counted, reason: result.reason || null, stats });
+  });
+
+  app.post('/api/public/heartbeat', rejectCrossSiteMutation, (req, res) => {
+    const clientIp = req.ip || 'unknown';
+    if (!heartbeatLimiter(clientIp + ':public-heartbeat')) {
+      const onlineCount = presenceTracker.getOnlineCount();
+      return res.json({ ok: true, onlineCount, stats: Object.assign({}, siteStatsStore.getStats(), { onlineCount }) });
+    }
+    const visitorId = String((req.body && req.body.visitorId) || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+    const userAgent = req.headers['user-agent'] || '';
+    const presence = presenceTracker.touch(visitorId, { userAgent });
+    const stats = Object.assign({}, siteStatsStore.getStats(), { onlineCount: presence.onlineCount });
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ ok: true, active: presence.active, onlineCount: presence.onlineCount, stats });
+  });
+
+  app.post('/api/public/leave', rejectCrossSiteMutation, (req, res) => {
+    let rawId = '';
+    if (req.body && typeof req.body === 'object' && req.body.visitorId) {
+      rawId = req.body.visitorId;
+    } else if (typeof req.body === 'string') {
+      try { rawId = (JSON.parse(req.body) || {}).visitorId || ''; } catch (_) {}
+    }
+    const visitorId = String(rawId || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+    const onlineCount = presenceTracker.leave(visitorId);
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ ok: true, onlineCount });
   });
 
   app.post('/api/auth/session', rejectCrossSiteMutation, async (req, res) => {
@@ -930,6 +1129,8 @@ function createApp(options = {}) {
         authenticated: true,
         isPremium,
         isOwnerPremium: Boolean(ownerSub),
+        ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+        ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
         subscription,
         profileRecoveryNeeded,
         user: {
@@ -943,6 +1144,8 @@ function createApp(options = {}) {
           isAdmin: authCtx.user.isAdmin,
           isPremium,
           isOwnerPremium: Boolean(ownerSub),
+          ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+          ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
           subscriptionLabel: subscription.label,
         },
       });
@@ -965,6 +1168,8 @@ function createApp(options = {}) {
         ok: true,
         authenticated: true,
         isOwnerPremium: Boolean(ownerSub),
+        ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+        ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
         user: {
           uid: authCtx.user.uid,
           email: authCtx.user.email,
@@ -973,6 +1178,8 @@ function createApp(options = {}) {
           isOwner: authCtx.user.isOwner,
           isAdmin: authCtx.user.isAdmin,
           isOwnerPremium: Boolean(ownerSub),
+          ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+          ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
           subscriptionLabel: ownerSub ? ownerSub.label : '',
         },
       });
@@ -1054,6 +1261,8 @@ function createApp(options = {}) {
         subscription,
         isPremium,
         isOwnerPremium: Boolean(ownerSub),
+        ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+        ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
         profileRecoveryNeeded: Boolean(repository && !hadStoredProfile),
         user: {
           uid: authCtx.user.uid,
@@ -1065,6 +1274,8 @@ function createApp(options = {}) {
           isAdmin: authCtx.user.isAdmin,
           isPremium,
           isOwnerPremium: Boolean(ownerSub),
+          ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+          ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
           subscriptionLabel: subscription.label,
         },
       });
@@ -1202,18 +1413,155 @@ function createApp(options = {}) {
     }
   });
 
+  // One-time verified owner binding: enables Super Admin & Premium Pemilik without manual env editing
+  // while keeping resolveRole() strictly fail-closed until claimed (or overridden by LULUSAJA_OWNER_UID).
+  app.post('/api/admin/claim-owner', rejectCrossSiteMutation, async (req, res) => {
+    const clientIp = req.ip || 'unknown';
+    if (!authLimiter(clientIp + ':claim-owner')) {
+      return res.status(429).json({ ok: false, error: 'Terlalu banyak percobaan. Coba lagi sebentar.' });
+    }
+    try {
+      const authCtx = await resolveRequestAuth(req, { required: true });
+      const user = authCtx.user;
+      const configuredOwnerEmail = getConfiguredOwnerEmail(env);
+      const envOwnerUid = getConfiguredOwnerUid(env);
+
+      if (envOwnerUid) {
+        if (user.isOwner) {
+          const ownerSub = buildOwnerSubscription(user);
+          return res.json({
+            ok: true,
+            alreadyBound: true,
+            source: 'env',
+            role: 'super_admin',
+            isOwner: true,
+            isAdmin: true,
+            isOwnerPremium: true,
+            subscriptionLabel: ownerSub.label,
+          });
+        }
+        return res.status(403).json({
+          ok: false,
+          code: 'OWNER_ENV_LOCKED',
+          error: 'Otorisasi pemilik dikunci oleh konfigurasi server.',
+        });
+      }
+
+      if (!user.email || user.email.toLowerCase() !== configuredOwnerEmail) {
+        logAudit({ event: 'owner_claim_denied_email', ok: false });
+        return res.status(403).json({
+          ok: false,
+          code: 'OWNER_EMAIL_MISMATCH',
+          error: 'Aktivasi pemilik hanya tersedia untuk email pemilik LulusAja.',
+        });
+      }
+
+      if (!user.emailVerified) {
+        logAudit({ event: 'owner_claim_denied_unverified', ok: false });
+        return res.status(403).json({
+          ok: false,
+          code: 'OWNER_EMAIL_UNVERIFIED',
+          ownerVerificationNeeded: true,
+          error: 'Verifikasi email terlebih dahulu atau masuk menggunakan Google agar email terverifikasi otomatis.',
+        });
+      }
+
+      // Check Firestore binding first if local store is empty (multi-instance consistency).
+      if (repository && !ownerBindingStore.getBinding()) {
+        try {
+          const bDoc = await repository.get('ownerBinding', 'primary', { idToken: authCtx.token });
+          if (bDoc && bDoc.data && bDoc.data.uid && bDoc.data.email) {
+            ownerBindingStore.bindOwner({
+              uid: bDoc.data.uid,
+              email: bDoc.data.email,
+              source: 'firestore',
+              boundAt: typeof bDoc.data.boundAt === 'string' ? bDoc.data.boundAt : null,
+            });
+          }
+        } catch (_) {}
+      }
+
+      const bound = ownerBindingStore.bindOwner({
+        uid: user.uid,
+        email: user.email,
+        source: 'claim',
+      });
+      if (!bound.ok) {
+        return res.status(bound.status || 409).json({
+          ok: false,
+          code: bound.code || 'OWNER_BIND_FAILED',
+          error: bound.error,
+        });
+      }
+
+      if (repository && !bound.alreadyBound) {
+        try {
+          await repository.put(
+            'ownerBinding',
+            'primary',
+            {
+              uid: user.uid,
+              email: configuredOwnerEmail,
+              role: 'super_admin',
+              active: true,
+              boundAt: new Date(),
+            },
+            { idToken: authCtx.token, serverTimestampFields: ['boundAt'], exists: false }
+          );
+        } catch (_) {
+          // Local atomic binding already succeeded; Firestore sync is best-effort for persistence.
+        }
+      }
+
+      const promotedUser = Object.assign({}, user, { role: 'super_admin', isOwner: true, isAdmin: true });
+      const ownerSub = buildOwnerSubscription(promotedUser);
+      logAudit({ event: 'owner_claim_success', alreadyBound: bound.alreadyBound, ok: true });
+      res.json({
+        ok: true,
+        alreadyBound: bound.alreadyBound,
+        source: 'claim',
+        role: 'super_admin',
+        isOwner: true,
+        isAdmin: true,
+        isOwnerPremium: true,
+        subscriptionLabel: ownerSub.label,
+      });
+    } catch (err) {
+      res.status(err.status || 401).json({ ok: false, error: err.message || 'Sesi tidak valid.' });
+    }
+  });
+
   app.get('/api/admin/status', async (req, res) => {
     try {
       const authCtx = await resolveRequestAuth(req, { required: true });
       if (!authCtx.user.isAdmin && !authCtx.user.isOwner) {
         logAudit({ event: 'admin_status_denied', uid: authCtx.user.uid, ok: false });
-        return res.status(403).json({ ok: false, error: 'Akses khusus administrator.' });
+        return res.status(403).json({
+          ok: false,
+          code: authCtx.user.ownerClaimEligible
+            ? 'OWNER_CLAIM_REQUIRED'
+            : (authCtx.user.ownerVerificationNeeded ? 'OWNER_EMAIL_UNVERIFIED' : 'ADMIN_FORBIDDEN'),
+          ownerClaimEligible: Boolean(authCtx.user.ownerClaimEligible),
+          ownerVerificationNeeded: Boolean(authCtx.user.ownerVerificationNeeded),
+          error: authCtx.user.ownerClaimEligible
+            ? 'Email pemilik terverifikasi. Klik Aktifkan Mode Admin & Pemilik untuk membuka semua pengaturan.'
+            : (authCtx.user.ownerVerificationNeeded
+              ? 'Verifikasi email pemilik atau masuk dengan Google untuk mengaktifkan Mode Admin & Premium Pemilik.'
+              : 'Akses khusus administrator.'),
+        });
       }
+      const envConfigured = Boolean(getConfiguredOwnerUid(env));
+      const binding = ownerBindingStore.getBinding();
       res.json({
         ok: true,
         role: authCtx.user.role,
         isOwner: authCtx.user.isOwner,
-        ownerUidConfigured: Boolean(env.LULUSAJA_OWNER_UID || env.LA_OWNER_UID),
+        isAdmin: authCtx.user.isAdmin,
+        isOwnerPremium: Boolean(buildOwnerSubscription(authCtx.user)),
+        ownerUidConfigured: envConfigured,
+        ownerBindingSource: envConfigured ? 'env' : (binding ? 'claim' : 'none'),
+        ownerEmailConfigured: getConfiguredOwnerEmail(env),
+        modes: ['admin', 'participant'],
         mfaStatus: 'requires-upgrade-for-admin-sdk-enforcement',
         stage: gas.getStage(),
       });
@@ -1275,6 +1623,17 @@ function createApp(options = {}) {
       customPublished = qRes.docs.filter((d) => d.data && d.data.status === 'published').length;
     }
 
+    const activeSubscribers = countActiveSubscribersFromEntitlements(entitlements);
+    const siteStats = siteStatsStore.setActiveSubscribers(activeSubscribers);
+    if (repository && authCtx.token) {
+      repository.put(
+        'appSettings',
+        'public_stats',
+        { key: 'public_stats', value: { activeSubscribers }, updatedAt: new Date() },
+        { idToken: authCtx.token, serverTimestampFields: ['updatedAt'] }
+      ).catch(() => {});
+    }
+
     const metrics = aggregateDashboardMetrics({
       users,
       orders,
@@ -1285,7 +1644,80 @@ function createApp(options = {}) {
       from: String(req.query.from || ''),
       to: String(req.query.to || ''),
     });
-    res.json({ ok: true, metrics });
+    res.json({ ok: true, metrics, siteStats });
+  });
+
+  // Super Admin Dynamic Pricing Control (integer IDR 0..10000000; 0 = Gratis sementara)
+  app.get('/api/admin/pricing', async (req, res) => {
+    const authCtx = await requireAdmin(req, res);
+    if (!authCtx) return;
+    await syncPricingFromFirestore(true);
+    const state = pricingStore.getState();
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({
+      ok: true,
+      overrides: state.overrides,
+      isCustomized: state.isCustomized,
+      updatedAt: state.updatedAt,
+      updatedBy: state.updatedBy,
+      defaults: {
+        cpns: PROGRAM_PRICING.cpns.price,
+        pppk: PROGRAM_PRICING.pppk.price,
+        school: PROGRAM_PRICING.school.price,
+      },
+      programPricing: buildProgramPricing(state.overrides),
+    });
+  });
+
+  app.post('/api/admin/pricing', rejectCrossSiteMutation, async (req, res) => {
+    const authCtx = await requireAdmin(req, res);
+    if (!authCtx) return;
+    const body = req.body && typeof req.body === 'object' ? req.body : {};
+    let nextState;
+    if (body.reset === true) {
+      nextState = pricingStore.reset({ updatedBy: authCtx.user.uid });
+      logAudit({ event: 'admin_pricing_reset', uid: authCtx.user.uid, ok: true });
+      await recordFirestoreAudit(authCtx, 'pricing_reset', 'pricing_override', 'ok', 'reset_to_defaults');
+    } else {
+      const check = validatePricingOverrideInput(body.prices || body.overrides || body);
+      if (!check.ok) {
+        return res.status(400).json({ ok: false, error: check.error });
+      }
+      const merged = Object.assign({}, pricingStore.getOverrides(), check.overrides);
+      nextState = pricingStore.saveOverrides(merged, { updatedBy: authCtx.user.uid });
+      logAudit({ event: 'admin_pricing_update', uid: authCtx.user.uid, ok: true, overrides: nextState.overrides });
+      await recordFirestoreAudit(authCtx, 'pricing_update', 'pricing_override', 'ok', JSON.stringify(nextState.overrides).slice(0, 400));
+    }
+
+    if (repository && authCtx.token) {
+      repository.put(
+        'appSettings',
+        'pricing_override',
+        {
+          key: 'pricing_override',
+          value: {
+            overrides: nextState.overrides,
+            updatedBy: nextState.updatedBy || authCtx.user.uid,
+          },
+          updatedAt: new Date(),
+        },
+        { idToken: authCtx.token, serverTimestampFields: ['updatedAt'] }
+      ).catch(() => {});
+    }
+
+    res.json({
+      ok: true,
+      overrides: nextState.overrides,
+      isCustomized: nextState.isCustomized,
+      updatedAt: nextState.updatedAt,
+      updatedBy: nextState.updatedBy,
+      defaults: {
+        cpns: PROGRAM_PRICING.cpns.price,
+        pppk: PROGRAM_PRICING.pppk.price,
+        school: PROGRAM_PRICING.school.price,
+      },
+      programPricing: buildProgramPricing(nextState.overrides),
+    });
   });
 
   // Phase 02: User Management
@@ -1386,12 +1818,28 @@ function createApp(options = {}) {
             throw err;
           }
           const existingEnt = await tx.get('entitlements', orderDoc.data.ownerId);
+          const existingData = (existingEnt && existingEnt.data) || {};
+          const orderProg = normalizeProgram(orderDoc.data.program || 'cpns');
+          const prevPrograms = existingData.programs && typeof existingData.programs === 'object' ? Object.assign({}, existingData.programs) : {};
+          const prevProgEntry = prevPrograms[orderProg] || null;
           const nowMs = Date.now();
-          const baseMs =
-            existingEnt && existingEnt.data && Number(existingEnt.data.expiresAt) > nowMs
-              ? Number(existingEnt.data.expiresAt)
-              : nowMs;
-          const expiresAt = addOneCalendarMonthWib(baseMs);
+          const prevExpMs = prevProgEntry && Number(prevProgEntry.expiresAt) > nowMs
+            ? Number(prevProgEntry.expiresAt)
+            : (orderProg === 'cpns' && Number(existingData.expiresAt) > nowMs ? Number(existingData.expiresAt) : nowMs);
+          const expiresAt = addOneCalendarMonthWib(prevExpMs);
+          const orderAmountSnapshot = Number.isInteger(Number(orderDoc.data.priceSnapshot && orderDoc.data.priceSnapshot.amount))
+            ? Number(orderDoc.data.priceSnapshot.amount)
+            : Number(orderDoc.data.amount || PROGRAM_PRICING[orderProg].price);
+
+          prevPrograms[orderProg] = {
+            status: 'active',
+            plan: 'Premium',
+            activatedAt: nowMs,
+            expiresAt,
+            paymentRef: reference,
+            sourceOrderId: orderId,
+            priceSnapshot: orderAmountSnapshot,
+          };
 
           tx.put(
             'paymentRefs',
@@ -1414,32 +1862,48 @@ function createApp(options = {}) {
           tx.put(
             'entitlements',
             orderDoc.data.ownerId,
-            {
+            Object.assign({}, existingData, {
               ownerId: orderDoc.data.ownerId,
-              program: 'cpns',
-              plan: 'Premium',
+              program: orderProg === 'cpns' ? 'cpns' : (existingData.program || orderProg),
+              plan: orderProg === 'cpns' ? 'Premium' : (existingData.plan || 'Free'),
               legacyMax: false,
               sourceOrderId: orderId,
-              expiresAt,
+              expiresAt: orderProg === 'cpns' ? expiresAt : (existingData.expiresAt || null),
+              programs: prevPrograms,
               updatedAt: new Date(),
-            },
+            }),
             { serverTimestampFields: ['updatedAt'] }
           );
-          return { orderId, ownerId: orderDoc.data.ownerId, expiresAt };
+          return { orderId, ownerId: orderDoc.data.ownerId, program: orderProg, expiresAt };
         },
         { idToken: authCtx.token }
       );
       await recordFirestoreAudit(authCtx, 'order_approve', orderId, 'ok', `ref:${reference}`);
+      if (repository && authCtx.token) {
+        try {
+          const eRes = await repository.list('entitlements', { idToken: authCtx.token, pageSize: 200 });
+          const count = countActiveSubscribersFromEntitlements((eRes.docs || []).map((d) => d.data));
+          siteStatsStore.setActiveSubscribers(count);
+          repository.put(
+            'appSettings',
+            'public_stats',
+            { key: 'public_stats', value: { activeSubscribers: count }, updatedAt: new Date() },
+            { idToken: authCtx.token, serverTimestampFields: ['updatedAt'] }
+          ).catch(() => {});
+        } catch (_) {}
+      }
       res.json({ ok: true, approved: outcome });
     } catch (err) {
       res.status(err.status || 500).json({ ok: false, error: err.message || 'Gagal memverifikasi pembayaran.' });
     }
   });
 
-  // Static QRIS DANA Bisnis order intent (always server-priced, status Menunggu, manual owner verification).
+  // Static QRIS DANA Bisnis order intent (Pricing 2.0: server-priced per program, never trusts client amount, status Menunggu).
   app.post('/api/payments/orders', rejectCrossSiteMutation, async (req, res) => {
-    const program = normalizeProgram((req.body && req.body.program) || 'cpns');
-    const packId = String((req.body && req.body.packId) || 'nv01').trim();
+    const rawProg = String((req.body && req.body.program) || 'cpns').trim().toLowerCase();
+    const program = rawProg === 'pppk' ? 'pppk' : (rawProg === 'school' || rawProg === 'sekolah' ? 'school' : 'cpns');
+    const defaultPackId = (PROGRAM_PRICING[program] && PROGRAM_PRICING[program].packId) || 'nv01';
+    const packId = String((req.body && req.body.packId) || defaultPackId).trim();
     const qrisUrl = '/assets/aistudio/IMG-20261222-WA0019_1__7e8c4974.jpg';
     const merchantInfo = {
       name: MERCHANT.name,
@@ -1454,13 +1918,32 @@ function createApp(options = {}) {
       return res.status(400).json({ ok: false, error: check.reason });
     }
 
-    const price = computeOrderPrice(program, packId);
+    // Server-authoritative price lookup — client amount/price/discount fields are strictly ignored.
+    const liveOverrides = pricingStore.getOverrides();
+    const price = computeOrderPrice(program, packId, liveOverrides);
     if (!price.allowed) {
-      return res.json({
-        ok: true,
+      return res.status(400).json({
+        ok: false,
         pendingOrderCreated: false,
         merchant: merchantInfo,
-        reason: price.reason || 'Silakan konfirmasi nominal paket via WhatsApp sebelum transfer QRIS.',
+        error: price.reason || 'Paket program tidak valid.',
+      });
+    }
+    const priceText = price.priceLabel || formatIdr(price.amount);
+
+    // If admin temporarily set this program's price to Rp0 (Gratis Promo), do not create a paid QRIS bill.
+    if (price.amount === 0) {
+      return res.json({
+        ok: true,
+        freePromo: true,
+        pendingOrderCreated: false,
+        merchant: merchantInfo,
+        program: price.program,
+        packId: price.packId,
+        amount: 0,
+        priceLabel: 'Gratis (Rp0)',
+        pricingVersion: price.pricingVersion,
+        reason: 'Program ini sedang digratiskan sementara oleh admin. Kamu tidak perlu melakukan pembayaran QRIS.',
       });
     }
 
@@ -1476,8 +1959,12 @@ function createApp(options = {}) {
         ok: true,
         pendingOrderCreated: false,
         merchant: merchantInfo,
+        program: price.program,
+        packId: price.packId,
         amount: price.amount,
-        reason: 'Silakan scan QRIS DANA Bisnis di atas lalu kirim bukti transfer ke WhatsApp bersama email akun Anda.',
+        priceLabel: priceText,
+        pricingVersion: '2.0',
+        reason: `Silakan scan QRIS DANA Bisnis ${priceText} lalu kirim bukti transfer ke WhatsApp bersama email akun Anda.`,
       });
     }
 
@@ -1486,8 +1973,12 @@ function createApp(options = {}) {
         ok: true,
         pendingOrderCreated: false,
         merchant: merchantInfo,
+        program: price.program,
+        packId: price.packId,
         amount: price.amount,
-        reason: 'Anda tetap bisa langsung scan QRIS Rp150.000 & konfirmasi lewat WhatsApp. Untuk mencatat ID Pesanan otomatis di akun, verifikasi email terlebih dahulu di menu Keamanan Akun.',
+        priceLabel: priceText,
+        pricingVersion: '2.0',
+        reason: `Anda tetap bisa langsung scan QRIS ${priceText} & konfirmasi lewat WhatsApp. Untuk mencatat ID Pesanan otomatis di akun, verifikasi email terlebih dahulu di menu Keamanan Akun.`,
       });
     }
 
@@ -1496,23 +1987,31 @@ function createApp(options = {}) {
         ok: true,
         pendingOrderCreated: false,
         merchant: merchantInfo,
+        program: price.program,
+        packId: price.packId,
         amount: price.amount,
-        reason: 'Scan QRIS DANA Bisnis Rp150.000 di atas lalu kirim bukti transfer ke WhatsApp admin untuk aktivasi manual.',
+        priceLabel: priceText,
+        pricingVersion: '2.0',
+        reason: `Scan QRIS DANA Bisnis ${priceText} di atas lalu kirim bukti transfer ke WhatsApp admin untuk aktivasi manual.`,
       });
     }
 
-    const orderId = 'ORD-CPNS-' + nodeCrypto.randomBytes(4).toString('hex').toUpperCase();
+    const prefix = price.program === 'pppk' ? 'PPPK' : (price.program === 'school' ? 'SCH' : 'CPNS');
+    const orderId = `ORD-${prefix}-` + nodeCrypto.randomBytes(4).toString('hex').toUpperCase();
     const now = new Date();
     const orderDoc = {
       orderId,
       ownerId: authCtx.user.uid,
       email: String(authCtx.user.email || '').toLowerCase(),
-      program: 'cpns',
-      packId: 'nv01',
-      scheduleId: 'cpns-premium-monthly',
+      program: price.program,
+      packId: price.packId,
+      scheduleId: price.scheduleId,
       gateway: MERCHANT.gateway,
       merchantId: MERCHANT.nmid,
       amount: price.amount,
+      currency: 'IDR',
+      pricingVersion: '2.0',
+      priceSnapshot: price.priceSnapshot,
       monthly: true,
       status: 'Menunggu',
       createdAt: now,
@@ -1524,7 +2023,7 @@ function createApp(options = {}) {
         idToken: authCtx.token,
         serverTimestampFields: ['createdAt', 'updatedAt'],
       });
-      await recordFirestoreAudit(authCtx, 'order_create', orderId, 'ok', `amount:${price.amount}`);
+      await recordFirestoreAudit(authCtx, 'order_create', orderId, 'ok', `prog:${price.program}:amount:${price.amount}`);
       return res.status(201).json({
         ok: true,
         pendingOrderCreated: true,
@@ -1534,6 +2033,10 @@ function createApp(options = {}) {
           program: orderDoc.program,
           packId: orderDoc.packId,
           amount: orderDoc.amount,
+          priceLabel: priceText,
+          currency: orderDoc.currency,
+          pricingVersion: orderDoc.pricingVersion,
+          priceSnapshot: orderDoc.priceSnapshot,
           monthly: orderDoc.monthly,
           status: orderDoc.status,
           merchantId: orderDoc.merchantId,
@@ -1544,9 +2047,127 @@ function createApp(options = {}) {
         ok: true,
         pendingOrderCreated: false,
         merchant: merchantInfo,
+        program: price.program,
+        packId: price.packId,
         amount: price.amount,
-        reason: 'Scan QRIS DANA Bisnis Rp150.000 di atas lalu kirim bukti transfer ke WhatsApp admin untuk aktivasi manual.',
+        priceLabel: priceText,
+        pricingVersion: '2.0',
+        reason: `Scan QRIS DANA Bisnis ${priceText} di atas lalu kirim bukti transfer ke WhatsApp admin untuk aktivasi manual.`,
       });
+    }
+  });
+
+  // Owner-scoped order status check (never grants Premium client-side; reflects authoritative server/Firestore status).
+  app.get('/api/payments/orders/:orderId', async (req, res) => {
+    let authCtx = null;
+    try {
+      authCtx = await resolveRequestAuth(req, { required: true });
+    } catch (err) {
+      return res.status(err.status || 401).json({ ok: false, error: 'Silakan masuk untuk memeriksa status pesanan.' });
+    }
+    const orderId = String(req.params.orderId || '').trim();
+    if (!isValidDocId(orderId)) {
+      return res.status(400).json({ ok: false, error: 'ID Pesanan tidak valid.' });
+    }
+    if (!repository) {
+      return res.status(503).json({ ok: false, error: 'Status pesanan belum dapat diperiksa.' });
+    }
+    try {
+      const docSnap = await repository.get('paymentOrders', orderId, { idToken: authCtx.token });
+      if (!docSnap || !docSnap.data) {
+        return res.status(404).json({ ok: false, error: 'Pesanan tidak ditemukan.' });
+      }
+      const order = docSnap.data;
+      if (order.ownerId !== authCtx.user.uid && !authCtx.user.isAdmin && !authCtx.user.isOwner) {
+        return res.status(403).json({ ok: false, error: 'Akses ditolak.' });
+      }
+      const isCompleted = order.status === 'Lunas';
+      return res.json({
+        ok: true,
+        completed: isCompleted,
+        order: {
+          orderId: order.orderId,
+          program: order.program,
+          packId: order.packId,
+          amount: order.amount,
+          priceLabel: formatIdr(Number(order.amount || 0)),
+          status: order.status,
+          proofNote: order.proofNote || '',
+          expiresAt: order.expiresAt || null,
+          merchantId: order.merchantId,
+        },
+      });
+    } catch (err) {
+      return res.status(err.status || 500).json({ ok: false, error: 'Gagal memeriksa status pesanan.' });
+    }
+  });
+
+  // Owner submits optional transfer note/reference snippet after scanning QRIS (keeps status Menunggu — never auto-approves).
+  app.post('/api/payments/orders/:orderId/submit-proof', rejectCrossSiteMutation, async (req, res) => {
+    let authCtx = null;
+    try {
+      authCtx = await resolveRequestAuth(req, { required: true });
+    } catch (err) {
+      return res.status(err.status || 401).json({ ok: false, error: 'Silakan masuk terlebih dahulu.' });
+    }
+    if (!authCtx.user.emailVerified) {
+      return res.status(403).json({ ok: false, code: 'EMAIL_NOT_VERIFIED', error: 'Verifikasi email terlebih dahulu untuk mencatat konfirmasi pesanan.' });
+    }
+    const orderId = String(req.params.orderId || '').trim();
+    if (!isValidDocId(orderId)) {
+      return res.status(400).json({ ok: false, error: 'ID Pesanan tidak valid.' });
+    }
+    if (!repository) {
+      return res.status(503).json({ ok: false, error: 'Penyimpanan belum dikonfigurasi.' });
+    }
+    const proofNote = sanitizeText(req.body && req.body.proofNote, 160);
+    try {
+      const docSnap = await repository.get('paymentOrders', orderId, { idToken: authCtx.token });
+      if (!docSnap || !docSnap.data) {
+        return res.status(404).json({ ok: false, error: 'Pesanan tidak ditemukan.' });
+      }
+      const order = docSnap.data;
+      if (order.ownerId !== authCtx.user.uid) {
+        return res.status(403).json({ ok: false, error: 'Akses ditolak.' });
+      }
+      if (order.status !== 'Menunggu') {
+        return res.json({
+          ok: true,
+          completed: order.status === 'Lunas',
+          order: {
+            orderId: order.orderId,
+            program: order.program,
+            status: order.status,
+            amount: order.amount,
+            priceLabel: formatIdr(Number(order.amount || 0)),
+            proofNote: order.proofNote || '',
+            expiresAt: order.expiresAt || null,
+          },
+        });
+      }
+      const updated = Object.assign({}, order, {
+        proofNote: proofNote || order.proofNote || 'Menunggu pengecekan transfer',
+        updatedAt: new Date(),
+      });
+      await repository.put('paymentOrders', orderId, updated, {
+        idToken: authCtx.token,
+        serverTimestampFields: ['updatedAt'],
+      });
+      await recordFirestoreAudit(authCtx, 'order_proof_submit', orderId, 'ok', `prog:${order.program}`);
+      return res.json({
+        ok: true,
+        completed: false,
+        order: {
+          orderId: updated.orderId,
+          program: updated.program,
+          status: 'Menunggu',
+          amount: updated.amount,
+          priceLabel: formatIdr(Number(updated.amount || 0)),
+          proofNote: updated.proofNote,
+        },
+      });
+    } catch (err) {
+      return res.status(err.status || 500).json({ ok: false, error: 'Gagal menyimpan catatan konfirmasi.' });
     }
   });
 
@@ -1595,7 +2216,7 @@ function createApp(options = {}) {
       } catch (_) {}
     }
     const localCustom = loadLocalCustomDrafts();
-    const allQuestions = loadStructuredBank(gas, { extraCustom: firestoreCustom });
+    const allQuestions = loadStructuredBank(gas, { extraCustom: firestoreCustom, includeExpansion: true });
     const collections = getCollectionSummary(allQuestions);
     const stats = getBankStats(allQuestions, []);
 
@@ -1715,7 +2336,7 @@ function createApp(options = {}) {
     const tech = validateStandardQuestion(current, { strictAcademic: false });
     const fromStatus = resolveAcademicReviewStatus(current);
     const gate = canTransitionAcademicStatus(fromStatus, toStatus, {
-      hasAuthorizedReviewer: Boolean(authCtx.isOwner || authCtx.user.email),
+      hasAuthorizedReviewer: Boolean(authCtx.user.isOwner || authCtx.user.email),
       technicalValid: tech.valid,
     });
     if (!gate.allowed) return res.status(400).json({ ok: false, error: gate.reason, validationErrors: tech.errors });
@@ -2010,12 +2631,20 @@ function createApp(options = {}) {
     }
   });
 
-  // Helper to resolve whether request belongs to an active Premium/Owner learner
-  async function resolveLearnerEntitlement(req) {
+  // Helper to resolve independent per-program entitlements (changing active program NEVER transfers Premium).
+  async function resolveLearnerEntitlement(req, requestedProgram) {
+    const targetProg = normalizeProgram(
+      requestedProgram || (req && req.query && req.query.program) || (req && req.body && req.body.program) || 'cpns'
+    );
     let isPremium = false;
     let isOwnerPremium = false;
     let subscriptionLabel = '';
     let user = null;
+    const programs = {
+      cpns: { active: false, source: 'free', program: 'cpns', status: 'free', expiresAt: null },
+      pppk: { active: false, source: 'free', program: 'pppk', status: 'free', expiresAt: null },
+      school: { active: false, source: 'free', program: 'school', status: 'free', expiresAt: null },
+    };
     try {
       const authCtx = await resolveRequestAuth(req, { required: false });
       if (authCtx && authCtx.user) {
@@ -2025,16 +2654,26 @@ function createApp(options = {}) {
           isPremium = true;
           isOwnerPremium = true;
           subscriptionLabel = ownerSub.label;
+          programs.cpns = { active: true, source: 'owner', program: 'cpns', status: 'active', expiresAt: null };
+          programs.pppk = { active: true, source: 'owner', program: 'pppk', status: 'active', expiresAt: null };
+          programs.school = { active: true, source: 'owner', program: 'school', status: 'active', expiresAt: null };
         } else if (repository) {
           const ent = await repository.get('entitlements', authCtx.user.uid, { idToken: authCtx.token }).catch(() => null);
-          if (
-            ent &&
-            ent.data &&
-            (ent.data.plan === 'Premium' || ent.data.plan === 'Max') &&
-            (!ent.data.expiresAt || Number(ent.data.expiresAt) > Date.now())
-          ) {
+          const data = (ent && ent.data) || {};
+          const rawMap = data.programs && typeof data.programs === 'object' ? data.programs : {};
+          const legacyCpnsActive =
+            (data.plan === 'Premium' || data.plan === 'Max') &&
+            (!data.program || data.program === 'cpns');
+          for (const p of ['cpns', 'pppk', 'school']) {
+            programs[p] = hasProgramEntitlement(rawMap, p, {
+              legacyCpnsActive: p === 'cpns' ? legacyCpnsActive : false,
+              legacyExpiresAt: p === 'cpns' ? data.expiresAt : null,
+            });
+          }
+          const activeEntry = programs[targetProg];
+          if (activeEntry && activeEntry.active) {
             isPremium = true;
-            subscriptionLabel = `${ent.data.plan} — Aktif`;
+            subscriptionLabel = `${PROGRAM_PRICING[targetProg].fullLabel} — Aktif`;
           }
         }
       }
@@ -2043,28 +2682,28 @@ function createApp(options = {}) {
       isOwnerPremium = false;
       subscriptionLabel = '';
     }
-    return { isPremium, isOwnerPremium, subscriptionLabel, user };
+    return { isPremium, isOwnerPremium, subscriptionLabel, user, program: targetProg, programs };
   }
 
   // Phase 05: Public Learner Question Endpoint (strips answer keys & weights server-side)
   app.get('/api/questions/public', async (req, res) => {
     const program = ['cpns', 'pppk', 'school'].includes(req.query.program) ? req.query.program : 'cpns';
     const { isPremium } = await resolveLearnerEntitlement(req);
-    const all = loadStructuredBank(gas);
+    const all = loadStructuredBank(gas, { includeExpansion: true });
     const items = filterQuestionsForLearner(all, { program, isPremium });
     res.json({ ok: true, program, isPremium, count: items.length, questions: items });
   });
 
   // Phase 06: CPNS Collections Summary (metadata only, zero questions/keys leaked)
   app.get('/api/questions/collections', (_req, res) => {
-    const all = loadStructuredBank(gas);
+    const all = loadStructuredBank(gas, { includeExpansion: true });
     const summary = getCollectionSummary(all);
     res.json({ ok: true, ...summary });
   });
 
   // Phase 09.3: Versioned CPNS SKD Blueprints & Published Readiness (metadata only)
   app.get('/api/blueprints/cpns', (req, res) => {
-    const all = loadStructuredBank(gas, { includeReviewCandidates: true });
+    const all = loadStructuredBank(gas, { includeReviewCandidates: true, includeExpansion: true });
     const id = String(req.query.id || '').trim();
     if (id) {
       const bp = getBlueprint(id);
@@ -2130,7 +2769,7 @@ function createApp(options = {}) {
       const body = req.body || {};
       const mode = String(body.mode || 'tantangan_harian');
       const requestedCount = Math.max(1, Math.min(parseInt(body.count, 10) || 10, 50));
-      const allPublished = loadStructuredBank(gas).filter((q) => (q.program || 'cpns') === 'cpns' && q.status === 'published');
+      const allPublished = loadStructuredBank(gas, { includeExpansion: true }).filter((q) => (q.program || 'cpns') === 'cpns' && q.status === 'published');
 
       const seenIds = [];
       const wrongIds = [];
@@ -2181,7 +2820,7 @@ function createApp(options = {}) {
     const requestedCount = Math.max(1, Math.min(parseInt(req.query.count, 10) || 10, 50));
     const { isPremium } = await resolveLearnerEntitlement(req);
 
-    const allPublished = loadStructuredBank(gas).filter((q) => (q.program || 'cpns') === 'cpns' && q.status === 'published');
+    const allPublished = loadStructuredBank(gas, { includeExpansion: true }).filter((q) => (q.program || 'cpns') === 'cpns' && q.status === 'published');
     let pool = allPublished;
     if (collection) pool = pool.filter((q) => (q.collection || 'cpns-2024') === collection);
     if (category) pool = pool.filter((q) => q.category === category);
@@ -2219,7 +2858,7 @@ function createApp(options = {}) {
     if (!submissions.length) {
       return res.status(400).json({ ok: false, error: 'Tidak ada jawaban yang dikirim.' });
     }
-    const all = loadStructuredBank(gas);
+    const all = loadStructuredBank(gas, { includeExpansion: true });
     const graded = gradeSubmittedAnswers(all, submissions);
     const timeById = new Map();
     for (const s of submissions) {
@@ -2262,7 +2901,7 @@ function createApp(options = {}) {
   // Phase 06: Similar question suggestions without leaking keys
   app.get('/api/questions/similar/:id', async (req, res) => {
     const { isPremium } = await resolveLearnerEntitlement(req);
-    const all = loadStructuredBank(gas);
+    const all = loadStructuredBank(gas, { includeExpansion: true });
     const similar = findSimilarQuestions(all, String(req.params.id || ''), { limit: 3, isPremium });
     res.json({ ok: true, count: similar.length, questions: similar });
   });
@@ -3816,6 +4455,8 @@ function createApp(options = {}) {
         isPremium: id.isPremium,
         isOwner: Boolean(id.user && id.user.isOwner),
         isOwnerPremium: Boolean(id.isOwnerPremium),
+        ownerClaimEligible: Boolean(id.user && id.user.ownerClaimEligible),
+        ownerVerificationNeeded: Boolean(id.user && id.user.ownerVerificationNeeded),
         subscriptionLabel: id.subscriptionLabel || '',
         activeRoute,
       }),
@@ -3837,17 +4478,81 @@ function createApp(options = {}) {
     res.json(saved);
   });
 
+  app.get('/api/entitlements', async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    const isOwnerPrem = Boolean(id.isOwnerPremium);
+    const freeAllowance = isOwnerPrem
+      ? { used: 0, limit: 10, remaining: 10, isExempt: true }
+      : (id.ownerUid
+          ? workspaceService.getFreeAllowance(id.ownerUid)
+          : { used: 0, limit: 10, remaining: 10, isExempt: false });
+    res.json({
+      ok: true,
+      authenticated: id.authenticated,
+      isOwner: Boolean(id.user && id.user.isOwner),
+      isAdmin: Boolean(id.user && (id.user.isAdmin || id.user.isOwner)),
+      isOwnerPremium: isOwnerPrem,
+      isPremium: Boolean(id.isPremium),
+      subscriptionLabel: id.subscriptionLabel || '',
+      ownerClaimEligible: Boolean(id.user && id.user.ownerClaimEligible),
+      ownerVerificationNeeded: Boolean(id.user && id.user.ownerVerificationNeeded),
+      pricingVersion: '2.0',
+      freeAllowance,
+      programs: id.programs,
+      pricing: buildProgramPricing(pricingStore.getOverrides()),
+    });
+  });
+
+  app.get('/api/workspace/bank-progress', async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    const program = normalizeProgram(req.query.program || 'cpns');
+    const progEnt = id.programs && id.programs[program] ? id.programs[program].active : id.isPremium;
+    const data = workspaceService.getBankProgress(id.ownerUid, {
+      program,
+      category: String(req.query.category || ''),
+      topic: String(req.query.topic || ''),
+      difficulty: String(req.query.difficulty || ''),
+    });
+    res.json({ ok: true, program, isPremium: Boolean(progEnt), ...data });
+  });
+
+  app.get('/api/workspace/adaptive-profile', async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    const program = normalizeProgram(req.query.program || 'cpns');
+    const profile = workspaceService.getAdaptiveProfile(id.ownerUid, program);
+    res.json({ ok: true, program, profile, freeAllowance: id.ownerUid ? workspaceService.getFreeAllowance(id.ownerUid) : { used: 0, limit: 10, remaining: 10 } });
+  });
+
   app.get('/api/workspace/dashboard', async (req, res) => {
     const id = await resolveWorkspaceIdentity(req);
     const program = normalizeProgram(req.query.program || 'cpns');
+    const progEnt = id.programs && id.programs[program] ? id.programs[program] : { active: id.isPremium, expiresAt: null };
     const payload = workspaceService.buildDashboardPayload({
       ownerUid: id.ownerUid,
       displayName: id.displayName,
       program,
-      isPremium: id.isPremium,
-      premiumUntil: id.user && id.user.premiumUntil ? id.user.premiumUntil : null,
+      isPremium: Boolean(progEnt.active),
+      premiumUntil: progEnt.expiresAt || (id.user && id.user.premiumUntil ? id.user.premiumUntil : null),
     });
-    res.json(payload);
+    const isOwnerPrem = Boolean(id.isOwnerPremium);
+    if (isOwnerPrem && payload && payload.greeting) {
+      payload.greeting.planLabel = id.subscriptionLabel || 'Premium Pemilik — Aktif';
+    }
+    res.json({
+      ...payload,
+      isOwner: Boolean(id.user && id.user.isOwner),
+      isAdmin: Boolean(id.user && (id.user.isAdmin || id.user.isOwner)),
+      isOwnerPremium: isOwnerPrem,
+      isPremium: Boolean(progEnt.active),
+      subscriptionLabel: id.subscriptionLabel || '',
+      ownerClaimEligible: Boolean(id.user && id.user.ownerClaimEligible),
+      ownerVerificationNeeded: Boolean(id.user && id.user.ownerVerificationNeeded),
+      entitlements: id.programs,
+      freeAllowance: isOwnerPrem
+        ? { used: 0, limit: 10, remaining: 10, isExempt: true }
+        : (id.ownerUid ? workspaceService.getFreeAllowance(id.ownerUid) : { used: 0, limit: 10, remaining: 10, isExempt: false }),
+      programPricing: buildProgramPricing(pricingStore.getOverrides())[program],
+    });
   });
 
   app.get('/api/workspace/materials', async (req, res) => {
@@ -3907,9 +4612,11 @@ function createApp(options = {}) {
 
   app.get('/api/workspace/exams', async (req, res) => {
     const id = await resolveWorkspaceIdentity(req);
+    const program = normalizeProgram(req.query.program || 'cpns');
+    const isProgPremium = Boolean(id.programs && id.programs[program] ? id.programs[program].active : id.isPremium);
     const catalog = workspaceService.getExamsCatalog(id.ownerUid, {
-      program: req.query.program || 'cpns',
-      isPremium: id.isPremium,
+      program,
+      isPremium: isProgPremium,
     });
     res.json(catalog);
   });
@@ -3917,9 +4624,12 @@ function createApp(options = {}) {
   app.post('/api/workspace/sessions/start', rejectCrossSiteMutation, async (req, res) => {
     const id = await resolveWorkspaceIdentity(req);
     if (!id.ownerUid) return res.status(401).json({ ok: false, error: 'Silakan masuk atau kirim clientId untuk memulai sesi.' });
+    const program = normalizeProgram((req.body && req.body.program) || 'cpns');
+    const isProgPremium = Boolean(id.programs && id.programs[program] ? id.programs[program].active : id.isPremium);
     const started = workspaceService.startSession(id.ownerUid, {
       ...(req.body || {}),
-      isPremium: id.isPremium,
+      program,
+      isPremium: isProgPremium,
     });
     if (!started.ok) return res.status(started.status || 400).json(started);
     res.json(started);
@@ -3945,7 +4655,35 @@ function createApp(options = {}) {
   app.post('/api/workspace/sessions/:id/flag', rejectCrossSiteMutation, async (req, res) => {
     const id = await resolveWorkspaceIdentity(req);
     if (!id.ownerUid) return res.status(401).json({ ok: false, error: 'Identitas sesi diperlukan.' });
-    const out = workspaceService.toggleFlagInSession(id.ownerUid, String(req.params.id || ''), req.body && req.body.questionId);
+    const body = req.body || {};
+    const out = workspaceService.toggleFlagInSession(id.ownerUid, String(req.params.id || ''), body.questionId, {
+      flag: typeof body.flag === 'boolean' ? body.flag : undefined,
+      clientOpId: body.clientOpId,
+    });
+    if (!out.ok) return res.status(out.status || 400).json(out);
+    res.json(out);
+  });
+
+  app.post('/api/workspace/sessions/:id/navigate', rejectCrossSiteMutation, async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    if (!id.ownerUid) return res.status(401).json({ ok: false, error: 'Identitas sesi diperlukan.' });
+    const out = workspaceService.navigateSession(id.ownerUid, String(req.params.id || ''), req.body || {});
+    if (!out.ok) return res.status(out.status || 400).json(out);
+    res.json(out);
+  });
+
+  app.post('/api/workspace/sessions/:id/sync', rejectCrossSiteMutation, async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    if (!id.ownerUid) return res.status(401).json({ ok: false, error: 'Identitas sesi diperlukan.' });
+    const out = workspaceService.syncSessionBatch(id.ownerUid, String(req.params.id || ''), req.body || {});
+    if (!out.ok) return res.status(out.status || 400).json(out);
+    res.json(out);
+  });
+
+  app.post('/api/workspace/sessions/:id/abandon', rejectCrossSiteMutation, async (req, res) => {
+    const id = await resolveWorkspaceIdentity(req);
+    if (!id.ownerUid) return res.status(401).json({ ok: false, error: 'Identitas sesi diperlukan.' });
+    const out = workspaceService.abandonSession(id.ownerUid, String(req.params.id || ''));
     if (!out.ok) return res.status(out.status || 400).json(out);
     res.json(out);
   });

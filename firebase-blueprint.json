@@ -184,6 +184,19 @@
       },
       "required": ["key", "value", "updatedAt"]
     },
+    "OwnerBinding": {
+      "title": "OwnerBinding",
+      "description": "Immutable one-time owner UID binding created only by the verified bootstrap owner account.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "role": { "type": "string", "enum": ["super_admin"] },
+        "active": { "type": "boolean" },
+        "boundAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "active", "boundAt"]
+    },
     "HealthProbe": {
       "title": "HealthProbe",
       "description": "Non-sensitive connectivity probe document for startup testConnection().",
@@ -202,6 +215,10 @@
     "/admins/{adminId}": {
       "schema": { "$ref": "#/entities/AdminRole" },
       "description": "Trusted administrator role registry (no client writes)."
+    },
+    "/ownerBinding/{docId}": {
+      "schema": { "$ref": "#/entities/OwnerBinding" },
+      "description": "Immutable one-time owner UID binding restricted strictly to the verified bootstrap owner."
     },
     "/portalRecords/{recordId}": {
       "schema": { "$ref": "#/entities/PortalRecord" },

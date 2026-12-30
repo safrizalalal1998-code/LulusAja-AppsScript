@@ -68,7 +68,11 @@
       const res = await api('/api/admin/metrics?range=' + encodeURIComponent(currentRange));
       const m = res.metrics;
       const t = m.totals;
+      const ss = res.siteStats || { totalVisits: 0, todayVisits: 0, activeSubscribers: t.premiumUsers || 0 };
       const cards = [
+        ['Total Kunjungan Website', Number(ss.totalVisits || 0).toLocaleString('id-ID')],
+        ['Kunjungan Hari Ini', Number(ss.todayVisits || 0).toLocaleString('id-ID')],
+        ['Pelanggan Berlangganan', Number(ss.activeSubscribers || 0).toLocaleString('id-ID')],
         ['Total Pengguna', t.registeredUsers],
         ['Aktif Hari Ini', t.activeToday],
         ['Aktif 7 Hari', t.activeWeek],
@@ -214,41 +218,176 @@
 
   async function renderSubscriptions() {
     const body = $('admBody');
-    const [cfgRes, vRes] = await Promise.all([
-      fetch('/api/config/public').then((r) => r.json()),
-      api('/api/admin/vouchers').catch(() => ({ vouchers: [] })),
-    ]);
-    const p = cfgRes.config.cpnsPricing;
-    const vouchers = vRes.vouchers || [];
-    body.innerHTML =
-      '<div class="grid md:grid-cols-2 gap-4 mb-5">' +
-      `<div class="adm-card p-5"><span class="text-xs font-extrabold uppercase" style="color:var(--em)">Gratis</span><h2 class="text-xl font-extrabold mt-1">${rupiah(p.free.price)}</h2><p class="text-sm" style="color:var(--muted)">Maksimal ${p.free.uniqueQuestionLimit} soal unik CPNS (termasuk 3 sampel publik).</p></div>` +
-      `<div class="adm-card p-5" style="border-color:var(--gold)"><span class="text-xs font-extrabold uppercase" style="color:#b45309">Premium</span><h2 class="text-xl font-extrabold mt-1">${rupiah(p.premium.price)} / bulan</h2><p class="text-sm" style="color:var(--muted)">Rencana reguler ${rupiah(p.premium.regularPlanPrice)} · Hemat ${rupiah(p.premium.savingsAmount)}. Paket Max sudah dinonaktifkan.</p></div></div>` +
-      '<div class="adm-card p-5 mb-4"><h2 class="text-base font-extrabold mb-3">Buat Voucher Diskon CPNS Premium</h2>' +
-      '<form id="admVoucherForm" class="grid sm:grid-cols-4 gap-3">' +
-      '<input id="vCode" class="adm-input" placeholder="Kode (mis. BELAJAR20)" required>' +
-      '<input id="vAmt" type="number" class="adm-input" placeholder="Diskon Rp" min="1000" max="149000" required>' +
-      '<input id="vMax" type="number" class="adm-input" placeholder="Batas pakai" min="1" value="50" required>' +
-      '<input id="vExp" type="date" class="adm-input" required>' +
-      '<button type="submit" class="adm-btn adm-btn-primary sm:col-span-4">Simpan Voucher</button></form></div>' +
-      '<div class="adm-card overflow-x-auto"><table><thead><tr><th>Kode</th><th>Diskon</th><th>Terpakai</th><th>Kedaluwarsa</th><th>Status</th></tr></thead><tbody>' +
-      (vouchers.length
-        ? vouchers.map((v) => `<tr><td><strong>${esc(v.code)}</strong></td><td>${rupiah(v.discountAmount)}</td><td>${v.usedCount || 0}/${v.maxUses}</td><td>${esc(fmtDate(v.expiresAt))}</td><td>${v.active ? 'Aktif' : 'Nonaktif'}</td></tr>`).join('')
-        : '<tr><td colspan="5" style="color:var(--muted)">Belum ada voucher aktif.</td></tr>') +
-      '</tbody></table></div>';
-    $('admVoucherForm').addEventListener('submit', async (ev) => {
-      ev.preventDefault();
-      try {
-        await api('/api/admin/vouchers', 'POST', {
-          code: $('vCode').value,
-          discountAmount: Number($('vAmt').value),
-          maxUses: Number($('vMax').value),
-          expiresAt: $('vExp').value,
+    body.innerHTML = '<div class="adm-card p-6 text-sm" style="color:var(--muted)">Memuat pengaturan harga &amp; voucher…</div>';
+    try {
+      const [priceRes, vRes] = await Promise.all([
+        api('/api/admin/pricing').catch(async () => {
+          const pub = await fetch('/api/config/public', { cache: 'no-store' }).then((r) => r.json());
+          return {
+            ok: true,
+            isCustomized: Boolean(pub && pub.config && pub.config.pricingMeta && pub.config.pricingMeta.isCustomized),
+            updatedAt: pub && pub.config && pub.config.pricingMeta ? pub.config.pricingMeta.updatedAt : null,
+            defaults: { cpns: 50000, pppk: 50000, school: 100000 },
+            programPricing: (pub && pub.config && pub.config.programPricing) || {},
+          };
+        }),
+        api('/api/admin/vouchers').catch(() => ({ vouchers: [] })),
+      ]);
+      const pp = priceRes.programPricing || {};
+      const defaults = priceRes.defaults || { cpns: 50000, pppk: 50000, school: 100000 };
+      const vouchers = vRes.vouchers || [];
+      const progMeta = [
+        { key: 'cpns', name: 'CPNS Premium', accent: '#047857' },
+        { key: 'pppk', name: 'PPPK Premium', accent: '#2563EB' },
+        { key: 'school', name: 'Sekolah Premium', accent: '#7C3AED' },
+      ];
+      const fmtPreview = (val) => {
+        const n = Math.max(0, Math.trunc(Number(val) || 0));
+        return n === 0 ? 'Gratis (Rp0)' : rupiah(n) + ' / bulan';
+      };
+
+      const cardsHtml = progMeta.map(({ key, name, accent }) => {
+        const item = pp[key] || { price: defaults[key], defaultPrice: defaults[key], isOverridden: false, isFreePromo: false };
+        const priceVal = Number.isInteger(Number(item.price)) ? Number(item.price) : defaults[key];
+        const statusText = priceVal === 0 ? 'Gratis Promo' : (item.isOverridden ? 'Kustom Admin' : 'Harga Default');
+        const statusColor = priceVal === 0 ? '#047857' : (item.isOverridden ? '#b45309' : 'var(--muted)');
+        return (
+          `<div class="adm-card p-4 grid gap-3" style="border-top:3px solid ${accent}">` +
+          `<div class="flex items-start justify-between gap-2">` +
+          `<div><div class="text-sm font-extrabold">${esc(name)}</div><div class="text-xs" style="color:var(--muted)">Default: ${rupiah(defaults[key])}</div></div>` +
+          `<span id="admPriceTag_${key}" class="text-[11px] font-extrabold uppercase tracking-wide" style="color:${statusColor}">${esc(statusText)}</span>` +
+          `</div>` +
+          `<div id="admPricePreview_${key}" class="text-xl font-extrabold" style="font-variant-numeric:tabular-nums">${esc(fmtPreview(priceVal))}</div>` +
+          `<label class="grid gap-1 text-xs font-bold" style="color:var(--muted)">Harga Bulanan (Rupiah, 0 = Gratis)` +
+          `<input id="admPriceInput_${key}" type="number" min="0" max="10000000" step="1000" value="${priceVal}" class="adm-input" style="font-variant-numeric:tabular-nums">` +
+          `</label>` +
+          `<div class="flex flex-wrap gap-2">` +
+          `<button type="button" class="adm-btn py-1 px-2.5 min-h-[34px] text-xs" data-adm-set-free="${key}">Set Gratis (Rp0)</button>` +
+          `<button type="button" class="adm-btn py-1 px-2.5 min-h-[34px] text-xs" data-adm-set-default="${key}" data-default-val="${defaults[key]}">Default (${rupiah(defaults[key])})</button>` +
+          `</div></div>`
+        );
+      }).join('');
+
+      body.innerHTML =
+        '<div class="adm-card p-5 mb-5">' +
+        '<div class="flex flex-wrap items-start justify-between gap-3 mb-4">' +
+        '<div><h2 class="text-base font-extrabold m-0">Kontrol Harga Program (Live)</h2>' +
+        '<p class="text-xs m-0 mt-1" style="color:var(--muted)">Ubah harga CPNS, PPPK, atau Sekolah kapan saja — naik, turun, atau set ke <strong>Rp0 (Gratis)</strong>. Perubahan langsung berlaku di halaman utama, modal checkout, dan validasi server.</p></div>' +
+        `<div class="text-xs font-semibold" style="color:var(--muted)">${priceRes.updatedAt ? 'Diperbarui: ' + esc(fmtDate(priceRes.updatedAt)) : 'Menggunakan harga default'}</div>` +
+        '</div>' +
+        '<form id="admPricingForm" class="grid gap-4">' +
+        `<div class="grid md:grid-cols-3 gap-4">${cardsHtml}</div>` +
+        '<div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t" style="border-color:var(--line)">' +
+        '<button type="button" id="admPriceResetBtn" class="adm-btn adm-btn-danger">Reset ke Harga Default</button>' +
+        '<button type="submit" id="admPriceSaveBtn" class="adm-btn adm-btn-primary">Simpan Perubahan Harga</button>' +
+        '</div></form></div>' +
+        '<div class="adm-card p-5 mb-4"><h2 class="text-base font-extrabold mb-3">Buat Voucher Diskon CPNS Premium</h2>' +
+        '<form id="admVoucherForm" class="grid sm:grid-cols-4 gap-3">' +
+        '<input id="vCode" class="adm-input" placeholder="Kode (mis. BELAJAR20)" required>' +
+        '<input id="vAmt" type="number" class="adm-input" placeholder="Diskon Rp" min="1000" max="149000" required>' +
+        '<input id="vMax" type="number" class="adm-input" placeholder="Batas pakai" min="1" value="50" required>' +
+        '<input id="vExp" type="date" class="adm-input" required>' +
+        '<button type="submit" class="adm-btn adm-btn-primary sm:col-span-4">Simpan Voucher</button></form></div>' +
+        '<div class="adm-card overflow-x-auto"><table><thead><tr><th>Kode</th><th>Diskon</th><th>Terpakai</th><th>Kedaluwarsa</th><th>Status</th></tr></thead><tbody>' +
+        (vouchers.length
+          ? vouchers.map((v) => `<tr><td><strong>${esc(v.code)}</strong></td><td>${rupiah(v.discountAmount)}</td><td>${v.usedCount || 0}/${v.maxUses}</td><td>${esc(fmtDate(v.expiresAt))}</td><td>${v.active ? 'Aktif' : 'Nonaktif'}</td></tr>`).join('')
+          : '<tr><td colspan="5" style="color:var(--muted)">Belum ada voucher aktif.</td></tr>') +
+        '</tbody></table></div>';
+
+      function syncCardPreview(key) {
+        const inp = $('admPriceInput_' + key);
+        const prev = $('admPricePreview_' + key);
+        const tag = $('admPriceTag_' + key);
+        if (!inp || !prev || !tag) return;
+        const val = Math.max(0, Math.trunc(Number(inp.value) || 0));
+        prev.textContent = fmtPreview(val);
+        if (val === 0) {
+          tag.textContent = 'Gratis Promo';
+          tag.style.color = '#047857';
+        } else if (val !== defaults[key]) {
+          tag.textContent = 'Kustom Admin';
+          tag.style.color = '#b45309';
+        } else {
+          tag.textContent = 'Harga Default';
+          tag.style.color = 'var(--muted)';
+        }
+      }
+
+      ['cpns', 'pppk', 'school'].forEach((k) => {
+        const inp = $('admPriceInput_' + k);
+        if (inp) inp.addEventListener('input', () => syncCardPreview(k));
+      });
+
+      body.querySelectorAll('[data-adm-set-free]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.admSetFree;
+          const inp = $('admPriceInput_' + k);
+          if (inp) { inp.value = '0'; syncCardPreview(k); }
         });
-        showAlert('Voucher berhasil dibuat.');
-        renderSubscriptions();
-      } catch (e) { showAlert(e.message, 'error'); }
-    });
+      });
+
+      body.querySelectorAll('[data-adm-set-default]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.admSetDefault;
+          const inp = $('admPriceInput_' + k);
+          if (inp) { inp.value = String(btn.dataset.defaultVal || defaults[k]); syncCardPreview(k); }
+        });
+      });
+
+      $('admPricingForm').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const payload = {
+          cpns: Number($('admPriceInput_cpns').value),
+          pppk: Number($('admPriceInput_pppk').value),
+          school: Number($('admPriceInput_school').value),
+        };
+        const btn = $('admPriceSaveBtn');
+        btn.disabled = true;
+        btn.textContent = 'Menyimpan…';
+        try {
+          await api('/api/admin/pricing', 'POST', { prices: payload });
+          showAlert('Harga program berhasil diperbarui dan langsung aktif di seluruh website.');
+          renderSubscriptions();
+        } catch (e) {
+          showAlert(e.message || 'Gagal menyimpan harga.', 'error');
+          if (btn.isConnected) {
+            btn.disabled = false;
+            btn.textContent = 'Simpan Perubahan Harga';
+          }
+        }
+      });
+
+      $('admPriceResetBtn').addEventListener('click', () => {
+        confirmModal(
+          'Kembalikan semua harga program ke default (CPNS Rp50.000, PPPK Rp50.000, Sekolah Rp100.000)?',
+          async () => {
+            try {
+              await api('/api/admin/pricing', 'POST', { reset: true });
+              showAlert('Semua harga program dikembalikan ke default.');
+              renderSubscriptions();
+            } catch (e) {
+              showAlert(e.message || 'Gagal mereset harga.', 'error');
+            }
+          }
+        );
+      });
+
+      $('admVoucherForm').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        try {
+          await api('/api/admin/vouchers', 'POST', {
+            code: $('vCode').value,
+            discountAmount: Number($('vAmt').value),
+            maxUses: Number($('vMax').value),
+            expiresAt: $('vExp').value,
+          });
+          showAlert('Voucher berhasil dibuat.');
+          renderSubscriptions();
+        } catch (e) { showAlert(e.message, 'error'); }
+      });
+    } catch (err) {
+      body.innerHTML = `<div class="adm-card p-6 text-sm text-red-700">${esc(err.message)}</div>`;
+    }
   }
 
   let qFilters = { q: '', collection: '', category: '', status: '', flagged: '', page: 1 };
@@ -467,17 +606,25 @@
 
   async function renderSystem() {
     const body = $('admBody');
-    const [health, audit] = await Promise.all([
+    const [health, audit, status] = await Promise.all([
       fetch('/health').then((r) => r.json()),
       api('/api/admin/audit?pageSize=30').catch(() => ({ logs: [] })),
+      api('/api/admin/status').catch(() => ({ ownerBindingSource: 'env', ownerEmailConfigured: 'safrizalalal1998@gmail.com' })),
     ]);
     const logs = audit.logs || [];
+    const bindLabel = status.ownerBindingSource === 'env'
+      ? 'Terkunci via environment secret (LULUSAJA_OWNER_UID)'
+      : (status.ownerBindingSource === 'claim'
+        ? 'Terkunci via Aktivasi Pemilik Terverifikasi (sekali klik)'
+        : 'Belum terkunci');
     body.innerHTML =
       '<div class="grid sm:grid-cols-3 gap-3 mb-4">' +
       `<div class="adm-card p-4"><div class="text-xs" style="color:var(--muted)">Mode Persistensi</div><div class="text-base font-extrabold">${esc(health.persistenceMode)}</div></div>` +
       `<div class="adm-card p-4"><div class="text-xs" style="color:var(--muted)">Proyek Firebase</div><div class="text-base font-extrabold">${esc(health.projectId || '—')}</div></div>` +
       `<div class="adm-card p-4"><div class="text-xs" style="color:var(--muted)">Stage</div><div class="text-base font-extrabold">${esc(health.stage)}</div></div></div>` +
-      '<div class="adm-card p-4 mb-4 text-sm"><strong>Status Keamanan:</strong> Autentikasi menggunakan verifikasi RS256 Google public certs + <code>LULUSAJA_OWNER_UID</code>. MFA &amp; revokasi Admin SDK penuh memerlukan peningkatan paket proyek ke Identity Platform/Blaze.</div>' +
+      `<div class="adm-card p-4 mb-4 text-sm grid gap-1.5"><div><strong>Status Pengikatan Pemilik:</strong> ${esc(bindLabel)} (${esc(status.ownerEmailConfigured || 'safrizalalal1998@gmail.com')})</div>` +
+      '<div style="color:var(--muted)"><strong>Mode Ganda Aktif:</strong> Kamu dapat berpindah bebas antara <strong>Mode Admin</strong> (semua pengaturan aplikasi) dan <strong>Mode Peserta</strong> (otomatis terverifikasi <strong>Premium Pemilik — Aktif</strong>) kapan saja melalui tombol di pojok kanan atas.</div>' +
+      '<div style="color:var(--muted)">Autentikasi menggunakan verifikasi RS256 Google public certs. MFA &amp; revokasi Admin SDK penuh memerlukan peningkatan proyek ke Identity Platform/Blaze.</div></div>' +
       '<div class="adm-card overflow-x-auto"><table><thead><tr><th>Waktu</th><th>Aktor</th><th>Aksi</th><th>Hasil</th><th>Catatan</th></tr></thead><tbody>' +
       (logs.length
         ? logs.map((l) => `<tr><td>${esc(fmtDate(l.createdAt))}</td><td>${esc(l.actorUid)}</td><td>${esc(l.action)}</td><td>${esc(l.outcome)}</td><td>${esc(l.meta)}</td></tr>`).join('')
@@ -844,6 +991,19 @@
       await window.LulusAjaFirebase.logOut();
       window.location.href = '/';
     });
+    document.querySelectorAll('[data-adm-mode="participant"]').forEach((el) => {
+      el.addEventListener('click', () => {
+        try { localStorage.setItem('la_view_mode', 'participant'); } catch (_) {}
+      });
+    });
+  }
+
+  function enterAdminShell(st) {
+    try { localStorage.setItem('la_view_mode', 'admin'); } catch (_) {}
+    $('admGate').hidden = true;
+    $('admShell').hidden = false;
+    $('admOwnerBadge').textContent = st.isOwner ? 'Super Admin' : 'Admin';
+    switchTab('overview');
   }
 
   async function init() {
@@ -856,18 +1016,81 @@
     await fb.ready;
     const user = fb.getUser();
     if (!user) {
-      $('admGateMsg').textContent = 'Silakan masuk dengan akun pemilik terverifikasi untuk membuka Panel Super Admin.';
-      $('admGateActions').innerHTML = '<a href="/?auth=login" class="adm-btn adm-btn-primary text-center no-underline">Masuk</a><a href="/" class="adm-btn text-center no-underline">Kembali ke Beranda</a>';
+      $('admGateMsg').textContent = 'Masuk dengan akun pemilik terverifikasi untuk menggunakan Mode Admin serta Mode Peserta (Premium Pemilik otomatis).';
+      $('admGateActions').innerHTML =
+        '<button type="button" id="admGateGoogleBtn" class="adm-btn adm-btn-primary">Masuk dengan Google</button>' +
+        '<a href="/?auth=login" class="adm-btn text-center no-underline">Masuk dengan Email &amp; Kata Sandi</a>' +
+        '<a href="/" class="adm-btn text-center no-underline">Kembali ke Beranda</a>';
+      const gBtn = $('admGateGoogleBtn');
+      if (gBtn) {
+        gBtn.addEventListener('click', async () => {
+          gBtn.disabled = true;
+          gBtn.textContent = 'Menghubungkan Google…';
+          try {
+            await fb.signInWithGoogle({ rememberMe: true });
+            window.location.reload();
+          } catch (err) {
+            $('admGateMsg').textContent = err.message || 'Login Google belum berhasil.';
+            gBtn.disabled = false;
+            gBtn.textContent = 'Masuk dengan Google';
+          }
+        });
+      }
       return;
     }
     try {
       const st = await api('/api/admin/status');
       if (!st.isOwner && st.role !== 'admin' && st.role !== 'super_admin') throw new Error('Akses khusus pemilik.');
-      $('admGate').hidden = true;
-      $('admShell').hidden = false;
-      $('admOwnerBadge').textContent = st.isOwner ? 'Super Admin' : 'Admin';
-      switchTab('overview');
+      enterAdminShell(st);
     } catch (err) {
+      const code = (err && err.code) || '';
+      if (code === 'OWNER_CLAIM_REQUIRED') {
+        $('admGateMsg').textContent = 'Email pemilik terverifikasi! Klik tombol di bawah satu kali untuk mengaktifkan Mode Admin (semua pengaturan) sekaligus Premium Pemilik otomatis saat belajar.';
+        $('admGateActions').innerHTML =
+          '<button type="button" id="admClaimOwnerBtn" class="adm-btn adm-btn-primary">Aktifkan Mode Admin &amp; Premium Pemilik</button>' +
+          '<a href="/dashboard?mode=peserta" class="adm-btn text-center no-underline">Kembali ke Dashboard Belajar</a>';
+        const claimBtn = $('admClaimOwnerBtn');
+        if (claimBtn) {
+          claimBtn.addEventListener('click', async () => {
+            claimBtn.disabled = true;
+            claimBtn.textContent = 'Mengaktifkan akses pemilik…';
+            try {
+              const claimed = await api('/api/admin/claim-owner', 'POST', {});
+              if (claimed && claimed.ok) {
+                enterAdminShell(claimed);
+                showAlert('Mode Admin dan Premium Pemilik berhasil diaktifkan untuk akun kamu.');
+              }
+            } catch (claimErr) {
+              $('admGateMsg').textContent = claimErr.message || 'Gagal mengaktifkan akses pemilik.';
+              claimBtn.disabled = false;
+              claimBtn.textContent = 'Aktifkan Mode Admin & Premium Pemilik';
+            }
+          });
+        }
+        return;
+      }
+      if (code === 'OWNER_EMAIL_UNVERIFIED') {
+        $('admGateMsg').textContent = 'Demi keamanan, verifikasi email pemilik terlebih dahulu atau masuk menggunakan Google (langsung terverifikasi otomatis) untuk mengaktifkan Mode Admin & Premium Pemilik.';
+        $('admGateActions').innerHTML =
+          '<button type="button" id="admGateVerifyGoogle" class="adm-btn adm-btn-primary">Masuk dengan Google (Otomatis)</button>' +
+          '<button type="button" id="admGateSendVerify" class="adm-btn">Kirim Tautan Verifikasi Email</button>' +
+          '<button type="button" id="admGateCheckVerify" class="adm-btn">Saya Sudah Verifikasi</button>' +
+          '<a href="/dashboard" class="adm-btn text-center no-underline">Ke Dashboard Belajar</a>';
+        $('admGateVerifyGoogle')?.addEventListener('click', async () => {
+          try { await fb.signInWithGoogle({ rememberMe: true }); window.location.reload(); } catch (e) { $('admGateMsg').textContent = e.message; }
+        });
+        $('admGateSendVerify')?.addEventListener('click', async () => {
+          try { await fb.resendVerificationEmail(); $('admGateMsg').textContent = 'Email verifikasi telah dikirim. Cek inbox/spam lalu klik Saya Sudah Verifikasi.'; } catch (e) { $('admGateMsg').textContent = e.message; }
+        });
+        $('admGateCheckVerify')?.addEventListener('click', async () => {
+          try {
+            const r = await fb.refreshVerificationStatus();
+            if (r.verified) window.location.reload();
+            else $('admGateMsg').textContent = 'Email belum terverifikasi. Klik tautan di inbox kamu atau masuk dengan Google.';
+          } catch (e) { $('admGateMsg').textContent = e.message; }
+        });
+        return;
+      }
       $('admGateMsg').textContent = err.message || 'Akses ditolak. Halaman ini khusus pemilik LulusAja.';
       $('admGateActions').innerHTML = '<a href="/dashboard" class="adm-btn adm-btn-primary text-center no-underline">Ke Dashboard Belajar</a><a href="/" class="adm-btn text-center no-underline">Beranda</a>';
     }

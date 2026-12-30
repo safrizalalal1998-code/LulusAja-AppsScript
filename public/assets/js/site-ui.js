@@ -13,7 +13,7 @@
     },
     terms: {
       title: 'Syarat & Ketentuan',
-      body: 'Akun LulusAja bersifat pribadi. Paket CPNS terdiri atas Gratis (Rp0, maksimal 10 soal unik) dan Premium (Rp150.000/bulan kalender, perpanjangan manual tanpa debit otomatis).',
+      body: 'Akun LulusAja bersifat pribadi. Paket Gratis (Rp0, maksimal 10 soal unik lintas seluruh program) dan Premium per program (CPNS Rp50.000/bulan, PPPK Rp50.000/bulan, Sekolah Rp100.000/bulan, perpanjangan manual tanpa debit otomatis).',
     },
     refund: {
       title: 'Kebijakan Pengembalian Dana',

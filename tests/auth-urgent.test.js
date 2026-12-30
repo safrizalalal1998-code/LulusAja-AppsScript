@@ -207,11 +207,12 @@ test('3. Registration validation, password policy, and program selector integrit
 
   assert.ok(authUi.includes('id="laRegName"'), 'Name field must be in registration form');
   assert.ok(authUi.includes('id="laRegEmail"'), 'Email field must be in registration form');
-  assert.ok(authUi.includes('id="laRegProgram"'), 'Program selector must be in registration form');
+  assert.ok(!authUi.includes('id="laRegProgram"'), 'Program selector must stay in onboarding, not registration form');
   assert.ok(authUi.includes('id="laRegPwd"'), 'Password field must be in registration form');
-  assert.ok(authUi.includes('id="laRegPwd2"'), 'Repeat password field must be in registration form');
-  assert.ok(authUi.includes('Ulang Kata Sandi'));
+  assert.ok(!authUi.includes('id="laRegPwd2"'), 'Repeat password field must be removed for simple registration');
   assert.ok(authUi.includes('Buat Akun Gratis'));
+  assert.ok(authUi.includes('id="laLoginHelpBox"'), 'Login error help box must guide Google/reset users');
+  assert.ok(authUi.includes('id="laCopyUidBtn"'), 'Profile must include copyable UID button for owner setup');
   assert.ok(authUi.includes('Selamat datang di LulusAja! Akun kamu berhasil dibuat.'));
   assert.ok(authUi.includes('Apa tujuan belajarmu?'));
   assert.ok(authUi.includes('Verifikasi Email (Opsional)'));
@@ -668,7 +669,7 @@ test('7. Premium onboarding badges, dashboard quick-start guide, and real QRIS D
     assert.equal(rGuest.status, 200);
     const dGuest = await rGuest.json();
     assert.equal(dGuest.pendingOrderCreated, false);
-    assert.equal(dGuest.amount, 150000);
+    assert.equal(dGuest.amount, 50000);
     assert.equal(dGuest.merchant.qrisUrl, qrisWebPath);
     assert.equal(dGuest.merchant.nmid, 'ID1026521503486');
 
@@ -682,7 +683,7 @@ test('7. Premium onboarding badges, dashboard quick-start guide, and real QRIS D
     assert.equal(rUnv.status, 200);
     const dUnv = await rUnv.json();
     assert.equal(dUnv.pendingOrderCreated, false);
-    assert.equal(dUnv.amount, 150000);
+    assert.equal(dUnv.amount, 50000);
 
     // Verified user creates server-priced pending order (ignores client amount=1 and stays Menunggu)
     const verTok = signTestJwt({ sub: 'ver_qris_1', email: 'verq@example.com', email_verified: true, name: 'Peserta Verified' });
@@ -694,13 +695,39 @@ test('7. Premium onboarding badges, dashboard quick-start guide, and real QRIS D
     assert.equal(rVer.status, 201);
     const dVer = await rVer.json();
     assert.equal(dVer.pendingOrderCreated, true);
-    assert.equal(dVer.order.amount, 150000);
+    assert.equal(dVer.order.amount, 50000);
     assert.equal(dVer.order.status, 'Menunggu');
     assert.equal(dVer.order.merchantId, 'ID1026521503486');
     const savedOrder = await repo.get('paymentOrders', dVer.order.orderId);
     assert.ok(savedOrder);
     assert.equal(savedOrder.data.status, 'Menunggu');
-    assert.equal(savedOrder.data.amount, 150000);
+    assert.equal(savedOrder.data.amount, 50000);
+
+    // Submitting proof note keeps order Menunggu (completed: false) — never auto-approves
+    const rProof = await fetch(`${baseUrl}/api/payments/orders/${dVer.order.orderId}/submit-proof`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${verTok}` },
+      body: JSON.stringify({ proofNote: 'Budi DANA 0812' }),
+    });
+    assert.equal(rProof.status, 200);
+    const dProof = await rProof.json();
+    assert.equal(dProof.completed, false);
+    assert.equal(dProof.order.status, 'Menunggu');
+    assert.equal(dProof.order.proofNote, 'Budi DANA 0812');
+
+    // Status endpoint returns completed: false while Menunggu and 403 for another user
+    const rStatusOwner = await fetch(`${baseUrl}/api/payments/orders/${dVer.order.orderId}`, {
+      headers: { Authorization: `Bearer ${verTok}` },
+    });
+    assert.equal(rStatusOwner.status, 200);
+    const dStatusOwner = await rStatusOwner.json();
+    assert.equal(dStatusOwner.completed, false);
+    assert.equal(dStatusOwner.order.status, 'Menunggu');
+
+    const rStatusOther = await fetch(`${baseUrl}/api/payments/orders/${dVer.order.orderId}`, {
+      headers: { Authorization: `Bearer ${unvTok}` },
+    });
+    assert.equal(rStatusOther.status, 403);
   } finally {
     if (typeof server.closeAllConnections === 'function') server.closeAllConnections();
     server.close();

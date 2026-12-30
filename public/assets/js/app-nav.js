@@ -143,10 +143,19 @@
       .la-btn-primary:hover { background: #065f46; border-color: #065f46; }
       .la-btn-lime { background: var(--lime); color: #0F2338; border-color: #84cc16; }
       .la-btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+      .la-btn-gold { background: linear-gradient(135deg,#f5c84c 0%,#d4a028 100%); color: #3d2400; border-color: #b88414; font-weight: 800; }
+      .la-btn-gold:hover { background: linear-gradient(135deg,#fbda6a 0%,#c4901d 100%); border-color: #9a6c0b; color: #2b1900; }
       .la-btn-sm { min-height: 36px; padding: 6px 12px; font-size: 12.5px; border-radius: 10px; }
       .la-btn:focus-visible, .la-sb-link:focus-visible, .la-bn-item:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--em); outline-offset: 2px; }
       .la-input { width: 100%; min-height: 42px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 14px; }
       .la-tag { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 8px; font-size: 11px; font-weight: 700; letter-spacing: .01em; }
+      .la-tag-gold { background: linear-gradient(135deg,#fef3c7,#fde68a); color: #78350f; border: 1px solid #d4a028; font-weight: 800; }
+      body.dark .la-tag-gold { background: rgba(212,160,40,.22); color: #fde68a; border-color: #d4a028; }
+      .la-prem-exam-card { border-color: rgba(212,160,40,.55); background: var(--card); }
+      .la-prem-exam-card.is-locked { border-color: #d4a028; background: linear-gradient(160deg,#fffbeb 0%,#ffffff 68%); }
+      .la-prem-exam-kicker { color: #92400e; }
+      body.dark .la-prem-exam-card.is-locked { border-color: #d4a028; background: linear-gradient(160deg,rgba(212,160,40,.14) 0%,var(--card) 70%); }
+      body.dark .la-prem-exam-kicker { color: #fcd34d; }
       .la-shell { display: grid; grid-template-columns: 1fr; min-height: 100vh; }
       .la-sidebar { display: none; }
       @media (min-width: 1024px) {
@@ -163,6 +172,11 @@
       .la-sb-link:hover { background: rgba(4,120,87,.07); color: var(--ink); }
       .la-sb-link.active { background: var(--em-soft); color: var(--em); font-weight: 700; }
       body.dark .la-sb-link.active { color: #6ee7b7; }
+      .la-sb-link.is-premium-gold { background: linear-gradient(135deg,#fffbeb,#fef3c7); color: #78350f; border: 1px solid #d4a028; font-weight: 800; margin-bottom: 4px; }
+      .la-sb-link.is-premium-gold:hover { background: linear-gradient(135deg,#fef3c7,#fde68a); color: #5c3d00; }
+      .la-sb-link.is-premium-gold svg { color: #b45309; }
+      body.dark .la-sb-link.is-premium-gold { background: rgba(212,160,40,.18); color: #fde68a; border-color: #d4a028; }
+      body.dark .la-sb-link.is-premium-gold svg { color: #fcd34d; }
       .la-sb-link.danger { color: #b42318; }
       .la-sb-link svg { width: 18px; height: 18px; flex-shrink: 0; }
       .la-topbar { position: sticky; top: 0; z-index: 25; background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 16px; }
@@ -170,8 +184,21 @@
       .la-icon-btn svg { width: 18px; height: 18px; }
       .la-notif-dot { position: absolute; top: 7px; right: 7px; width: 8px; height: 8px; border-radius: 999px; background: #dc2626; }
       .la-avatar-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 10px 4px 4px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-weight: 700; font-size: 13px; }
+      .la-avatar-btn.is-premium-gold { border-color: #d4a028; background: linear-gradient(135deg,#fffbeb,#fef3c7); color: #5c3d00; }
+      body.dark .la-avatar-btn.is-premium-gold { border-color: #d4a028; background: rgba(212,160,40,.18); color: #fde68a; }
       .la-avatar-circle { width: 30px; height: 30px; border-radius: 10px; background: var(--navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12.5px; }
-      .la-popover { position: absolute; right: 0; top: calc(100% + 8px); width: 250px; max-width: calc(100vw - 24px); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 14px 36px rgba(15,35,56,.16); z-index: 50; display: grid; gap: 2px; }
+      .la-avatar-btn.is-premium-gold .la-avatar-circle { background: linear-gradient(135deg,#f5c84c,#d4a028); color: #3d2400; }
+      .la-mode-switch { display: inline-flex; align-items: center; padding: 3px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg); gap: 2px; }
+      .la-mode-pill { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 800; text-decoration: none; color: var(--muted); white-space: nowrap; border: 0; background: transparent; cursor: pointer; transition: background .15s, color .15s; }
+      .la-mode-pill.active { background: var(--em); color: #fff; }
+      .la-mode-pill.admin-pill:hover { background: var(--navy); color: #fff; }
+      .la-claim-btn { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 6px 11px; border-radius: 10px; font-size: 12px; font-weight: 800; background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; cursor: pointer; white-space: nowrap; text-decoration: none; }
+      .la-claim-btn:hover { background: #fde68a; }
+      .la-top-prem-badge { display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 4px 11px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .04em; background: linear-gradient(135deg,#fef3c7 0%,#f5c84c 100%); color: #5c3d00; border: 1px solid #b88414; white-space: nowrap; }
+      body.dark .la-top-prem-badge { background: rgba(212,160,40,.25); color: #fde68a; border-color: #d4a028; }
+      .la-mobile-mode-strip { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+      @media (min-width: 640px) { .la-mobile-mode-strip { display: none; } }
+      .la-popover { position: absolute; right: 0; top: calc(100% + 8px); width: 260px; max-width: calc(100vw - 24px); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 14px 36px rgba(15,35,56,.16); z-index: 50; display: grid; gap: 2px; }
       .la-pop-item { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 9px 12px; border-radius: 10px; text-decoration: none; font-size: 13px; font-weight: 600; color: var(--ink); background: transparent; border: 0; cursor: pointer; text-align: left; }
       .la-pop-item:hover { background: var(--em-soft); color: var(--em); }
       .la-pop-item.danger { color: #b42318; }
@@ -220,7 +247,7 @@
             { id: 'dashboard', label: 'Dashboard', href: `/dashboard${q}`, icon: 'home', active: activeRoute === 'dashboard' },
             { id: 'belajar', label: 'Materi Belajar', href: `/belajar${q}`, icon: 'book', active: activeRoute === 'belajar' },
             { id: 'latihan', label: 'Latihan Soal', href: `/latihan${q}`, icon: 'check-square', active: activeRoute === 'latihan' },
-            { id: 'ujian', label: 'Ruang Ujian', href: `/ujian${q}`, icon: 'clock', active: activeRoute === 'ujian' },
+            { id: 'ujian', label: 'Try Out & Ujian', href: `/ujian${q}`, icon: 'clock', active: activeRoute === 'ujian' },
             { id: 'hasil', label: 'Hasil dan Analisis', href: `/hasil${q}`, icon: 'chart', active: activeRoute === 'hasil' },
           ],
         },
@@ -236,7 +263,7 @@
         {
           label: 'AKUN',
           items: [
-            { id: 'premium', label: 'Paket Premium', href: `/akun?tab=langganan&program=${program}`, icon: 'crown' },
+            { id: 'premium', label: 'Paket Premium', href: `/akun?tab=langganan&program=${program}`, icon: 'crown', isPremiumGold: true },
             { id: 'profil', label: 'Profil Saya', href: `/akun?tab=profil&program=${program}`, icon: 'user' },
             { id: 'pengaturan', label: 'Pengaturan', href: `/akun?tab=pengaturan&program=${program}`, icon: 'settings' },
             { id: 'bantuan', label: 'Pusat Bantuan', href: `/akun?tab=bantuan&program=${program}`, icon: 'help' },
@@ -245,9 +272,9 @@
       ],
       mobileBottom: [
         { id: 'dashboard', label: 'Beranda', href: `/dashboard${q}`, icon: 'home', active: activeRoute === 'dashboard' },
-        { id: 'belajar', label: 'Belajar', href: `/belajar${q}`, icon: 'book', active: activeRoute === 'belajar' },
+        { id: 'belajar', label: 'Materi', href: `/belajar${q}`, icon: 'book', active: activeRoute === 'belajar' },
         { id: 'latihan', label: 'Latihan', href: `/latihan${q}`, icon: 'check-square', active: activeRoute === 'latihan' },
-        { id: 'ujian', label: 'Ujian', href: `/ujian${q}`, icon: 'clock', active: activeRoute === 'ujian' },
+        { id: 'ujian', label: 'Try Out', href: `/ujian${q}`, icon: 'clock', active: activeRoute === 'ujian' },
         { id: 'hasil', label: 'Hasil', href: `/hasil${q}`, icon: 'chart', active: activeRoute === 'hasil' },
       ],
       accountDropdown: [
@@ -294,7 +321,7 @@
               `<div class="la-sb-group">${esc(g.label)}</div>` +
               (g.items || [])
                 .map((it) => {
-                  const cls = `la-sb-link${it.active ? ' active' : ''}${it.danger ? ' danger' : ''}`;
+                  const cls = `la-sb-link${it.active ? ' active' : ''}${it.danger ? ' danger' : ''}${it.isPremiumGold || it.id === 'premium' ? ' is-premium-gold' : ''}`;
                   const ic = ICONS[it.icon] || ICONS.home;
                   if (it.action === 'logout') {
                     return `<button type="button" class="${cls}" data-la-logout>${ic}<span class="la-sb-text">${esc(it.label)}</span></button>`;
@@ -321,7 +348,8 @@
       const notifCount = currentNotifs.length;
       const progName = (navData.programMeta && navData.programMeta.label) || 'CPNS';
       topbar.innerHTML =
-        `<div class="la-topbar-normal max-w-6xl mx-auto flex items-center justify-between gap-2">` +
+        `<div class="la-topbar-normal max-w-6xl mx-auto">` +
+        `<div class="flex items-center justify-between gap-2">` +
         `<div class="flex items-center gap-3 min-w-0">` +
         `<a href="/" class="shrink-0 lg:hidden"><img data-la-logo src="/assets/logos/lulusaja-logo.svg" alt="LulusAja" class="h-7"></a>` +
         `<nav aria-label="Breadcrumb" class="hidden sm:flex items-center gap-1.5 text-xs font-semibold" style="color:var(--muted)">` +
@@ -330,7 +358,22 @@
         `<span style="color:var(--ink)">${esc(mountedOpts.title || 'Dashboard')}</span>` +
         `</nav>` +
         `</div>` +
-        `<div class="flex items-center gap-2 relative">` +
+        `<div class="flex items-center gap-2 relative shrink-0">` +
+        `<div class="hidden sm:flex items-center gap-2">` +
+        (navData.isOwnerPremium || navData.isPremium
+          ? `<span class="la-top-prem-badge" id="laTopPremBadge" title="${esc(navData.subscriptionLabel || 'Premium Aktif')}">★ PREMIUM</span>`
+          : '') +
+        (navData.isAdmin || navData.isOwner
+          ? `<nav class="la-mode-switch" aria-label="Pilih mode tampilan">` +
+            `<span class="la-mode-pill active" aria-current="true">Peserta</span>` +
+            `<a href="/admin" class="la-mode-pill admin-pill" data-la-mode="admin">Admin</a>` +
+            `</nav>`
+          : (navData.ownerClaimEligible
+            ? `<button id="laTopClaimOwnerBtn" type="button" class="la-claim-btn">Aktifkan Admin</button>`
+            : (navData.ownerVerificationNeeded
+              ? `<a href="/admin" class="la-claim-btn">Aktifkan Pemilik</a>`
+              : ''))) +
+        `</div>` +
         `<button id="laTextSizeBtn" type="button" class="la-btn la-btn-sm px-2.5 hidden sm:inline-flex" aria-label="Ubah ukuran teks">A+</button>` +
         `<button id="laThemeBtn" type="button" class="la-btn la-btn-sm px-2.5" aria-label="Ganti tema terang atau gelap">Tema</button>` +
         `<div class="relative">` +
@@ -346,17 +389,27 @@
           : `<div class="px-3 py-3 text-xs" style="color:var(--muted)">Tidak ada notifikasi baru.</div>`) +
         `</div></div>` +
         `<div class="relative">` +
-        `<button id="laAvatarBtn" type="button" class="la-avatar-btn" aria-label="Menu akun" aria-expanded="false">` +
+        `<button id="laAvatarBtn" type="button" class="la-avatar-btn${navData.isOwnerPremium || navData.isPremium ? ' is-premium-gold' : ''}" aria-label="Menu akun" aria-expanded="false">` +
         `<span class="la-avatar-circle">${esc(initial)}</span>` +
         `<span class="hidden md:inline max-w-[110px] truncate">${esc(displayName)}</span>` +
         `</button>` +
         `<div id="laAccountMenu" class="la-popover" hidden role="menu" aria-label="Menu Akun">` +
         (navData.isOwner || navData.isOwnerPremium
           ? `<div class="px-3 py-2 mb-1 rounded-xl border" style="background:#fffaf0;border-color:#d4a028;color:#5c3d00">` +
-            `<div class="text-[11px] font-extrabold uppercase tracking-wide">Super Admin</div>` +
+            `<div class="text-[11px] font-extrabold uppercase tracking-wide">Super Admin · Dual Mode</div>` +
             `<div class="text-xs font-bold">${esc(navData.subscriptionLabel || 'Premium Pemilik — Aktif')}</div>` +
             `</div>`
-          : '') +
+          : (navData.ownerClaimEligible
+            ? `<div class="px-3 py-2 mb-1 rounded-xl border grid gap-1.5" style="background:#fffbeb;border-color:#f59e0b;color:#78350f">` +
+              `<div class="text-[11px] font-extrabold uppercase tracking-wide">Akun Pemilik Terverifikasi</div>` +
+              `<button type="button" class="la-claim-btn w-full justify-center" data-la-claim-owner>Aktifkan Mode Admin &amp; Premium</button>` +
+              `</div>`
+            : (navData.ownerVerificationNeeded
+              ? `<div class="px-3 py-2 mb-1 rounded-xl border" style="background:#fef3c7;border-color:#fcd34d;color:#78350f">` +
+                `<div class="text-[11px] font-extrabold">Verifikasi Email Pemilik</div>` +
+                `<div class="text-[11px]">Masuk dengan Google atau verifikasi email agar Mode Admin &amp; Premium aktif otomatis.</div>` +
+                `</div>`
+              : ''))) +
         (navData.accountDropdown || [])
           .map((it) =>
             it.action === 'logout'
@@ -364,8 +417,25 @@
               : `<a href="${esc(it.href)}" class="la-pop-item" role="menuitem">${esc(it.label)}</a>`
           )
           .join('') +
-        `</div></div>` +
-        `</div></div>` +
+        `</div></div></div></div>` +
+        ((navData.isOwnerPremium || navData.isPremium || navData.isAdmin || navData.isOwner || navData.ownerClaimEligible || navData.ownerVerificationNeeded)
+          ? `<div class="la-mobile-mode-strip">` +
+            (navData.isOwnerPremium || navData.isPremium
+              ? `<span class="la-top-prem-badge" id="laMobPremBadge" title="${esc(navData.subscriptionLabel || 'Premium Aktif')}">★ PREMIUM</span>`
+              : `<span></span>`) +
+            (navData.isAdmin || navData.isOwner
+              ? `<nav class="la-mode-switch" aria-label="Pilih mode tampilan">` +
+                `<span class="la-mode-pill active" aria-current="true">Peserta</span>` +
+                `<a href="/admin" class="la-mode-pill admin-pill" data-la-mode="admin">Admin</a>` +
+                `</nav>`
+              : (navData.ownerClaimEligible
+                ? `<button type="button" class="la-claim-btn" data-la-claim-owner>Aktifkan Admin</button>`
+                : (navData.ownerVerificationNeeded
+                  ? `<a href="/admin" class="la-claim-btn">Aktifkan Pemilik</a>`
+                  : ''))) +
+            `</div>`
+          : '') +
+        `</div>` +
         `<div id="laExamFocusBar" hidden class="max-w-6xl mx-auto"></div>`;
 
       const notifBtn = document.getElementById('laNotifBtn');
@@ -408,6 +478,26 @@
         document.body.classList.toggle('text-lg-mode', next);
         try { localStorage.setItem('la_text_lg', next ? '1' : '0'); } catch (_) {}
       });
+      document.querySelectorAll('[data-la-mode="admin"]').forEach((el) => {
+        el.addEventListener('click', () => {
+          try { localStorage.setItem('la_view_mode', 'admin'); } catch (_) {}
+        });
+      });
+      document.querySelectorAll('#laTopClaimOwnerBtn, [data-la-claim-owner]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          btn.disabled = true;
+          btn.textContent = 'Mengaktifkan…';
+          try {
+            await apiFetch('/api/admin/claim-owner', { method: 'POST', body: '{}' });
+            try { localStorage.setItem('la_view_mode', 'participant'); } catch (_) {}
+            window.location.reload();
+          } catch (err) {
+            btn.disabled = false;
+            btn.textContent = 'Aktifkan Admin';
+            if (err && err.message) console.warn('[LulusAja Owner Claim]', err.message);
+          }
+        });
+      });
     }
 
     if (bottomNav) {
@@ -442,14 +532,47 @@
     injectStyles();
     applyStoredPrefs();
     const prog = normalizeProgram(opts.program || getActiveProgram());
+    document.body.classList.remove('la-prog-cpns', 'la-prog-pppk', 'la-prog-school');
+    document.body.classList.add(`la-prog-${prog}`);
     // Paint immediately with deterministic fallback so there's zero layout shift
     renderNavMarkup(fallbackNav(prog, mountedOpts.activeRoute));
 
     // Hydrate with server role/auth/entitlement-aware nav
-    try {
-      const data = await apiFetch(`/api/nav-config?program=${encodeURIComponent(prog)}&active=${encodeURIComponent(mountedOpts.activeRoute)}`);
-      renderNavMarkup(data);
-    } catch (_) {}
+    const hydrateNav = async () => {
+      try {
+        let data = await apiFetch(`/api/nav-config?program=${encodeURIComponent(prog)}&active=${encodeURIComponent(mountedOpts.activeRoute)}`);
+        if (data && data.ownerClaimEligible) {
+          try {
+            await apiFetch('/api/admin/claim-owner', { method: 'POST', body: '{}' });
+            data = await apiFetch(`/api/nav-config?program=${encodeURIComponent(prog)}&active=${encodeURIComponent(mountedOpts.activeRoute)}`);
+          } catch (_) {}
+        }
+        renderNavMarkup(data);
+      } catch (_) {}
+    };
+    await hydrateNav();
+    if (window.LulusAjaFirebase && typeof window.LulusAjaFirebase.onAuthChange === 'function' && !window.__laNavAuthSubscribed) {
+      window.__laNavAuthSubscribed = true;
+      const keyOf = (state) => {
+        const u = state && state.user;
+        const s = state && state.session;
+        return [
+          (u && u.uid) || '',
+          (u && u.emailVerified) ? '1' : '0',
+          (s && (s.isAdmin || s.isOwner)) ? '1' : '0',
+          (s && (s.isOwnerPremium || s.isPremium)) ? '1' : '0',
+          (s && s.ownerVerificationNeeded) ? '1' : '0',
+        ].join(':');
+      };
+      let lastKey = '';
+      window.LulusAjaFirebase.onAuthChange((state) => {
+        const nextKey = keyOf(state);
+        if (nextKey !== lastKey) {
+          lastKey = nextKey;
+          hydrateNav();
+        }
+      });
+    }
   }
 
   function setNotifications(list) {
